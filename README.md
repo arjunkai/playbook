@@ -53,9 +53,10 @@ gives you the prompt to copy.
 Paste this into Claude Code, or another AI that can open web pages, and say what you want:
 
 ```
-Read https://arjunkai.github.io/playbook/llms.txt. It is the table of contents of a playbook for building things
-with an AI. Ask me what I want to do, tell me which guide fits and at which step I am, and give me the prompt of
-that step, word for word, with the blanks filled in.
+Read https://arjunkai.github.io/playbook/llms.txt. It is the table of
+contents of a playbook for building things with an AI. Ask me what I want
+to do, tell me which guide fits and at which step I am, and give me the
+prompt of that step, word for word, with the blanks filled in.
 ```
 
 ## Where it comes from
