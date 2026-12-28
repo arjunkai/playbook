@@ -67,7 +67,7 @@ PB.setup = {
   {
    "id": "skills",
    "t": "Only the skills you use",
-   "l": "Every skill is described to Claude at the start of every session. arjunkai’s set-up offered 93; in two months 29 had been used. With 202 installed, a test came out 21 points worse, mostly because the wrong one was picked. [Why](#/research/skill-crowd)",
+   "l": "Every skill is described to Claude at the start of every session. arjunkai’s set-up offered 93; in two months 29 had been used. With 202 installed, a test came out 21 points worse, mostly because the right one wasn't picked. [Why](#/research/skill-crowd)",
    "list": [
     "Type `/skills` and press space on one until it says “user-only”: Claude no longer sees it, and you can still type its name.",
     "Before you keep a new one, do the same job three times with it and without it."

@@ -440,7 +440,7 @@ PB.examples = [
    "l": [
     "Before others rely on your app, a checking skill is worth it. arjunkai’s is free: [production-pass](https://github.com/arjunkai/production-pass). Without it, [this prompt](#/prompts/fresh-eyes) and [a second look](#/prompts/second-look) do about half of it.",
     "Then use the app yourself for ten minutes. No check replaces that.",
-    "It is one app, and the skill had partly grown up on it. For looks, design skills did no better than none in four tests by others: [what they found](#/research/rulebook)."
+    "It is one app, and the skill had partly grown up on it. For looks, most design skills didn't pay in tests by others: [what they found](#/research/rulebook)."
    ]
   }
  },

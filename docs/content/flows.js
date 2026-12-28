@@ -460,7 +460,7 @@ PB.flows = [
    {
     "id": "prove",
     "t": "Look for it elsewhere",
-    "s": "It is seldom alone",
+    "s": "It may not be alone",
     "lead": "The same mistake is rarely made once. Search for the same pattern in the rest of the app.",
     "go": "the others are mended or listed.",
     "prompts": [

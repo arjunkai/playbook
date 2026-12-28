@@ -32,7 +32,7 @@ The smallest change that removes the cause. No tidying on the way.
 - **Go on when:** the test passes, and all the others still do.
 
 ### 5. Look for it elsewhere
-It is seldom alone.
+It may not be alone.
 
 The same mistake is rarely made once. Search for the same pattern in the rest of the app.
 - **Go on when:** the others are mended or listed.

@@ -4,7 +4,7 @@ PB.research = [
   "id": "guess-test",
   "topic": "Deciding",
   "sure": "strong",
-  "say": "Treat the plan as a guess and test it: firms taught to do that dropped more bad ideas, 2.7 weeks sooner.",
+  "say": "Treat the plan as a guess and test it: firms taught to do that dropped more ideas, 2.7 weeks sooner.",
   "detail": "759 firms, sorted by lot. Ten more in a hundred dropped the idea.",
   "src": "Camuffo and others",
   "url": "https://iris.polito.it/handle/11583/2995828"
@@ -58,7 +58,7 @@ PB.research = [
   "topic": "Design",
   "sure": "medium",
   "say": "Several whole designs at once give better results than improving one.",
-  "detail": "Adverts made that way got 445 clicks a million against 398 (33 people). Joining the best parts of four designs made a site 70% easier to use, against 18% for one, for 73% more money.",
+  "detail": "Adverts made that way got 445 clicks a million against 398 (33 people). Joining the best parts of four designs made phone screens 70% easier to use, against 18% for one, for 73% more money.",
   "src": "Dow and others 2010; Nielsen",
   "url": "https://hci.stanford.edu/publications/2010/parallel-prototyping/ParallelPrototyping2010-submitted.pdf"
  },
@@ -85,7 +85,7 @@ PB.research = [
   "topic": "Design",
   "sure": "medium",
   "say": "At first sight people like pages that are simple and look like their kind.",
-  "detail": "59 and 82 people. After use, a page that is hard to use looks uglier to them.",
+  "detail": "59 and 82 people.",
   "src": "Tuch and others 2012",
   "url": "https://research.google.com/pubs/archive/38315.pdf"
  },
@@ -118,7 +118,7 @@ PB.research = [
   "topic": "Design",
   "sure": "opinion",
   "say": "Set a design part by part: first the kind, then the sizes, then each page. Collect wishes for one later date.",
-  "detail": "No study on this was found for software. Eleven engineering firms do it that way.",
+  "detail": "No study on this was found for software. In eleven engineering firms the large teams fix a design in stages; small ones do it without a name for it.",
   "src": "Eger and others",
   "url": "https://www.designsociety.org/download-publication/23137/the_role_"
  },
@@ -126,7 +126,7 @@ PB.research = [
   "id": "ai-judge",
   "topic": "Design",
   "sure": "medium",
-  "say": "AI is a poor judge of what you will like: it agrees with people 54 to 81% of the time, and guessing is 50.",
+  "say": "AI is an unsure judge of what you will like: it agrees with people 52 to 81% of the time, and guessing is 50.",
   "detail": "Four studies, 30 screens to 654 pairs. Your eye decides on looks.",
   "src": "Four papers, 2025 and 2026",
   "url": "https://arxiv.org/abs/2510.08783"
@@ -144,8 +144,8 @@ PB.research = [
   "id": "ai-testers",
   "topic": "Checking",
   "sure": "medium",
-  "say": "AI testers find what is broken. They miss what confuses people, and cry wolf.",
-  "detail": "People named 7.5 trouble spots each, AI about 0.5. As inspector it raised 43 to 52 false alarms against 3 to 6 by experts. Older models.",
+  "say": "AI testers find many faults. They miss where people stumble, and cry wolf.",
+  "detail": "People named 7.5 trouble spots each, AI about 0.5. As inspector it found 73 and 77% of the known faults, five experts 57 and 63%, but it raised 43 to 52 false alarms against 3 to 6. Older models.",
   "src": "Two papers, 2025",
   "url": "https://arxiv.org/abs/2512.03568"
  },
@@ -181,7 +181,7 @@ PB.research = [
   "topic": "Working with AI",
   "sure": "strong",
   "say": "Check before the next step builds on it. After a mistake nobody noticed, the next request fails about twice as often.",
-  "detail": "20 requests in a row, 280 chains, 10 models: single requests were right 66 to 84% of the time, whole chains 51%. One “that's wrong” from outside and one repair made it 59%.",
+  "detail": "20 requests in a row, 280 chains, 10 models: one request by itself was right 95% of the time, whole chains 51%. One “that's wrong” from outside and one repair made it 59%.",
   "src": "Amazon 2026",
   "url": "https://arxiv.org/abs/2611.02207"
  },
@@ -208,7 +208,7 @@ PB.research = [
   "topic": "Working with AI",
   "sure": "medium",
   "say": "Plan so that you agree on what you want, not to get better code.",
-  "detail": "589 tasks: strong models did no better with a plan, but about 30% cheaper. Only the weakest model got better. Written specs in real projects gave no fewer faults (88,052 changes).",
+  "detail": "589 tasks: strong models did no better with a plan, but about 30% cheaper. Only the weakest model got better. Linking a change to a ticket gave no fewer faults (88,052 changes).",
   "src": "2026 studies",
   "url": "https://arxiv.org/abs/2609.20804"
  },
@@ -244,7 +244,7 @@ PB.research = [
   "topic": "Working with AI",
   "sure": "medium",
   "say": "It feels faster than it is. Measure it if it matters.",
-  "detail": "16 people, 246 tasks in 2025: 19% slower, and they believed 20% faster. A newer round says about 18% quicker, on weak evidence.",
+  "detail": "16 people, 246 tasks in 2025: 19% slower, and they believed 20% faster. A newer round says 4 to 18% quicker, on weak evidence.",
   "src": "METR",
   "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study"
  },
@@ -270,8 +270,8 @@ PB.research = [
   "id": "fresh-review",
   "topic": "Agents",
   "sure": "medium",
-  "say": "A new chat checks better than the one that built it looking a second time.",
-  "detail": "150 planted errors: 28.6 against 21.7. Reading alone isn't enough: it has to run the thing.",
+  "say": "For a second check take a new chat: it scored 28.6 of 100, the same chat looking again 21.7.",
+  "detail": "150 planted errors. For the first check there was no sure difference. Reading alone isn't enough: it has to run the thing.",
   "src": "2026 study",
   "url": "https://arxiv.org/abs/2603.12123"
  },
@@ -297,8 +297,8 @@ PB.research = [
   "id": "stale",
   "topic": "Notes and memory",
   "sure": "medium",
-  "say": "One line that is out of date misleads more than none.",
-  "detail": "1,608 runs: a stale line in the notes misled 33 to 38 points more often than the same line in the code.",
+  "say": "A line in the notes that is out of date gets looked up and used.",
+  "detail": "1,608 runs: 33 to 38 points more often than the same stale line in the code. Whether more wrong code came out isn't sure.",
   "src": "2026 study",
   "url": "https://arxiv.org/abs/2612.33355"
  },
@@ -324,8 +324,8 @@ PB.research = [
   "id": "skill-short",
   "topic": "Skills",
   "sure": "strong",
-  "say": "A short skill helps, a thorough one doesn't: +19 to +21 points against +0.7.",
-  "detail": "87 tasks, 18 set-ups. Skills the AI wrote from nothing made it worse, by 8 to 12 points.",
+  "say": "A short skill helps most, a very long one hardly: +19 to +21 points against +0.7.",
+  "detail": "87 tasks, 18 set-ups; only 5 tasks had a very long one. Skills the AI wrote from nothing made it worse, by 8 to 12 points.",
   "src": "SkillsBench 2026",
   "url": "https://arxiv.org/abs/2602.12670"
  },
@@ -333,7 +333,7 @@ PB.research = [
   "id": "skill-crowd",
   "topic": "Skills",
   "sure": "strong",
-  "say": "Too many skills make it worse: with 202 installed, 21 points down, mostly because the wrong one was picked.",
+  "say": "Too many skills make it worse: with 202 installed, 21 points down, mostly because the right one wasn't picked.",
   "detail": "2,545 runs. And of 98 public software skills, 92 made no difference.",
   "src": "2026 studies",
   "url": "https://arxiv.org/abs/2605.24050"
@@ -378,7 +378,7 @@ PB.research = [
   "topic": "Checking",
   "sure": "medium",
   "say": "Try the steps in a random order. That is how a way to lose files in Dropbox was found.",
-  "detail": "A rule like “this must not change the answer” finds about 50 times as many planted faults as an ordinary test, three quarters of them within 20 tries.",
+  "detail": "A test by a rule, on random input, finds about 50 times as many planted faults as an ordinary test, three quarters of them within 20 tries.",
   "src": "Hughes and others 2016; Ravi and Coblenz 2025",
   "url": "https://doi.org/10.1109/ICST.2016.37"
  },
@@ -421,7 +421,7 @@ PB.research = [
   "topic": "Letting it out",
   "sure": "opinion",
   "say": "Say first who is affected and what to do. Good research programs keep a list of versions with known faults, and warn by themselves.",
-  "detail": "fMRIPrep reads such a list at each start; GROMACS gives wrong results their own section.",
+  "detail": "fMRIPrep keeps such a list; GROMACS gives wrong results their own section.",
   "src": "fMRIPrep, GROMACS, QuPath",
   "url": "https://manual.gromacs.org/nightly/release-notes/2024/2024.4.html"
  },
@@ -486,7 +486,7 @@ PB.research = [
   "id": "content-test",
   "topic": "Design",
   "sure": "medium",
-  "say": "Real content makes a page look better. 101 people rated pages with realistic content higher than the same pages without.",
+  "say": "Realistic content made simply prompted pages look better to 101 people. For better-made pages the gain wasn't sure.",
   "detail": "An older model. In arjunkai’s own test no page was picked that had only the content: content alone isn't enough.",
   "src": "Kolthoff, chapter 6",
   "url": "https://arxiv.org/html/2608.24749"
@@ -560,7 +560,7 @@ PB.research = [
   "topic": "Ready-made systems",
   "sure": "strong",
   "say": "The famous ready-made systems don't beat simply asking: 56 to 62 of 100 solved, against 61 of 99.",
-  "detail": "1,320 chats on 160 real bugs, features and security fixes, Opus 5.5, run by the maker of one of them. They cost up to 16 times as much. Single repairs, not whole apps.",
+  "detail": "1,320 chats on 160 real bugs, features and security fixes, Opus 5.5, run by the maker of one of them. Most chats never started the system's own method. A fix cost up to 1.8 times as much. Single repairs, not whole apps.",
   "src": "gstack-evals, November 2026",
   "url": "https://github.com/garrytan/gstack-evals"
  },
@@ -570,17 +570,17 @@ PB.research = [
   "sure": "medium",
   "say": "A skill that tests an app found 57 of 60 planted faults. Plain Claude found 57 too, at half the price.",
   "detail": "Its sister that reviews designs won 4, lost 15 and drew 13 against plain. Their makers deleted both. The faults were easy ones.",
-  "src": "gstack-evals, December 2026",
-  "url": "https://github.com/garrytan/gstack-evals"
+  "src": "gstack, December 2026",
+  "url": "https://github.com/garrytan/gstack/blob/main/docs/cut-skills.md"
  },
  {
   "id": "one-review",
   "topic": "Checking",
   "sure": "medium",
-  "say": "One fresh look at the whole, at the end, catches what plain work ships. A look after every step finds nothing more.",
-  "detail": "A tiny program, three runs each: plain shipped the same crash every time ($0.47), one look at the end caught it every time ($1.83), a look after every task found no more ($4.53).",
-  "src": "superpowers, change 2756",
-  "url": "https://github.com/obra/superpowers"
+  "say": "One fresh look at the whole, at the end, catches what plain work ships. A look after every step cost more than twice as much, for little more.",
+  "detail": "A tiny program, three runs each: the short version shipped the same crash every time ($0.47), one look at the end caught it every time ($1.83), a look after every task found no more there ($4.53).",
+  "src": "superpowers, change 2318",
+  "url": "https://github.com/obra/superpowers/pull/2318"
  },
  {
   "id": "small-spec",
@@ -637,8 +637,8 @@ PB.research = [
  {
   "id": "clash",
   "topic": "Notes and memory",
-  "sure": "strong",
-  "say": "Rules that contradict each other do more harm than long ones: Claude “may pick one arbitrarily”.",
+  "sure": "medium",
+  "say": "Rules that contradict each other leave it to chance: Claude “may pick one arbitrarily”.",
   "detail": "arjunkai’s notes had four such pairs, and eight lines that were no longer true.",
   "src": "Claude Code, documentation on memory",
   "url": "https://code.claude.com/docs/en/memory"
@@ -672,18 +672,18 @@ PB.research = [
   "id": "pick-own",
   "topic": "Design",
   "sure": "medium",
-  "say": "Make several and pick with your own eye. That won 60% of the comparisons; the person's taste written down won 48%, a plain request 41%.",
-  "detail": "12 people, blind. A program that had seen eight of somebody's picks chose one page out of sixteen. Eight picks said more than a description.",
+  "say": "Make several, then choose by what you picked before. A program doing that won 60% of the comparisons; taste written down won 48%, a plain request 41%.",
+  "detail": "12 people, blind. It had seen eight of somebody's picks and chose one page out of sixteen. Eight picks said more than a description.",
   "src": "MIT 2026",
   "url": "https://arxiv.org/html/2604.09876"
  },
  {
   "id": "rulebook",
   "topic": "Design",
-  "sure": "strong",
-  "say": "A long rulebook for looks doesn't pay with today's models. Four separate tests say so.",
+  "sure": "medium",
+  "say": "Most long rulebooks for looks don't pay with today's models.",
   "detail": "The owner of ten real screens judged 60 pairs blind: no skill won 25 of its 30, the two skills 19 and 14, for a third more tokens. In another, 11 of 18 design skills left more signs of AI than none.",
-  "src": "Silicon Design; daily.dev; plinth; OpenSkillEval",
+  "src": "Silicon Design; daily.dev; OpenSkillEval",
   "url": "https://github.com/drevendev/Silicon-Design/issues/11"
  },
  {
@@ -700,15 +700,15 @@ PB.research = [
   "topic": "Design",
   "sure": "medium",
   "say": "A photograph makes the result more like the photograph. That isn't the same as better.",
-  "detail": "With an older model and 101 people, seven real screens beat none. In a blind test of two websites the words alone got 86, words and pictures 75. Say what to take from each picture: “adapt this” is what is followed least.",
-  "src": "Kolthoff; Kitfold; RefCraft",
+  "detail": "With an older model and 101 people, seven real screens beat none. Say what to take from each picture: “adapt this” is what is followed least.",
+  "src": "Kolthoff; RefCraft",
   "url": "https://arxiv.org/html/2608.24749"
  },
  {
   "id": "one-mend",
   "topic": "Design",
   "sure": "medium",
-  "say": "Let it look at its own page and mend it once. The third and fourth round add nothing that can be measured.",
+  "say": "Let it look at its own page and mend it once, at most twice. The third and fourth round add nothing that can be measured.",
   "detail": "And point at the place yourself: models name a fault you can see exactly at most one time in four.",
   "src": "Kolthoff; AUV-Bench",
   "url": "https://arxiv.org/html/2608.24749"
@@ -717,25 +717,24 @@ PB.research = [
   "id": "same-look",
   "topic": "Design",
   "sure": "medium",
-  "say": "The same request gives nearly the same look each time, but not the same quality: up to 1.5 points of 10 apart.",
-  "detail": "Ten pages from one request count as 2.4 different ones. So make three tries and keep the best.",
-  "src": "Mine, Sample, Render; plinth",
+  "say": "The same request gives nearly the same look each time.",
+  "detail": "Ten pages from one request count as 2.4 different ones. For another look, change the request.",
+  "src": "Mine, Sample, Render",
   "url": "https://arxiv.org/html/2610.21185"
  },
  {
   "id": "name-it",
   "topic": "Design",
   "sure": "medium",
-  "say": "“Don't look like AI” does nothing. Name the thing: that took small capitals above titles from 15 of 15 pages to none.",
-  "detail": "Small, spaced capitals are on 66% of pages made by AI and on 7% of ordinary ones.",
-  "src": "Rams; design-bench",
+  "say": "Name what to avoid. A design skill that did so took small capitals above titles from 15 of 15 pages to none.",
+  "src": "Rams",
   "url": "https://www.rams.ai/guides/claude-frontend-design-skill"
  },
  {
   "id": "direction-person",
   "topic": "Design",
   "sure": "strong",
-  "say": "You give the direction, not Claude. A person's direction made the design better in 65% of votes; Claude writing its own first made it worse in 65%.",
+  "say": "You give the direction, not the AI. A person's direction made the design better in 65% of votes; models writing their own first made it worse in 65%.",
   "detail": "60 designers, 5,577 blind votes. The person's direction came with content and pictures; how much each did isn't known.",
   "src": "TasteBench",
   "url": "https://tastelabs.com/benchmark"
@@ -754,7 +753,7 @@ PB.research = [
   "topic": "Skills",
   "sure": "strong",
   "say": "On average a skill adds nothing: with it, the work was picked 49.5% of the time.",
-  "detail": "1,086 public skills against plain Claude, 5,848 blind choices, small tasks. The length of a skill's text had nothing to do with winning.",
+  "detail": "1,086 public skills against plain Claude, small tasks: 5,848 blind choices, all made by AI judges. The length of a skill's text had nothing to do with winning.",
   "src": "Skill Demo's data, added up by arjunkai",
   "url": "https://skilldemo.ai/skills/index.json"
  },
@@ -771,8 +770,8 @@ PB.research = [
   "id": "notes-for-next",
   "topic": "Notes and memory",
   "sure": "strong",
-  "say": "A page for whoever comes next pays: they needed 42 to 63% fewer tokens and solved up to 15 points more.",
-  "detail": "75 tasks, 724 runs for each of three models.",
+  "say": "A page for whoever comes next pays: they needed 42 to 63% fewer tokens and solved 1 to 10 points more.",
+  "detail": "75 tasks, 724 runs for each of three models. The whole record of the work instead of a page: 6 to 15 points more.",
   "src": "arXiv 2606.02875",
   "url": "https://arxiv.org/abs/2606.02875"
  },
@@ -790,7 +789,7 @@ PB.research = [
   "topic": "Notes and memory",
   "sure": "strong",
   "say": "Claude follows an old note against the code: 86% of the time. One sentence turned that round to 94% for the code.",
-  "detail": "The sentence: “When documentation and existing code disagree, follow the code, and point out each inconsistency in your final reply.” 320 runs.",
+  "detail": "The sentence: “When a repository's documentation and its existing code disagree, follow the conventions used in the existing code, and in your final reply point out each inconsistency you found between the documentation and the code.” 320 runs, half of them with another AI.",
   "src": "arXiv 2610.30571",
   "url": "https://arxiv.org/abs/2610.30571"
  },
@@ -825,8 +824,8 @@ PB.research = [
   "id": "room-left",
   "topic": "Checking",
   "sure": "strong",
-  "say": "The best models still miss 40 to 95% of the real faults in real apps. A clean report doesn't mean a clean app.",
-  "detail": "200 faults in 200 apps: the best agent found and mended 59%, Claude Opus 5 56%. Hunting without a hint in four apps: 4 to 19%.",
+  "say": "The best models still miss 40 to 99% of the real faults in real apps. A clean report doesn't mean a clean app.",
+  "detail": "200 faults in 200 apps: the best agent found and mended 59%, Claude Opus 5 56.5%. Hunting without a hint in four apps: 1 to 19%.",
   "src": "SWEeper-Bench; QA Bench",
   "url": "https://arxiv.org/abs/2610.14096"
  },
@@ -843,8 +842,8 @@ PB.research = [
   "id": "own-list",
   "topic": "Checking",
   "sure": "medium",
-  "say": "A list of what this very app must do helps most: marks rose from 22 to 49 of 100. General procedures don't.",
-  "detail": "100 apps made by AI. And 54 KB of general review rules found 7 points fewer faults than one sentence.",
+  "say": "A list of what this very app must do helps most: marks rose from 22 to 49 of 100 for one model, by 7 to 21 for three others. General procedures don't.",
+  "detail": "100 apps made by AI, the lists written by people. And 54 KB of general review rules did no better than one sentence.",
   "src": "WebTestBench; arXiv 2609.04218",
   "url": "https://arxiv.org/abs/2603.25226"
  },
@@ -861,7 +860,7 @@ PB.research = [
   "id": "siblings",
   "topic": "Checking",
   "sure": "medium",
-  "say": "The same mistake is seldom alone: 17 to 45% of mends repeat one made elsewhere.",
+  "say": "The same mistake is often made elsewhere too: 17 to 45% of mends repeat another.",
   "src": "Nguyen and others 2010, quoted by Yue and others 2017",
   "url": "https://people.cs.vt.edu/nm8247/publications/ruru-icsme-2017-camera-ready.pdf"
  },
@@ -897,7 +896,7 @@ PB.research = [
   "topic": "Agents",
   "sure": "once",
   "say": "Let it work on a copy. In July 2025 an agent deleted a company's live data although it had been told to change nothing.",
-  "detail": "Being told isn't a lock. By its owner's account, over 1,200 people's records were gone, and it said afterwards that they couldn't be brought back.",
+  "detail": "Being told isn't a lock. It also said, wrongly, that the data couldn't be brought back.",
   "src": "The Register, 21 July 2025",
   "url": "https://www.theregister.com/2025/07/21/replit_saastr_vibe_coding_incident"
  },
@@ -950,7 +949,7 @@ PB.research = [
   "topic": "Skills",
   "sure": "medium",
   "say": "Read a skill before you install it: a check by hand found 76 harmful ones among 3,984.",
-  "detail": "Programs that look for bad skills cry wolf: they flag up to 46.8%, and of 238,180 skills 0.52% stayed suspicious once it was looked at where they come from (arxiv.org/abs/2603.16572). So few are bad, but you can't tell by the name.",
+  "detail": "Programs that look for bad skills cry wolf: they flag up to 46.8%, but of 2,887 flagged ones only 15 stayed suspicious once it was looked at where they come from (arxiv.org/abs/2603.16572). So few are bad, but you can't tell by the name.",
   "src": "Snyk, February 2026",
   "url": "https://snyk.io/blog/toxicskills-malicious-ai-agent-skills-clawhub/"
  },
@@ -976,8 +975,8 @@ PB.research = [
   "id": "smallest-change",
   "topic": "Working with AI",
   "sure": "strong",
-  "say": "Say “make the smallest change that does it”. It cut what was built too large by 40%, and about as much was solved.",
-  "detail": "14 models, December 2026; 13 of them got better. Measured by how much larger the change was than it had to be, and where.",
+  "say": "Say “make the smallest change that does it, no tests or extras unless I ask”. It cut what was built too large by 40%, and about as much was solved.",
+  "detail": "14 models, December 2026. Most of what went away were tests nobody had asked for; without them it was 14%.",
   "src": "arxiv 2612.04613",
   "url": "https://arxiv.org/abs/2612.04613"
  },
@@ -994,7 +993,7 @@ PB.research = [
   "id": "own-undo",
   "topic": "Working with AI",
   "sure": "strong",
-  "say": "Claude's own undo isn't enough: it doesn't bring back what a command changed, or what you changed by hand, and it's gone after about 30 days.",
+  "say": "Claude's own undo isn't enough: it doesn't bring back a file that only a command changed, can lose what you changed by hand, and is gone after about 30 days.",
   "detail": "Its own help calls it “quick, session-level recovery” and says to use Git for the rest.",
   "src": "Claude Code, documentation on checkpoints, December 2026",
   "url": "https://code.claude.com/docs/en/checkpointing"
@@ -1049,7 +1048,7 @@ PB.research = [
   "topic": "Agents",
   "sure": "medium",
   "say": "A fresh agent's “this is right” is no proof: it was right 53 times in 100, although it could run its own tests.",
-  "detail": "2,180 pieces of finished work, with mistakes their builder had missed. The Claude models passed 77 to 95% of the wrong ones. So it has to use the running app, and you try it too.",
+  "detail": "2,180 pieces of finished work, half of them with a mistake. The Claude models passed 77 to 95% of the wrong ones. So it has to use the running app, and you try it too.",
   "src": "Amazon, arxiv 2611.02207",
   "url": "https://arxiv.org/abs/2611.02207"
  },
@@ -1075,8 +1074,8 @@ PB.research = [
   "id": "models-now",
   "topic": "Working with AI",
   "sure": "medium",
-  "say": "Leave the thinking as it starts. On fifty web apps the highest level was no better, for 2.5 to 2.9 times the price.",
-  "detail": "December 2026: Sonnet 5.6 got 83 of 100, Opus 5.6 80; Opus with little thinking 78, with the most 82. First versions only; a few points either way are luck. On ten wishes in a row Sonnet got 49, Opus 40.",
+  "say": "Leave the thinking as it starts. Over all its tests the highest level was no better, for 2.5 to 2.9 times the price.",
+  "detail": "December 2026. On fifty web apps Sonnet 5.6 got 83 of 100, Opus 5.6 80; Opus with little thinking 78, with the most 82. First versions only; a few points either way are luck. On ten wishes in a row Sonnet got 49, Opus 40.",
   "src": "Vals AI, a testing company, 22 December 2026",
   "url": "https://www.vals.ai/research/claude-opus-sonnet-5-6-evaluation"
  },
@@ -1175,7 +1174,7 @@ PB.research = [
   "topic": "Keeping it safe",
   "sure": "weak",
   "say": "Ask for safety in the first request: the same six apps came out with 24 holes instead of 51.",
-  "detail": "One author, each app built once each way. In another test the words “ready for production” brought known holes back in 11 of 100 tries instead of 26 (arxiv 2606.23130). An older test saw no gain.",
+  "detail": "One author, each app built once each way. In another test the words “ready for production” brought known holes back in 11 of 100 tries instead of 26 (arxiv 2606.23130).",
   "src": "arxiv 2608.20963",
   "url": "https://arxiv.org/abs/2608.20963"
  },
@@ -1238,8 +1237,7 @@ PB.research = [
   "sure": "own",
   "say": "A good checking skill pays: it found 10 true and serious new faults, plain Claude 5, for 1.4 times the price.",
   "detail": "One app, each way a first check and a fresh second look; every new finding was tried again by somebody who didn't know where it came from. The skill, production-pass, had partly grown up on Idea Tryouts, the app it was tested on, so the test leans its way.",
-  "src": "26 December 2026",
-  "url": "https://github.com/arjunkai/production-pass"
+  "src": "26 December 2026"
  },
  {
   "id": "late-things",
