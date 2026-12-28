@@ -1,0 +1,65 @@
+- interview: Ask me until it is clear. You have an idea and it is still foggy.
+- hardest: Test the risky part first. Before any design. After the one page.
+- look-real: Show me real apps that do this. Before anything is drawn. Also when you don't know what you like.
+- content: Write the real texts. Before the first sample. The most useful half hour of the whole thing.
+- three: Make me three samples. You have real apps to look at, and the real texts. Now see it.
+- sample: One sample, the exact request. For a chat without agents, or to repeat arjunkai’s test. Send it from three new chats.
+- options: Show me three better versions. One part feels wrong and you can't say why.
+- into-app: Put the look into my app. You picked a sample. Now your real app should look like it.
+- type: Write down the look I picked. Right after you said “this is it”.
+- parts: One page with every button and box. Before drawing the rest of the pages.
+- map: List every screen. The sample is picked and you are about to build the real thing. Also for an app that already exists.
+- slice: Build one thing, to its end. For each piece of building work.
+- change: Change this. For anything small in an app that works.
+- plan: Make a plan I can read. The change doesn't fit in one sentence.
+- touches: What else does this change?. After a change, before you trust it.
+- lesson: Should we write this down?. Something surprised you and cost time.
+- notes: My notes from using it. You used it for real and wrote down what annoyed you.
+- bug: This is broken. Something doesn't work.
+- slow: It feels slow. It lags, takes long, or things pop up after the page is there.
+- cause: Find the real cause. It was mended before and came back, or the explanation sounds like a guess.
+- family: Look for the same mistake elsewhere. Right after a fault is mended.
+- unstick: We are stuck, start fresh. Two tries at the same thing didn't work.
+- fresh-eyes: Use it like a real person. It works for you and others will use it.
+- second-look: A second look: only what nobody tried. After the first report is in.
+- new-person: Try it as somebody new. You want to know whether people understand it.
+- newcomers: Help me watch three people use it. Nothing breaks any more, and you want to know whether people understand it.
+- break-it: Try to break it. Before anybody trusts it with their work.
+- numbers: Check the numbers. People will act on what it shows.
+- sort-findings: Sort what was found. The reports are in.
+- release: Get a new version ready. Everything you want in it is in.
+- question: Make my question sharp. You want research and the question is still wide.
+- research: Send agents to find out. The answer is spread over many places.
+- take-apart: Take a similar app apart. Another app does what yours does, and you want to know what to learn from it.
+- weigh: How sure is this?. Somebody claims something, including Claude.
+- blind-test: A fair test between two ways. Two ways to do something, and opinions differ.
+- decision: Write down what we decided. You decided something you may forget.
+- night-job: Work on this while I'm away. Overnight, or for a few hours.
+- split: Split this between agents. The job is large enough for several agents.
+- progress: Where are we?. Any time.
+- morning: The morning page. The end of a long piece of work.
+- handover: Hand over to the next chat. The talk is long, it is late, or another computer goes on.
+- pick-up: Pick up where we stopped. The first message of a new chat.
+- who-has-what: Two computers, one app. More than one chat or computer works on the same app.
+- plain-words: Make the words on the screen plain. A label, a line or a button sounds odd, or like an AI wrote it.
+- every-screen: Go over every screen. The look is right, but small things are off.
+- my-voice: An email that sounds like me. You write to a professor, a user, a friend, or a group.
+- lead-me: Lead me through it. You have to press through somebody else's site or a setting: an account, a key, a store.
+- worth-it: Should I install this?. Somebody recommends a skill, a plugin or a program.
+- keep-versions: Keep every version of my app. Once for each app, before the first line is built. Also for an app that exists already.
+- go-back: Go back to a version that worked. It worked before, and now it doesn't.
+- brief: Send one agent, well briefed. One question or one check that would fill your chat.
+- press-it: Use it and show me. After every change you can see.
+- read-manual: Read today's manual first. Before it uses a service or a part that may have changed.
+- what-may-it: What may you do without asking?. Once a month, or when it did something you didn't expect.
+- explain-it: Explain it to me as the owner. After each larger piece, and before you show the app to others.
+- plainest-way: Show me the plainest way to build it. Before the first line, when you don't know what to build it with.
+- data-copy-p: Copy my data every day. As soon as something is in it that you would miss.
+- find-keys: Find keys that shouldn't be there. Before the first upload, and before anybody else gets the app.
+- cap-bills: What could this cost me?. Before you give a service your card.
+- who-sees-p: Who can see what?. Before others use it.
+- find-holes: Try to break in. Before others use it. In a new chat.
+- tell-me-first: Tell me when it breaks. When others rely on it.
+- monthly-mends: Once a month: known holes. On the first of the month.
+- little-about-p: What do we keep about people?. Before strangers type something in.
+- go-online: Put it online for a few people. Others should be able to use it, on their phones too.

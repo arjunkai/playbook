@@ -1,0 +1,1008 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plant Log</title>
+<!-- The look: word for word the one in docs/design/picked/index.html. Don't change it here. -->
+<style>
+@font-face{
+  font-family:"Mona Sans";
+  src:url("fonts/mona-sans-wdth-opsz-wght.woff2") format("woff2");
+  font-weight:200 900;font-stretch:75% 125%;font-display:block;
+}
+:root{
+  --bg:#FBFCFA; --panel:#F0F4EE; --tile:#E2EBDD; --line:#DFE6DC; --edge:#C6D0C3;
+  --ink:#17221C; --mid:#4E5B53; --soft:#647067;
+  --water:#1A5FB4; --water-deep:#144C92; --water-pale:#E2ECF8;
+  --late:#B23C12; --late-pale:#FBE7DD; --bar:#A3BFA0;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{background:var(--bg)}
+body{margin:0;color:var(--ink);font:400 15px/1.45 "Mona Sans","Segoe UI",system-ui,sans-serif;
+  font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+h1,h2,p,ul,dl,dd{margin:0;padding:0}
+ul{list-style:none}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;padding:0}
+svg{display:block;flex:none}
+.ic{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:2px solid var(--water);outline-offset:2px}
+.wrap{max-width:1288px;margin:0 auto;padding:0 24px}
+
+/* bar */
+.bar{border-bottom:1px solid var(--line)}
+.bar .wrap{height:64px;display:flex;align-items:center;gap:36px}
+.brand{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:16px;letter-spacing:-.01em;border-radius:6px}
+.nav a{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px;border-radius:18px;color:var(--mid);font-weight:500}
+.nav a:hover{background:var(--panel)}
+.nav a[aria-current]{background:var(--panel);color:var(--ink)}
+.nav .n{color:var(--soft);font-weight:400}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:40px;padding:0 18px;border-radius:20px;font-weight:500;white-space:nowrap;transition:background .15s,border-color .15s}
+.btn.full{background:var(--water);color:#fff}
+.btn.full:hover{background:var(--water-deep)}
+.btn.line{border:1px solid var(--edge);background:var(--bg)}
+.btn.line:hover{border-color:var(--ink)}
+.bar .btn{margin-left:auto}
+.badge{display:inline-block;padding:3px 9px;border-radius:6px;font-size:13px;font-weight:500;line-height:18px;background:var(--panel);color:var(--mid);white-space:nowrap}
+.badge.late{background:var(--late-pale);color:var(--late)}
+.badge.done{background:none;color:var(--soft);padding-left:0}
+.art{background:var(--tile);border-radius:12px;display:grid;place-items:center;flex:none;overflow:hidden}
+.art svg{width:82%;height:82%}
+
+/* list */
+h1{font-size:30px;line-height:38px;font-weight:500;letter-spacing:-.022em}
+h2{font-size:17px;line-height:24px;font-weight:600;letter-spacing:-.008em}
+.list{padding-top:40px;padding-bottom:64px}
+.sum{display:flex;margin:18px 0 38px}
+.sum li{display:flex;align-items:baseline;gap:10px;padding-right:36px;margin-right:36px;border-right:1px solid var(--line);color:var(--mid)}
+.sum li:last-child{border:0;margin:0;padding:0}
+.sum b{font-size:34px;line-height:42px;font-weight:500;letter-spacing:-.03em;color:var(--ink)}
+.sum .late b{color:var(--late)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) 324px;gap:48px;align-items:start}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 222px 98px 100px 112px;column-gap:12px;align-items:center;position:relative;min-height:80px;border-bottom:1px solid var(--line)}
+.row.th{min-height:36px;font-size:13px;color:var(--soft);align-items:start}
+.row:not(.th)::before{content:"";position:absolute;inset:0 -14px;border-radius:12px;background:var(--panel);opacity:0;transition:opacity .12s}
+.row:not(.th):hover::before{opacity:.7}
+.row>*{position:relative}
+.row>.who{position:static}
+.row .cell,.row small{pointer-events:none}
+.who{display:flex;align-items:center;gap:14px;min-width:0}
+.who .art{width:52px;height:52px;position:relative}
+.who a{position:relative;font-weight:600;font-size:16px;line-height:22px;letter-spacing:-.006em}
+.row .who a{position:static}
+.row .who a::after{content:"";position:absolute;inset:0;border-radius:12px}
+.row .who a:focus-visible{outline:0}
+.row .who a:focus-visible::after{outline:2px solid var(--water);outline-offset:-2px}
+.who .txt{position:relative;min-width:0}
+.row .who .txt{position:static}
+.row .who a span,.row .who small{position:relative}
+.who small{display:block;font-size:14px;line-height:20px;color:var(--soft)}
+.row .btn{z-index:1;height:36px;padding:0 14px;font-size:14px;gap:6px;justify-self:end}
+.row .btn .ic{width:16px;height:16px;color:var(--water)}
+.row .btn:hover{border-color:var(--water)}
+.row .btn[aria-pressed=true]{background:var(--water-pale);border-color:var(--water-pale);color:var(--water-deep)}
+.row.ok .who .art,.row.ok .who .txt,.row.ok .cell{opacity:.62}
+.none{padding:28px 0;color:var(--mid);border-top:1px solid var(--line)}
+.later{background:var(--panel);border-radius:18px;padding:20px 20px 10px}
+.later h2{margin-bottom:10px}
+.day{display:grid;grid-template-columns:88px minmax(0,1fr);border-top:1px solid var(--line)}
+.day>span{padding-top:18px;font-size:14px;line-height:20px;color:var(--soft)}
+.day li{display:flex;align-items:center;gap:12px;min-height:56px;font-weight:500}
+.day li+li{border-top:1px solid var(--line)}
+.day .art{width:36px;height:36px;border-radius:9px}
+.day a:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* one plant */
+.item{padding-top:26px;padding-bottom:72px}
+.crumb{display:flex;align-items:center;gap:6px;color:var(--soft);font-size:14px}
+.crumb a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.crumb .ic{width:14px;height:14px}
+.crumb span{color:var(--ink)}
+.head{display:flex;align-items:center;gap:20px;margin:20px 0 26px}
+.head .art{width:88px;height:88px;border-radius:20px}
+.head p{color:var(--mid);font-size:16px;margin-top:2px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:solid var(--line);border-width:1px 0;padding:18px 0;margin-bottom:36px}
+.facts div{padding:0 20px;border-left:1px solid var(--line)}
+.facts div:first-child{padding-left:0;border:0}
+.facts dt{font-size:13px;color:var(--soft);margin-bottom:3px}
+.facts dd{font-weight:500}
+.facts dd+dd{font-weight:400;color:var(--mid)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 372px;gap:64px;align-items:start}
+.state{font-size:40px;line-height:46px;font-weight:500;letter-spacing:-.03em}
+.state.late{color:var(--late)}
+.state+p{color:var(--mid);margin-top:4px;font-size:16px}
+.chart{margin-top:34px}
+.cap{display:flex;align-items:baseline;gap:10px}
+.cap span{color:var(--soft);font-size:14px}
+.plot{position:relative;height:196px;margin-top:6px;padding-right:92px;border-bottom:1px solid var(--edge)}
+.rule{position:absolute;left:0;right:0;height:0;border-top:1px dashed var(--edge)}
+.rule span{position:absolute;right:0;top:-10px;width:84px;background:var(--bg);font-size:13px;line-height:20px;color:var(--soft);text-align:right}
+.bars{position:relative;height:100%;display:grid;grid-template-columns:repeat(12,1fr);gap:14px;align-items:end}
+.bars li{display:flex;flex-direction:column;align-items:center}
+.bars b{font-size:14px;line-height:20px;font-weight:500;background:var(--bg);padding:0 4px;margin-bottom:3px}
+.bars i{width:100%;background:var(--bar);border-radius:5px 5px 0 0}
+.bars .late b{color:var(--late)}
+.bars .late i{background:var(--late)}
+.ends{display:flex;justify-content:space-between;margin:8px 92px 0 0;font-size:13px;color:var(--soft)}
+.past{margin-top:44px}
+.past h2,.notes h2{padding-bottom:10px;border-bottom:1px solid var(--line)}
+.past li{display:grid;grid-template-columns:110px 150px 1fr;align-items:center;min-height:50px;border-bottom:1px solid var(--line)}
+.past li>:first-child{font-weight:500}
+.past li>:last-child{color:var(--mid)}
+.do{background:var(--panel);border-radius:20px;padding:20px 20px 8px}
+.do>.btn.full{width:100%;height:54px;border-radius:27px;font-size:16px;font-weight:600}
+.said{display:flex;align-items:center;justify-content:center;gap:8px;height:54px;border-radius:27px;background:var(--water-pale);color:var(--water-deep);font-weight:600;font-size:16px}
+.do ul{margin-top:10px}
+.do li+li{border-top:1px solid var(--line)}
+.act{display:flex;align-items:center;gap:12px;width:100%;height:54px;font-weight:500;text-align:left;border-radius:8px}
+.act .ic{color:var(--soft)}
+.act:hover .ic{color:var(--ink)}
+.act .go{margin-left:auto;width:16px;height:16px;transition:transform .15s}
+.act[aria-expanded=true] .go{transform:rotate(90deg)}
+.more{padding:0 0 16px;display:flex;gap:8px}
+.more .field{flex:1}
+.more.note{flex-direction:column;align-items:flex-end}
+.more.note .field{width:100%;flex:none}
+.notes{margin-top:36px}
+.notes li{padding:13px 0;border-bottom:1px solid var(--line)}
+.notes time{display:block;font-size:13px;color:var(--soft);margin-bottom:1px}
+.notes li p{overflow-wrap:anywhere}
+
+/* fields */
+.field{display:block;width:100%;height:44px;padding:0 14px;border:1px solid var(--edge);border-radius:10px;background:#fff}
+textarea.field{height:auto;min-height:72px;padding:10px 14px;resize:vertical}
+.field:hover{border-color:#9FAC9F}
+.field:focus{outline:2px solid var(--water);outline-offset:-1px;border-color:transparent}
+.field::placeholder{color:var(--soft);opacity:1}
+.more .btn{height:44px;border-radius:22px}
+
+/* new */
+.new{display:grid;grid-template-columns:1fr 1fr;height:100vh}
+.left{display:flex;flex-direction:column;height:100vh;min-width:0}
+.scroll{flex:1;overflow:auto;padding:28px 80px 24px 120px}
+.scroll .brand{margin-left:-72px}
+.scroll h1{margin:26px 0 20px}
+.sec{display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 24px;border-top:1px solid var(--line);padding:20px 0 22px}
+.sec>span{color:var(--mid);padding-top:1px}
+.f+.f{margin-top:16px}
+.lab{display:block;font-size:14px;line-height:20px;color:var(--mid);margin-bottom:6px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{padding:0}
+.hint{font-size:14px;color:var(--soft);margin-top:7px}
+.err{font-size:14px;color:var(--late);margin-top:7px}
+.pick{position:relative}
+.pick .field{padding-left:42px}
+.pick>.ic{position:absolute;left:14px;top:13px;color:var(--soft);pointer-events:none}
+.opts{position:absolute;z-index:5;left:0;right:0;top:50px;max-height:272px;overflow:auto;padding:6px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 36px -10px rgba(23,34,28,.24)}
+.opts li{display:flex;align-items:center;gap:12px;padding:6px 8px;border-radius:9px;cursor:pointer}
+.opts li.on{background:var(--panel)}
+.opts li[aria-selected=true]{font-weight:600}
+.opts li>.ic{margin-left:auto;color:var(--water)}
+.opts .art{width:32px;height:32px;border-radius:8px}
+.opts .no{cursor:default;color:var(--soft);padding:10px 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips input,.cards input,.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.chips label,.cards label,.seg label{position:relative;cursor:pointer}
+.chips span{display:flex;align-items:center;gap:6px;height:38px;padding:0 15px;border:1px solid var(--edge);border-radius:19px;background:#fff}
+.chips span .ic{width:15px;height:15px}
+.chips label:hover span,.cards label:hover span{border-color:#9FAC9F}
+.chips input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:500}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);background:var(--panel);border-radius:12px;padding:4px}
+.seg span{display:flex;align-items:center;justify-content:center;height:36px;border-radius:9px;color:var(--mid)}
+.seg input:checked+span{background:#fff;color:var(--ink);font-weight:500;box-shadow:0 1px 3px rgba(23,34,28,.16)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cards span{display:flex;align-items:center;gap:10px;height:48px;padding:0 14px;border:1px solid var(--edge);border-radius:10px;background:#fff;white-space:nowrap}
+.cards span::before{content:"";width:18px;height:18px;border-radius:50%;border:1px solid var(--edge);background:#fff;flex:none}
+.cards input:checked+span{border-color:var(--water);font-weight:500}
+.cards input:checked+span::before{border:5.5px solid var(--water)}
+.cards input:disabled+span{color:var(--soft);background:var(--panel);cursor:not-allowed}
+:is(.chips,.cards,.seg) input:focus-visible+span{outline:2px solid var(--water);outline-offset:2px}
+.sub{margin-top:10px}
+.step{display:flex;align-items:center;gap:8px}
+.step .field{width:76px;text-align:center;padding:0 6px;appearance:textfield;-moz-appearance:textfield}
+.step .field::-webkit-inner-spin-button{appearance:none}
+.step button{width:44px;height:44px;border:1px solid var(--edge);border-radius:10px;background:#fff;display:grid;place-items:center}
+.step button:hover{border-color:var(--ink)}
+.foot{display:flex;justify-content:flex-end;padding:16px 80px 20px;border-top:1px solid var(--line)}
+.foot .btn{height:46px;border-radius:23px;padding:0 28px;font-weight:600}
+.right{position:relative;background:var(--panel);display:grid;place-items:center;padding:72px 40px;min-width:0}
+.close{position:absolute;right:40px;top:28px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center}
+.close:hover{background:var(--tile)}
+.close .ic{width:24px;height:24px;stroke-width:1.4}
+.card{width:400px;max-width:100%;background:#fff;border-radius:22px;padding:10px 10px 0;box-shadow:0 24px 60px -28px rgba(23,34,28,.3)}
+.card .art{height:272px;border-radius:14px}
+.card .art svg{width:204px;height:204px}
+.card .in{padding:22px 18px 16px}
+.makes{font-size:23px;line-height:30px;font-weight:500;letter-spacing:-.018em;overflow-wrap:anywhere;text-wrap:balance}
+.card dl{margin-top:18px;border-top:1px solid var(--line);padding-top:12px}
+.card dl div{display:flex;justify-content:space-between;gap:20px;padding:4px 0}
+.card dt{color:var(--soft);white-space:nowrap}
+.card dd{text-align:right;overflow-wrap:anywhere;min-width:0}
+
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);display:flex;align-items:center;gap:18px;height:48px;padding:0 22px;border-radius:24px;background:var(--ink);color:#fff;white-space:nowrap;z-index:20;animation:up .2s ease-out}
+.toast button{font-weight:600;color:#A9CDF7}
+.toast button:hover{text-decoration:underline}
+@keyframes up{from{opacity:0;transform:translate(-50%,10px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+@media (max-width:1180px){
+  .two,.cols{grid-template-columns:minmax(0,1fr);gap:40px}
+  .scroll{padding-left:48px;padding-right:32px}.scroll .brand{margin-left:0}
+  .foot{padding-right:32px}
+  .facts{grid-template-columns:1fr 1fr;row-gap:18px}
+  .facts div:nth-child(odd){padding-left:0;border:0}
+}
+@media (max-width:820px){
+  .row{grid-template-columns:minmax(0,1fr) auto 112px}
+  .row .place,.row .last{display:none}
+  .sum{flex-direction:column;gap:4px}.sum li{border:0}
+  .new{display:block;height:auto}.left{height:auto}.right{padding:72px 20px}
+  .sec{grid-template-columns:1fr;row-gap:12px}
+  .bars{gap:5px}
+}
+</style>
+<!-- What the picked design has no part for: notices, plants that need an answer, all plants, copies. -->
+<style>
+.notice{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 18px;border-radius:12px;background:var(--panel);margin-bottom:24px}
+.notice.bad{background:var(--late-pale);color:var(--late);font-weight:500}
+.odd{margin-bottom:40px}
+.ask{display:flex;gap:8px;align-items:center;grid-column:2/-1;justify-self:end;z-index:1}
+.ask .field{width:76px;height:36px;padding:0 10px}
+.text{color:var(--mid);text-decoration:underline;text-underline-offset:3px;border-radius:4px}
+.text:hover{color:var(--ink)}
+.past .text{justify-self:end;font-size:14px}
+.more .lab{width:100%;margin:0}
+.more .lab .field{margin-top:4px;font-size:15px;color:var(--ink)}
+details{margin-top:48px;border-top:1px solid var(--line)}
+summary{cursor:pointer;padding:18px 0;font-size:17px;font-weight:600;border-radius:6px}
+.all li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 130px 190px;gap:12px;align-items:center;min-height:44px;border-top:1px solid var(--line);color:var(--mid)}
+.all a{font-weight:500;color:var(--ink);justify-self:start}
+.all a:hover{text-decoration:underline;text-underline-offset:3px}
+.row{grid-template-columns:minmax(0,1fr) 190px 92px 100px 148px}
+.two-do{display:flex;align-items:center;justify-content:flex-end;gap:14px;z-index:1}
+.row .text{font-size:14px}
+#app.wait .row .btn,#app.wait .row .text{opacity:.5;cursor:default}
+.skipped{margin-top:40px}
+.notice .btn{flex:none}
+.notice div{display:flex;gap:10px;flex:none}
+.act .badge{background:var(--late-pale);color:var(--late)}
+.more p{width:100%}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;padding-top:18px;padding-bottom:40px}
+footer span{margin-right:auto}
+@media (max-width:820px){.row{grid-template-columns:minmax(0,1fr) auto 148px}.notice{flex-wrap:wrap}.all li{grid-template-columns:minmax(0,1fr) auto}.all .place,.all .every{display:none}}
+</style>
+</head>
+<body>
+<!-- The example of the playbook. Four things differ from the app as it was made: a saved copy that somebody has tampered with isn't opened (a security check found that afterwards); the days of its list move along, so that it looks the same whenever you open it; the line about the two weeks of trying it is off; and it keeps what you enter under a name of its own. -->
+<div id="app"></div>
+<input type="file" id="file" accept=".json" hidden>
+<div id="say" role="status"></div>
+
+<!-- The list the app starts from, the first time it is opened: a copy of plants.csv. -->
+<script type="text/plain" id="start">
+name,kind,where it stands,last watered,every how many days
+Big monstera,Monstera deliciosa,"Living room, by the bookcase",2026-12-15,9
+Aunt Rosa's fern,Boston fern,Bathroom,2026-12-21,5
+Kitchen basil,Basil,Kitchen window,2026-12-24,2
+Peace lily,Spathiphyllum,Hallway,2026-12-19,7
+Little fig,"Ficus lyrata, a cutting",Study,2026-12-18,8
+String of pearls,Senecio rowleyanus,Kitchen window,2026-12-13,14
+Calathea,Calathea orbifolia,Bathroom,2026-12-21,6
+Lemon tree,Citrus limon,Balcony door,2026-12-20,8
+Orchid by the sink,Phalaenopsis,Kitchen window,2026-12-19,10
+Rubber plant,Ficus elastica,Living room,2026-12-18,12
+Snake plant,Dracaena trifasciata,Hallway,2026-12-10,24
+The old aloe,Aloe vera,Study,2026-12-12,21
+Spider plant,Chlorophytum comosum,Study,2026-12-23,8
+Baby spider,"Chlorophytum, a cutting",Study,2026-12-23,8
+Pothos on the shelf,Epipremnum aureum,Living room,2026-12-22,9
+Pothos in the kitchen,Epipremnum aureum,Kitchen window,2026-12-23,9
+Jade,Crassula ovata,Study,2026-12-14,20
+Christmas cactus,Schlumbergera,Living room,2026-12-22,10
+ZZ,Zamioculcas zamiifolia,Hallway,2026-12-11,25
+Heartleaf,Philodendron hederaceum,Living room,2026-12-22,9
+Dragon tree,Dracaena marginata,Living room,2026-12-20,13
+Umbrella plant,Schefflera arboricola,Hallway,2026-12-21,11
+Rosemary,Salvia rosmarinus,Balcony door,2026-12-22,14
+Mint,Mentha,Kitchen window,2026-12-25,9
+Prayer plant,Maranta leuconeura,Bathroom,2026-12-24,9
+Air plant,Tillandsia,Bathroom,2026-12-24,8
+Ivy,Hedera helix,Balcony door,2026-12-22,12
+Amaryllis,"Hippeastrum, resting until March",Study,2026-11-30,0
+Dahlia tubers,"Dahlia, resting until March",Study,2026-11-20,0
+Caladium,"Caladium, resting until March",Hallway,2026-11-15,0
+Begonia bulb,"Begonia, resting until March",Study,2026-11-28,0
+</script>
+<script>
+{const s=document.getElementById('start'),d=new Date(),t=Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()),n=t-Date.UTC(2026,11,26),march=Date.UTC(d.getFullYear(),2,1);
+if(n>0)s.textContent=s.textContent.replace(/(\d{4}-\d\d-\d\d),(\d+)/g,(x,on,every)=>new Date(Math.max(Date.parse(on)+n,every==='0'&&t>=march?march:0)).toISOString().slice(0,10)+','+every)}
+</script>
+
+<script>
+/* ---------- days: a day is a whole number, so clocks and time zones can't shift it ---------- */
+const now=()=>{const d=new Date();return Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5};
+const iso=n=>new Date(n*864e5).toISOString().slice(0,10);
+const fromIso=s=>{
+  if(!/^\d{4}-\d\d-\d\d$/.test(s||''))return null;
+  const n=Date.parse(s+'T00:00:00Z')/864e5;
+  return Number.isInteger(n)&&iso(n)===s?n:null;
+};
+// A day typed by hand: 12/25/26 arrives as the year 26 and means 2026. Any other year before 2000 is a slip.
+const century=s=>String(s).replace(/^00(?=\d\d-)/,'20');
+const typedDay=s=>{const n=fromIso(century(s));return n!=null&&n>=fromIso('2000-01-01')?n:null};
+const show=(n,o)=>new Date(n*864e5).toLocaleDateString('en-US',{timeZone:'UTC',...o});
+const short=n=>show(n,{month:'short',day:'numeric'});
+const long=n=>show(n,{month:'long',day:'numeric'});
+const dayWords=n=>long(n)+(Math.abs(TODAY-n)<300?'':show(n,{year:'numeric'}).replace(/^/,', ')); // with the year, if it isn't close by
+const weekday=n=>show(n,{weekday:'long'});
+const days=n=>n===1?'1 day':n+' days';
+const WORDS=['','one','two','three','four','five','six','seven','eight','nine','ten'];
+const lateWords=n=>`${WORDS[n]||n} ${n===1?'day':'days'} late`;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const $=(s,r=document)=>r.querySelector(s);
+let TODAY=now();
+
+/* ---------- the plants ----------
+   log: every watering {d: the day, on: the day it was entered, due: the day it was due}
+   every: days between waterings; 0 = resting until March 1
+   notes: {d, text}; note: one text without a day, from the first version */
+function csv(text){
+  return text.trim().split(/\r?\n/).map(line=>{
+    const out=[];let cell='',quoted=false;
+    for(let i=0;i<line.length;i++){
+      const c=line[i];
+      if(c==='"'){if(quoted&&line[i+1]==='"'){cell+='"';i++}else quoted=!quoted}
+      else if(c===','&&!quoted){out.push(cell);cell=''}
+      else cell+=c;
+    }
+    return [...out,cell].map(s=>s.trim());
+  });
+}
+function firstState(){
+  const plants=csv($('#start').textContent).slice(1).map(([name,kind,place,last,every],i)=>({
+    id:'p'+(i+1),name,kind:kind.replace(/, resting until March$/,''),place,
+    every:/^\d+$/.test(every)?+every:null,note:'',log:fromIso(last)==null?[]:[{d:last}]}));
+  return {v:1,first:true,plants,opened:[],copied:null,since:iso(TODAY)}; // first: nobody has said yet that starting from this list is right
+}
+const last=p=>{const all=p.log.map(e=>fromIso(e.d));return all.length&&!all.includes(null)?Math.max(...all):null};
+const goodEvery=n=>Number.isInteger(n)&&n>=0&&n<=365;
+function restEnd(p){ // the first March 1 after the last watering
+  const l=last(p),y=new Date(l*864e5).getUTCFullYear(),m=Date.UTC(y,2,1)/864e5;
+  return m>l?m:Date.UTC(y+1,2,1)/864e5;
+}
+function trouble(p){
+  const l=last(p);
+  if(l==null)return 'I can’t read when it was last watered.';
+  if(l>TODAY)return `Its last watering is in the future (${short(l)}).`;
+  if(!goodEvery(p.every))return 'I can’t read how often it needs water.';
+  return '';
+}
+const resting=p=>!trouble(p)&&p.every===0&&TODAY<restEnd(p);
+const waking=p=>!trouble(p)&&p.every===0&&TODAY>=restEnd(p);
+const due=p=>trouble(p)||!p.every?null:Math.max(last(p)+p.every,fromIso(p.from)??0);
+const thirsty=p=>due(p)!=null&&due(p)<=TODAY;
+const skipped=p=>thirsty(p)&&(fromIso(p.skip)??0)>TODAY;
+const wants=p=>thirsty(p)&&!skipped(p);
+const lateBy=p=>wants(p)?TODAY-due(p):0;
+const overdue=p=>thirsty(p)?TODAY-due(p):0; // also when skipped
+const comes=p=>skipped(p)?fromIso(p.skip):due(p); // the day it is next on the list
+const doneToday=p=>!trouble(p)&&!thirsty(p)&&p.log.some(e=>e.on===iso(TODAY));
+
+/* ---------- keeping it ---------- */
+const KEY='plant-log-example',BEFORE='plant-log-example-before';
+let state=null,broken='';
+const looksRight=s=>s&&s.v===1&&Array.isArray(s.opened)&&Array.isArray(s.plants)&&s.plants.every(p=>p&&typeof p.id==='string'&&typeof p.name==='string'&&Array.isArray(p.log)&&p.log.every(e=>e&&typeof e.d==='string')
+  &&(p.every==null||Number.isFinite(p.every))&&['kind','place','note','from','skip'].every(k=>p[k]==null||typeof p[k]==='string')); // what is not a number or a text could be code
+function load(){
+  broken='';
+  try{
+    const raw=localStorage.getItem(KEY);
+    if(raw==null){state=firstState();return}
+    const s=JSON.parse(raw);
+    if(!looksRight(s))throw 0;
+    state=mended(s);
+  }catch{state=null;broken='I can’t read your saved plants. Nothing has been deleted. Open your last copy to go on.'}
+}
+/* Before December 27 a date typed as 12/25/26 was saved in the year 26. */
+function mended(s){
+  for(const p of s.plants){
+    if(!p.log.some(e=>/^00\d\d-/.test(e.d)||/^00/.test(e.due||'')))continue;
+    for(const e of p.log){e.d=century(e.d);if(/^00/.test(e.due||''))delete e.due}
+    p.log=p.log.filter((e,i)=>p.log.findIndex(x=>x.d===e.d)===i);
+  }
+  return s;
+}
+/* What is typed but not saved yet, so leaving a page never loses it: note:<id>, change:<id>, wake:<id>, new */
+const TYPED='plant-log-example-typed';
+const readTyped=raw=>{try{const t=JSON.parse(raw);return t&&typeof t==='object'?t:{}}catch{return {}}};
+let typed={};try{typed=readTyped(localStorage.getItem(TYPED))}catch{}
+function keep(k,v){
+  if(v)typed[k]=v;else delete typed[k];
+  try{localStorage.setItem(TYPED,JSON.stringify(typed))}catch{}
+}
+let unsaved=false;
+function store(){
+  const raw=JSON.stringify(state);
+  try{localStorage.setItem(KEY,raw);unsaved=localStorage.getItem(KEY)!==raw}catch{unsaved=true}
+  return !unsaved;
+}
+/* Every change starts from what is saved now, so a second open window can't undo the first. */
+function change(fn,quiet){
+  if(!quiet)hold();
+  TODAY=now();load();
+  if(!state){draw();return false}
+  fn(state);
+  const ok=store();
+  if(!ok)load();
+  draw();
+  return ok;
+}
+const find=(s,id)=>s.plants.find(p=>p.id===id);
+const edit=(id,fn)=>change(s=>{const p=find(s,id);if(p)fn(p)});
+function water(id,day){
+  return edit(id,p=>{
+    if(p.log.some(e=>e.d===iso(day)))return;
+    const was=due(p);
+    // A day nobody can read, or one in the future, gives way to a real one.
+    p.log=p.log.filter(e=>fromIso(e.d)!=null&&fromIso(e.d)<=TODAY);
+    p.log.push({d:iso(day),on:iso(TODAY),...(was!=null&&{due:iso(was)})});
+  });
+}
+const unwater=(id,d)=>edit(id,p=>{p.log=p.log.filter(e=>e.d!==d)});
+function undoToday(id){
+  edit(id,p=>{
+    const i=p.log.findLastIndex(e=>e.on===iso(TODAY));
+    if(i>=0)p.log.splice(i,1);
+  });
+}
+const unskip=id=>edit(id,p=>{delete p.skip});
+function countOpening(){
+  if(document.visibilityState!=='visible'||!state)return;
+  const t=iso(now());
+  if(!state.opened.includes(t))change(s=>{if(!s.opened.includes(t))s.opened.push(t)},true);
+}
+
+/* ---------- drawings, all on a 64 grid ---------- */
+const G={dark:'#2C6144',mid:'#437F57',light:'#78A96F',vein:'#CBDFC0'};
+const leaf=(x,y,l,w,r,fill,vein)=>`<g transform="translate(${x} ${y}) rotate(${r})"><path fill="${fill}" d="M0 0C${w} ${-l*.25} ${w*.9} ${-l*.75} 0 ${-l}C${-w*.9} ${-l*.75} ${-w} ${-l*.25} 0 0Z"/>${vein?`<path d="M0 0V${-l*.86}" stroke="${vein}" stroke-width=".9" stroke-linecap="round"/>`:''}</g>`;
+const half=(x,y,l,w,r,fill)=>`<path transform="translate(${x} ${y}) rotate(${r})" fill="${fill}" d="M0 0C${w} ${-l*.25} ${w*.9} ${-l*.75} 0 ${-l}Z"/>`;
+const stem=(d,c=G.dark,w=1.8)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;
+const span=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const ART={
+  monstera(){
+    const cuts='<path d="M42 26.5Q52 25.5 63 27.5L63 32Q52 28.6 42 26.5Z"/><path d="M41 33.5Q50 35 62 42L59.500 46.500Q49 37.700 41 33.500Z"/><path d="M38 40.500Q44 44 54 54L49.500 58Q42.500 47.500 38 40.500Z"/><ellipse cx="37.500" cy="25.500" rx="1.900" ry="1"/><ellipse cx="37" cy="32.300" rx="1.700" ry=".9" transform="rotate(18 37 32.300)"/>';
+    const veins='<path d="M32 23Q42 20.500 51.500 20.500M32 28.500Q44 28.500 54 35M32 35Q42 38 48.500 46"/>';
+    const flip='transform="translate(64 0) scale(-1 1)"';
+    return `<g transform="rotate(-16 32 34)">${stem('M32 19Q32.500 10 38 3',G.mid,2)}
+      <path fill="${G.mid}" d="M32 18C27 8 10 9 7 24C4 40 18 52 32 59C46 52 60 40 57 24C54 9 37 8 32 18Z"/>
+      <path fill="${G.dark}" d="M32 18C37 8 54 9 57 24C60 40 46 52 32 59Z"/>
+      <g style="fill:var(--tile)">${cuts}<g ${flip}>${cuts}</g></g>
+      <g fill="none" stroke="${G.vein}" stroke-width=".7" stroke-linecap="round" opacity=".75">${veins}<g ${flip}>${veins}</g></g>
+      ${stem('M32 18.500V56',G.vein,1.2)}</g>`},
+  fern(){return `<g transform="rotate(16 32 34)">${stem('M32 63V9',G.dark,1.4)}${span(12,i=>{
+      const t=i/11,y=55-i*4.1,l=18*Math.sin(Math.PI*(.24+.68*t));
+      return leaf(32,y,l,3.6,64-t*16,G.mid)+leaf(32,y,l,3.6,-(64-t*16),G.light)})}${leaf(32,12,7,2.6,0,G.mid)}</g>`},
+  basil(){return stem('M32 62V22',G.mid)+leaf(32,49,26,12,72,G.dark,G.vein)+leaf(32,49,26,12,-72,G.mid,G.vein)
+      +leaf(32,37,24,12,46,G.mid,G.vein)+leaf(32,37,24,12,-46,G.light,G.vein)+leaf(32,28,23,10,0,G.dark,G.vein)},
+  lily(){return leaf(30,62,34,10,-46,G.dark,G.vein)+leaf(31,62,32,10,56,G.mid,G.vein)+stem('M30.500 62Q30 52 31 42',G.light,2)
+      +leaf(31,45,40,19,10,'#FFFFFF')+half(31,45,40,19,10,'#EEF3EA')+stem('M32.500 38L35 24','#DDB945',4.4)},
+  fig(){return `<g transform="rotate(12 32 34)">${stem('M32 54V62',G.mid,2.2)}
+      <path fill="${G.mid}" d="M32 55C43 55 44 46 41 40C39 35 51 31 51 19C51 9 41 6 32 6C23 6 13 9 13 19C13 31 25 35 23 40C20 46 21 55 32 55Z"/>
+      <path fill="${G.light}" d="M32 55C21 55 20 46 23 40C25 35 13 31 13 19C13 9 23 6 32 6Z"/>
+      <path fill="none" stroke="${G.vein}" stroke-width=".9" stroke-linecap="round" d="M32 55V10M32 47L38 43M32 47L26 43M32 37L43 28M32 37L21 28M32 28L46 18M32 28L18 18M32 19L41 11M32 19L23 11"/></g>`},
+  pearls(){return [[16,8],[32,10],[48,7]].map(([x,n],k)=>stem(`M${x} 3V${5+n*5.2}`,G.mid,1.1)
+      +span(n,i=>`<circle cx="${x+(i%2?2.700:-2.700)}" cy="${8+i*5.2}" r="3.700" fill="${(i+k)%3===0?G.light:(i+k)%3===1?G.mid:'#5E9563'}"/>`)).join('')},
+  calathea(){return `<g transform="rotate(12 32 34)">${stem('M32 63V54',G.mid,2)}${leaf(32,57,50,24,0,'#8DBB80')}
+      ${span(6,i=>{const y=50-i*6.4,l=[11,15,16.500,15.500,12.500,8][i];return leaf(32,y,l,3.6,52,G.dark)+leaf(32,y,l,3.6,-52,G.dark)})}
+      ${stem('M32 57V12',G.vein,1.1)}</g>`},
+  lemon(){return stem('M32 26Q32 16 29 7','#6B7F55',2)+leaf(31,16,26,10,68,G.mid,G.vein)+leaf(30.500,13,22,9,-74,G.dark,G.vein)
+      +`<path fill="#EBC93F" d="M32 23C44 23 48 32 48 41C48 50 41 54 36 56Q32 61 28 56C23 54 16 50 16 41C16 32 20 23 32 23Z"/>
+      <path fill="none" stroke="#F8E48F" stroke-width="2.400" stroke-linecap="round" d="M21.500 41C21.500 35 24 31 27 29.500"/>`},
+  orchid(){return leaf(32,33,25,12,0,'#CF82AC')+leaf(32,33,25,12,132,'#CF82AC')+leaf(32,33,25,12,-132,'#CF82AC')
+      +leaf(32,33,27,21,70,'#E9B2CD')+leaf(32,33,27,21,-70,'#E9B2CD')+leaf(32,32,15,11,180,'#A93F74')+'<circle cx="32" cy="32" r="3" fill="#EBC93F"/>'},
+  rubber(){return `<g transform="rotate(-14 32 34)">${stem('M32 63V54','#A8584A',2.2)}${leaf(32,58,53,23,0,'#23503A')}${half(32,58,53,23,0,'#34694B')}
+      ${stem('M32 58V11','#D79A86',1.3)}</g>`},
+  cactus(){
+    const cx=32,cy=28,r=21,rad=Math.PI/180;
+    const rib=f=>`<path d="M${cx} ${cy-r}A${r*Math.abs(f)} ${r} 0 0 ${f>0?1:0} ${cx} ${cy+r}"/>`;
+    const spines=[-.87,-.48,0,.48,.87].map(f=>span(6,i=>{
+      const a=(62-i*20)*rad,x=cx+r*f*Math.cos(a),y=cy-r*Math.sin(a);
+      return `M${(x-1.7).toFixed(1)} ${(y-1.1).toFixed(1)}L${x.toFixed(1)} ${y.toFixed(1)}L${(x+1.7).toFixed(1)} ${(y-1.1).toFixed(1)}M${x.toFixed(1)} ${y.toFixed(1)}V${(y+1.9).toFixed(1)}`})).join('');
+    return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${G.mid}"/>
+      <g fill="none" stroke="${G.dark}" stroke-width="1.300">${[-.69,-.25,.25,.69].map(rib).join('')}</g>
+      <path d="${spines}" fill="none" stroke="#F0D27A" stroke-width=".85" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="32" cy="8" rx="6.500" ry="2.300" fill="#F0D27A"/>
+      <path fill="#A9B8B5" d="M16 47H48L45 60Q44.600 62 42.500 62H21.500Q19.400 62 19 60Z"/><rect x="13.500" y="42" width="37" height="7" rx="2" fill="#C3CFCB"/>`}
+};
+Object.assign(ART,{
+  blades(){return leaf(32,60,34,8,-34,G.mid)+leaf(32,60,34,8,34,G.dark)+leaf(32,60,46,9,-14,G.dark,G.vein)+leaf(32,60,50,9,12,G.mid,G.vein)},
+  arching(){return [-78,-52,-26,0,26,52,78].map((r,i)=>leaf(32,52,i===3?44:36,5,r,i%2?G.light:G.mid,G.vein)).join('')},
+  heart(){return stem('M32 20Q32 10 38 4',G.mid,2)+`<path fill="${G.mid}" d="M32 20C26 8 8 12 9 29C10 44 26 50 32 60C38 50 54 44 55 29C56 12 38 8 32 20Z"/><path fill="${G.light}" d="M32 20C26 8 8 12 9 29C10 44 26 50 32 60Z"/>`+stem('M32 20V54',G.vein,1.1)},
+  bulb(){return leaf(32,34,28,8,-18,G.mid)+leaf(32,34,28,8,18,G.light)+'<path fill="#B98A5E" d="M32 28C36 36 48 38 48 48C48 57 41 60 32 60C23 60 16 57 16 48C16 38 28 36 32 28Z"/>'}
+});
+const LOOKS=[[/monstera/i,'monstera'],[/fern/i,'fern'],[/spathiphyllum|peace lily/i,'lily'],[/lyrata/i,'fig'],[/rowleyanus|pearls/i,'pearls'],
+  [/calathea|maranta/i,'calathea'],[/citrus|lemon/i,'lemon'],[/phalaenopsis|orchid/i,'orchid'],[/ficus elastica/i,'rubber'],[/cactus|schlumbergera/i,'cactus'],
+  [/trifasciata|aloe/i,'blades'],[/chlorophytum|marginata|tillandsia/i,'arching'],[/epipremnum|philodendron|hedera/i,'heart'],
+  [/hippeastrum|dahlia|caladium|begonia/i,'bulb']];
+const art=kind=>`<span class="art" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none">${ART[LOOKS.find(([r])=>r.test(kind))?.[1]||'basil']()}</svg></span>`;
+const ICON={
+  drop:'<path d="M12 3.500S5.500 10.300 5.500 14.700a6.500 6.500 0 0 0 13 0C18.500 10.300 12 3.500 12 3.500Z"/>',
+  check:'<path d="m5 12.500 4.500 4.500L19 7.500"/>', plus:'<path d="M12 5v14M5 12h14"/>', minus:'<path d="M5 12h14"/>',
+  go:'<path d="m9 5 7 7-7 7"/>', x:'<path d="M5 5l14 14M19 5 5 19"/>',
+  cal:'<rect x="4" y="5.500" width="16" height="14.500" rx="3"/><path d="M4 10.500h16M8.500 3v4M15.500 3v4"/>',
+  skip:'<path d="M4 12h12M11 7l5 5-5 5M20 5v14"/>',
+  pen:'<path d="M4.500 19.500 5.500 15 16 4.500l3.500 3.500L9 18.500ZM13.500 7l3.500 3.500"/>',
+  find:'<circle cx="11" cy="11" r="6.500"/><path d="m16 16 4.500 4.500"/>',
+  back:'<path d="M9 5 4 10l5 5M4 10h10a5.500 5.500 0 0 1 0 11h-3" transform="translate(0 -1)"/>',
+  set:'<path d="M4 8h9M17 8h3M4 16h3M11 16h9"/><circle cx="15" cy="8" r="2"/><circle cx="9" cy="16" r="2"/>'
+};
+const ic=(k,c='')=>`<svg class="ic ${c}" viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg>`;
+const brand=`<a class="brand" href="#list"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path fill="${G.dark}" d="M13 1S3.500 10.600 3.500 16a9.500 9.500 0 0 0 19 0C22.500 10.600 13 1 13 1Z"/><path d="M13 22.500V11.500M13 18.500l4-3.600M13 16l-3.600-3.200" fill="none" stroke="#fff" stroke-width="1.600" stroke-linecap="round"/></svg>Plant Log</a>`;
+
+/* ---------- shared bits ---------- */
+const app=$('#app');
+/* After a change the page moves up under the mouse. For one second no button in it can be pressed,
+   so a double press never reaches the next plant. */
+let holding;
+const release=()=>{clearTimeout(holding);app.classList.remove('wait')};
+function hold(){release();app.classList.add('wait');holding=setTimeout(release,1000)}
+app.addEventListener('click',e=>{if(app.classList.contains('wait')&&e.target.closest('button')){e.preventDefault();e.stopPropagation()}},true);
+app.addEventListener('keydown',e=>{if(e.repeat&&e.key==='Enter'&&e.target.closest('button'))e.preventDefault()},true); // Enter held down
+const bar=()=>{const n=state.plants.filter(wants).length;return `<header class="bar"><div class="wrap">${brand}
+  <nav class="nav" aria-label="Menu"><a href="#list" aria-current="${route().page==='list'?'page':'true'}">Today ${n?`<span class="n">${n}</span>`:''}</a></nav>
+  <a class="btn line" href="#new">${ic('plus')}Add a plant</a></div></header>`};
+const notSaved=()=>unsaved?'<div class="notice bad" role="alert">That was not saved: the browser can’t store it. Write it down, then close this window and open Plant Log again.</div>':'';
+const link=p=>'#item/'+esc(p.id);
+const status=p=>trouble(p)?'Needs a look':resting(p)?'Resting until March':waking(p)?'Rest is over':skipped(p)?'Skipped until tomorrow'
+  :wants(p)?(lateBy(p)?days(lateBy(p))+' late':'Wants water today'):`Next ${short(due(p))}`;
+let toastTimer;
+function toast(text,onUndo){
+  clearTimeout(toastTimer);
+  $('#say').innerHTML=`<div class="toast"><span>${esc(text)}</span>${onUndo?'<button type="button">Undo</button>':''}</div>`;
+  if(onUndo)$('#say button').onclick=()=>{hush();onUndo()};
+  toastTimer=setTimeout(hush,8000);
+}
+function hush(){clearTimeout(toastTimer);$('#say').innerHTML=''}
+
+/* The two-week trial from docs/one-page.md */
+const TRIAL=[Infinity,Infinity];
+function trial(){
+  const [a,b]=TRIAL;if(TODAY<a)return '';
+  const inside=d=>d!=null&&d>=a&&d<=b;
+  const end=Math.min(TODAY,b);
+  const opened=state.opened.filter(d=>inside(fromIso(d))).length;
+  let worst=0;
+  for(const p of state.plants){
+    for(const e of p.log){const w=fromIso(e.due),d=fromIso(e.d);if(inside(d)&&w>=a)worst=Math.max(worst,d-w)}
+    if(thirsty(p)&&due(p)>=a)worst=Math.max(worst,end-due(p));
+  }
+  return `Trial: opened on ${opened} of ${end-a+1} mornings, ${worst?`the most overdue plant was ${days(worst)} late`:'no plant late'}.`;
+}
+
+/* ---------- today ---------- */
+function listPage(){
+  const all=[...state.plants].sort((a,b)=>(due(a)??1e9)-(due(b)??1e9));
+  const rows=all.filter(wants),want=rows.length,late=all.filter(overdue).length,skips=all.filter(skipped),rest=all.filter(resting).length;
+  const odd=all.filter(trouble),wake=all.filter(waking);
+  const later=all.filter(p=>!wants(p)&&comes(p)>TODAY&&comes(p)<TODAY+7).sort((a,b)=>comes(a)-comes(b));
+  const byDay=[...new Set(later.map(comes))];
+  const lastCopy=fromIso(state.copied)??fromIso(state.since)??TODAY;
+  const copyDue=TODAY-lastCopy>=7&&state.plants.some(p=>p.log.some(e=>e.on&&fromIso(e.on)>=lastCopy));
+  const who=p=>`<div class="who">${art(p.kind)}<div class="txt"><a href="${link(p)}"><span>${esc(p.name)}</span></a><small>${esc(p.kind)}</small></div></div>`;
+  app.innerHTML=bar()+`<main class="wrap list">
+    ${notSaved()}
+    ${state.first?`<div class="notice"><span><b>This is the list Plant Log came with.</b> Nothing you entered before is in this browser. If you have used Plant Log already, open it in the browser you used then, or open your last copy.</span><div><button type="button" class="btn line" data-do="open">Open a copy</button><button type="button" class="btn line" data-do="begin">Start from this list</button></div></div>`:''}
+    ${copyDue?`<div class="notice"><span>${state.copied?`Your last copy is ${days(TODAY-lastCopy)} old.`:'You have no copy of your plants yet.'} Save one, in case the browser’s data is ever cleared.</span><button type="button" class="btn line" data-do="copy">Save a copy</button></div>`:''}
+    <h1>${weekday(TODAY)}, ${long(TODAY)}</h1>
+    <ul class="sum">
+      <li><b>${want}</b>of ${all.length} ${want===1?'wants':'want'} water today</li>
+      <li class="${late?'late':''}"><b>${late}</b>${late===1?'is':'are'} late</li>
+      ${skips.length?`<li><b>${skips.length}</b>${skips.length===1?'is':'are'} skipped until tomorrow</li>`:''}
+      ${rest?`<li><b>${rest}</b>${rest===1?'is':'are'} resting until March</li>`:''}
+    </ul>
+    <div class="two">
+      <div>
+      ${odd.length?`<section class="odd" aria-label="Needs a look"><h2>I can’t tell if these want water</h2>${odd.map(p=>`<div class="row">${who(p)}<div class="ask"><span class="badge late">${trouble(p)}</span><a class="btn line" href="${link(p)}">Fix</a></div></div>`).join('')}</section>`:''}
+      ${wake.length?`<section class="odd" aria-label="Rest is over"><h2>Rest is over: how often do these want water?</h2>${wake.map(p=>`<div class="row">${who(p)}<form class="ask" data-wake="${esc(p.id)}">Every <input class="field" type="number" min="1" max="365" required value="${esc(typed['wake:'+p.id])}" aria-label="Days between waterings for ${esc(p.name)}"> days <button class="btn line">Save</button></form></div>`).join('')}</section>`:''}
+      <section aria-label="Water today">
+        ${rows.length?`<div class="row th"><span>Plant</span><span class="place">Where it stands</span><span class="last">Last watered</span><span>Due</span><span></span></div>
+        ${rows.map(p=>{const l=lateBy(p);return `<div class="row">
+          ${who(p)}
+          <span class="cell place">${esc(p.place)}</span><span class="cell last">${short(last(p))}</span>
+          <span class="cell"><span class="badge ${l?'late':''}">${l?days(l)+' late':'Today'}</span></span>
+          <div class="two-do"><button type="button" class="text" data-skip="${esc(p.id)}" aria-label="${esc(p.name)}: skip until tomorrow" title="Skip until tomorrow">Skip</button><button type="button" class="btn line" data-water="${esc(p.id)}" aria-label="${esc(p.name)}: water">${ic('drop')}Water</button></div>
+        </div>`}).join('')}`:`<p class="none">${skips.length?'Nothing else wants water today.':'Nothing wants water today.'}</p>`}
+      </section>
+      ${skips.length?`<section class="skipped" aria-label="Skipped until tomorrow"><h2>Skipped until tomorrow</h2>${skips.map(p=>`<div class="row">${who(p)}<div class="ask"><span class="badge ${overdue(p)?'late':''}">${overdue(p)?days(overdue(p))+' late':'Due today'}</span><button type="button" class="btn line" data-unskip="${esc(p.id)}" aria-label="${esc(p.name)}: put back on today’s list">Put back</button></div></div>`).join('')}</section>`:''}
+      </div>
+      ${later.length?`<aside class="later"><h2>Later this week</h2>${byDay.map(d=>`<div class="day"><span>${weekday(d)}</span><ul>${
+        later.filter(p=>comes(p)===d).map(p=>`<li>${art(p.kind)}<a href="${link(p)}">${esc(p.name)}</a></li>`).join('')}</ul></div>`).join('')}</aside>`:''}
+    </div>
+    <details id="all" ${$('#all')?.open?'open':''}><summary>All ${all.length} plants</summary><ul class="all">${all.map(p=>`<li><a href="${link(p)}">${esc(p.name)}</a><span class="place">${esc(p.place)}</span><span class="every">${p.every?'Every '+days(p.every):''}</span><span>${status(p)}</span></li>`).join('')}</ul></details>
+    </main>
+    <footer><div class="wrap"><span>${trial()}</span><button type="button" class="text" data-do="copy">Save a copy</button><button type="button" class="text" data-do="open">Open a copy</button>${before()?'<button type="button" class="text" data-do="back">Bring back the list from before the copy</button>':''}</div></footer>`;
+  app.querySelectorAll('[data-water]').forEach((b,i)=>b.onclick=()=>{
+    const id=b.dataset.water,name=find(state,id).name;
+    hush();
+    if(!water(id,now()))return;
+    const left=app.querySelectorAll('[data-water]');
+    left[Math.min(i,left.length-1)]?.focus({preventScroll:true});
+    toast(`${name} is watered, next on ${long(due(find(state,id)))}.`,()=>undoToday(id));
+  });
+  app.querySelectorAll('[data-skip]').forEach(b=>b.onclick=()=>{
+    const id=b.dataset.skip,name=find(state,id).name;
+    hush();
+    if(edit(id,p=>{p.skip=iso(TODAY+1)}))toast(`${name} is skipped until tomorrow.`,()=>unskip(id));
+  });
+  app.querySelectorAll('[data-unskip]').forEach(b=>b.onclick=()=>{hush();unskip(b.dataset.unskip)});
+  app.querySelectorAll('[data-wake]').forEach(f=>{
+    const id=f.dataset.wake,box=$('input',f);
+    box.oninput=()=>keep('wake:'+id,box.value);
+    f.onsubmit=e=>{
+      e.preventDefault();const n=Number(box.value);
+      // The long rest is not lateness: it is due from today.
+      keep('wake:'+id);
+      if(!edit(id,p=>{p.every=n;p.from=iso(TODAY)})){keep('wake:'+id,String(n));draw()}
+    };
+  });
+}
+
+/* ---------- one plant ---------- */
+let openAct=null; // null: whatever is half typed; '': closed by hand
+function itemPage(p){
+  openAct??=typed['note:'+p.id]?'note':typed['change:'+p.id]?'change':null;
+  const id=p.id,open=openAct,l=lateBy(p),lastDay=last(p),odd=trouble(p),done=doneToday(p);
+  const state_=odd?'Needs a look':l?days(l)+' late':wants(p)?'Wants water today':skipped(p)?'Skipped until tomorrow':resting(p)?'Resting until March':waking(p)?'Rest is over'
+    :lastDay===TODAY?'Watered today':'Next on '+long(due(p));
+  const bits=[];
+  if(odd)bits.push(odd);
+  else{
+    if(skipped(p)&&overdue(p))bits.push(`${days(overdue(p))} late.`);
+    if(overdue(p))bits.push(`Was due ${short(due(p))}.`);
+    if(lastDay!==TODAY)bits.push(`Last watered ${short(lastDay)}.`);
+    else if(due(p))bits.push(`Next on ${long(due(p))}.`);
+    if(waking(p))bits.push('Say how often it wants water under “Change this plant”.');
+  }
+  const facts=[p.place&&['Where it stands',p.place],p.every&&['Water',`Every ${days(p.every)}`]].filter(Boolean);
+  const past=[...p.log].sort((a,b)=>a.d<b.d?1:-1);
+  const gaps=odd?[]:past.map((e,i)=>past[i+1]?fromIso(e.d)-fromIso(past[i+1].d):null).filter(Boolean).slice(0,12).reverse();
+  const unit=172/Math.max(12,p.every||0,...gaps);
+  const lateThen=e=>fromIso(e.due)==null||fromIso(e.d)==null?0:Math.max(0,fromIso(e.d)-fromIso(e.due));
+  const when=s=>{const n=fromIso(s);return n==null?esc(s):iso(n).slice(0,4)===iso(TODAY).slice(0,4)||TODAY-n<300?short(n):show(n,{month:'short',day:'numeric',year:'numeric'})};
+  const notes=[...(p.notes||[]),...(p.note?[{d:'',text:p.note}]:[])];
+  const acts=[];
+  if(done||skipped(p))acts.push(['undo','back','Undo']);
+  acts.push(['day','cal','Watered on another day',1]);
+  if(wants(p))acts.push(['skip','skip','Skip until tomorrow']);
+  acts.push(['note','pen','Write a note',1],['change','set','Change this plant',1],['remove','x','Remove this plant',1]);
+  const half=typed['change:'+id]||p;
+  const form={
+    day:`<form class="more" data-form="day"><input class="field" type="date" aria-label="Day it was watered" required max="${iso(TODAY)}" value="${iso(TODAY-1)}"><button class="btn full" style="width:auto;font-size:15px">Save</button></form>`,
+    note:`<form class="more note" data-form="note"><textarea class="field" rows="3" aria-label="Note" required>${esc(typed['note:'+id])}</textarea><button class="btn full" style="width:auto;font-size:15px">Save</button></form>`,
+    change:`<form class="more note" data-form="change">
+      <label class="lab">Name<input class="field" name="name" required maxlength="60" value="${esc(half.name)}"></label>
+      <label class="lab">Kind<input class="field" name="kind" maxlength="80" value="${esc(half.kind)}"></label>
+      <label class="lab">Where it stands<input class="field" name="place" maxlength="60" value="${esc(half.place)}"></label>
+      <label class="lab">Days between waterings<input class="field" name="every" type="number" min="${p.every===0?0:1}" max="365" required value="${esc(half.every)}"></label>
+      <button class="btn full" style="width:auto;font-size:15px">Save</button></form>`,
+    remove:`<form class="more note" data-form="remove"><p>Remove ${esc(p.name)}, with its ${p.log.length===1?'one watering':p.log.length+' waterings'}${notes.length?' and its notes':''}? Later on, only a copy you saved can bring it back.</p><button class="btn line">Remove it</button></form>`};
+  app.innerHTML=bar()+`<main class="wrap item">
+    ${notSaved()}
+    <nav class="crumb" aria-label="You are here"><a href="#list">Today</a>${ic('go')}<span>${esc(p.name)}</span></nav>
+    <div class="head">${art(p.kind)}<div><h1>${esc(p.name)}</h1><p>${esc(p.kind)}</p></div></div>
+    <dl class="facts">${facts.map(([k,a])=>`<div><dt>${k}</dt><dd>${esc(a)}</dd></div>`).join('')}</dl>
+    <div class="cols">
+      <div>
+        <p class="state ${l||odd?'late':''}">${state_}</p><p>${bits.join(' ')}</p>
+        ${gaps.length>1&&p.every?`<section class="chart"><div class="cap"><h2>Days between waterings</h2><span>the last ${gaps.length===12?'twelve':WORDS[gaps.length]||gaps.length} times</span></div>
+          <div class="plot"><div class="rule" style="bottom:${p.every*unit}px"><span>every ${p.every}</span></div>
+          <ul class="bars">${gaps.map(g=>`<li class="${g>p.every?'late':''}"><b>${g}</b><i style="height:${g*unit}px"></i></li>`).join('')}</ul></div>
+          <div class="ends"><span>Oldest</span><span>${short(lastDay)}</span></div></section>`:''}
+        <section class="past"><h2>Watered before</h2><ul>${past.map(e=>`<li><span>${when(e.d)}</span><span>${lateThen(e)?`<span class="badge late">${lateWords(lateThen(e))}</span>`:''}</span>${past.length>1?`<button type="button" class="text" data-unwater="${esc(e.d)}" aria-label="Delete the watering on ${when(e.d)}">Delete</button>`:'<span></span>'}</li>`).join('')}</ul></section>
+      </div>
+      <div>
+        <section class="do" aria-label="What you can do">
+          ${lastDay===TODAY||done?`<p class="said">${ic('check')}Watered ${lastDay===TODAY?'today':short(lastDay)}</p>`:`<button type="button" class="btn full" data-act="now">${ic('drop')}Watered just now</button>`}
+          <ul>${acts.map(([k,i,t,f])=>`<li><button type="button" class="act" data-act="${k}" ${f?`aria-expanded="${open===k}"`:''}>${ic(i)}${t}${typed[k+':'+id]?'<span class="badge">Not saved yet</span>':''}${f?ic('go','go'):''}</button>${f&&open===k?form[k]:''}</li>`).join('')}</ul>
+        </section>
+        <section class="notes"><h2>Notes</h2>${notes.length?`<ul>${notes.map(n=>`<li>${n.d?`<time>${when(n.d)}</time>`:''}<p>${esc(n.text)}</p></li>`).join('')}</ul>`:'<p class="hint">No notes yet.</p>'}</section>
+      </div>
+    </div></main>`;
+  const focus=s=>($(s)||$('.act'))?.focus({preventScroll:true});
+  app.querySelectorAll('[data-act]').forEach(b=>b.onclick=()=>{
+    const k=b.dataset.act,isForm=k in form;hush();
+    openAct=!isForm?null:open===k?'':k;
+    if(k==='now'){water(id,now());focus('.act')}
+    else if(k==='undo'){skipped(p)?unskip(id):undoToday(id);focus('[data-act=now]')}
+    else if(k==='skip'){if(edit(id,x=>{x.skip=iso(TODAY+1)}))toast(`${p.name} is skipped until tomorrow.`,()=>unskip(id));focus('.act')}
+    else{draw();focus(openAct&&k!=='remove'?'.more .field':`[data-act=${k}]`);$('.more')?.scrollIntoView({block:'nearest'})}
+  });
+  app.querySelectorAll('[data-unwater]').forEach(b=>b.onclick=()=>{
+    const e=p.log.find(x=>x.d===b.dataset.unwater);
+    if(unwater(id,e.d))toast(`The watering on ${when(e.d)} is deleted.`,()=>edit(id,x=>{x.log.push(e)}));
+  });
+  const f=$('[data-form]');
+  const draft=f&&f.dataset.form+':'+id;
+  if(f?.dataset.form==='note')f.oninput=()=>{const v=$('.field',f).value;keep(draft,v.trim()&&v)};
+  if(f?.dataset.form==='change')f.oninput=()=>{
+    const g=Object.fromEntries(new FormData(f));
+    keep(draft,Object.keys(g).some(k=>g[k]!==String(p[k]??''))&&g);
+  };
+  if(f)f.onsubmit=e=>{
+    e.preventDefault();
+    if(f.dataset.form==='remove'){
+      const at=state.plants.findIndex(x=>x.id===id),kept=state.plants[at],half=['note:'+id,'change:'+id].map(k=>[k,typed[k]]);
+      if(change(s=>{s.plants=s.plants.filter(x=>x.id!==id)})){
+        half.forEach(([k])=>keep(k));
+        leave('#list',[`${p.name} is removed.`,()=>{half.forEach(([k,v])=>keep(k,v));change(s=>{s.plants.splice(at,0,kept)})}]);
+      }
+      return;
+    }
+    const box=$('.field',f),v=box.value.trim();if(!v)return;
+    let ok;const was=openAct,had=typed[draft];
+    const again=()=>{openAct=null;keep(draft)};
+    const no=t=>{box.setCustomValidity(t);box.reportValidity();box.oninput=()=>box.setCustomValidity('')};
+    if(f.dataset.form==='day'){
+      const d=typedDay(v);
+      if(d==null)return no('That year is too long ago. Check it.');
+      if(d>now())return no('That day is still to come.');
+      if(p.log.some(x=>x.d===iso(d)))return no('That day is already there.');
+      again();ok=water(id,d);
+      if(ok)toast(`${p.name}: watered on ${dayWords(d)}.`,()=>unwater(id,iso(d)));
+    }else if(f.dataset.form==='note'){
+      again();ok=edit(id,x=>{(x.notes??=[]).unshift({d:iso(TODAY),text:v})});
+    }else{
+      const g=Object.fromEntries(new FormData(f)),n=Number(g.every);
+      again();ok=edit(id,x=>{
+        if(x.every===0&&n>0)x.from=iso(TODAY);
+        Object.assign(x,{name:v,kind:g.kind.trim(),place:g.place.trim(),every:n});
+      });
+    }
+    if(!ok&&state&&had){keep(draft,had);openAct=was;draw()} // don't lose what was typed
+    focus('.act');
+  };
+}
+
+/* ---------- a new plant ---------- */
+/* Kinds: the ones you have, with your own number of days, and the cactus from the picked design. */
+function kindsNow(){
+  const m=new Date(TODAY*864e5).getUTCMonth(),winter=m>8||m<3;
+  const all=new Map([['golden barrel cactus',{name:'Golden barrel cactus',every:winter?45:21,
+    says:winter?'Water every 45 days in winter. When summer comes, change it to 21.':'Water every 21 days in summer. When winter comes, change it to 45.'}]]);
+  for(const p of state.plants)if(p.kind&&!all.has(p.kind.toLowerCase()))
+    all.set(p.kind.toLowerCase(),{name:p.kind,every:trouble(p)?0:p.every,says:!trouble(p)&&p.every?`Water every ${days(p.every)}, like your ${p.name}.`:''});
+  return [...all.values()].sort((a,b)=>a.name.localeCompare(b.name));
+}
+function newPage(){
+  const s={kind:null},kinds=kindsNow(),places=[...new Set(state.plants.map(p=>p.place).filter(Boolean))];
+  const radios=(cls,name,opts,on)=>`<div class="${cls}">${opts.map(([v,t])=>`<label><input type="radio" name="${name}" value="${esc(v)}" ${v===on?'checked':''}><span>${t}</span></label>`).join('')}</div>`;
+  app.innerHTML=`<main class="new">
+    <form class="left" novalidate>
+      <div class="scroll">${brand}<h1>Add a plant</h1>
+        <div class="notice" id="kept" hidden><span>You typed this earlier. It isn’t added yet.</span><button type="button" class="btn line">Start over</button></div>
+        <div class="sec"><span>Plant</span><div>
+          <div class="f"><label class="lab" for="name">Name</label><input class="field" id="name" autocomplete="off" maxlength="60"><p class="err" id="noname" hidden>Give it a name first.</p></div>
+          <div class="f"><label class="lab" for="kind">Kind</label><div class="pick">${ic('find')}<input class="field" id="kind" role="combobox" aria-expanded="false" aria-controls="opts" aria-autocomplete="list" autocomplete="off" maxlength="80" placeholder="Search kinds"><ul class="opts" id="opts" role="listbox" aria-label="Kinds" hidden></ul></div><p class="hint" id="kindsays"></p></div>
+        </div></div>
+        <div class="sec"><span>Place</span><fieldset><legend class="lab">Where it stands</legend>
+          ${radios('chips','place',[...places.map(x=>[x,esc(x)]),['+',ic('plus')+'New place']])}
+          <input class="field sub" id="newplace" aria-label="New place" placeholder="Name of the place" maxlength="60" hidden><p class="err" id="noplace" hidden></p></fieldset></div>
+        <div class="sec"><span>Water</span><div>
+          <fieldset class="f"><legend class="lab">Last watered</legend>${radios('seg','when',[['today','Today'],['yesterday','Yesterday'],['date','A date']])}
+            <input class="field sub" id="date" type="date" aria-label="Date it was last watered" max="${iso(TODAY)}" hidden><p class="err" id="nodate" hidden>Pick the day it was last watered.</p></fieldset>
+          <fieldset class="f"><legend class="lab">How often</legend>${radios('cards','often',[['kind','As the kind says'],['own','Own days']],'own')}
+            <div class="step sub" id="own" hidden><button type="button" data-by="-1" aria-label="One day less">${ic('minus')}</button><input class="field" id="n" type="number" min="1" max="365" aria-label="Days between waterings"><button type="button" data-by="1" aria-label="One day more">${ic('plus')}</button><span>days</span></div><p class="err" id="nodays" hidden>Say how many days, from 1 to 365.</p></fieldset>
+        </div></div>
+        <div class="sec"><span>Note</span><div><label class="lab" for="note">Note (optional)</label><textarea class="field" id="note" rows="2"></textarea></div></div>
+        <p class="err" id="nosave" role="alert" hidden>That was not saved: the browser can’t store it.</p>
+      </div>
+      <div class="foot"><button class="btn full">Add plant</button></div>
+    </form>
+    <aside class="right"><a class="close" href="#list" aria-label="Close">${ic('x')}</a>
+      <div class="card"><div id="pic"></div><div class="in"><p class="makes" id="makes" aria-live="polite"></p>
+        <dl><div><dt>Kind</dt><dd id="vkind"></dd></div><div><dt>Where it stands</dt><dd id="vplace"></dd></div><div><dt>Last watered</dt><dd id="vlast"></dd></div></dl></div></div>
+    </aside></main>`;
+  const val=n=>$(`input[name=${n}]:checked`)?.value;
+  const el=id=>document.getElementById(id);
+  const read=()=>{
+    const when=val('when'),n=Number(el('n').value),own=n>=1&&n<=365&&Number.isInteger(n)?n:0;
+    return {name:el('name').value.trim(),
+      place:val('place')==='+'?el('newplace').value.trim():val('place')||'',
+      last:when==='today'?TODAY:when==='yesterday'?TODAY-1:when==='date'?typedDay(el('date').value):null,
+      every:val('often')==='own'?own:s.kind?.every||0};
+  };
+  let ready=false; // from then on, what is typed is kept
+  function keepNew(){
+    if(!ready)return;
+    const v={name:el('name').value,kind:box.value,place:val('place'),newplace:el('newplace').value,when:val('when'),n:el('n').value,note:el('note').value};
+    keep('new',Object.values(v).some(Boolean)&&{...v,often:val('often'),date:el('date').value,on:iso(TODAY)});
+  }
+  function draw(){
+    if(!el('kindsays'))return; // the page is already gone
+    keepNew();
+    const says=s.kind?.every;
+    if(!says)$('input[name=often][value=own]').checked=true;
+    $('input[name=often][value=kind]').disabled=!says;
+    el('kindsays').textContent=s.kind?.says||'';
+    el('kindsays').hidden=!s.kind?.says;
+    el('newplace').hidden=val('place')!=='+';
+    el('date').hidden=val('when')!=='date';
+    el('own').hidden=val('often')!=='own';
+    const r=read(),who=r.name||'This plant',ok=r.last!=null&&r.last<=TODAY;
+    if(r.name)el('noname').hidden=true;
+    if(r.place)el('noplace').hidden=true;
+    if(ok)el('nodate').hidden=true;
+    el('nodate').textContent=r.last>TODAY?'That day is still to come.':'Pick the day it was last watered.';
+    if(r.every)el('nodays').hidden=true;
+    el('makes').textContent=!ok?'Pick the day it was last watered':!r.every?'Say how many days between waterings'
+      :r.last+r.every<=TODAY?`${who} wants water today`:`${who} wants water next on ${dayWords(r.last+r.every)}`;
+    const k=s.kind?.name||'';
+    if(el('pic').dataset.k!==k){el('pic').dataset.k=k;el('pic').innerHTML=art(k).replace('class="art"','class="art" style="display:grid"')}
+    el('vkind').textContent=k||'Not chosen yet';el('vplace').textContent=r.place||(val('place')==='+'?'New place':'Not chosen yet');
+    el('vlast').textContent=!ok?'Not chosen yet':r.last===TODAY?'Today':r.last===TODAY-1?'Yesterday':dayWords(r.last);
+  }
+  const form=$('form.left');
+  form.addEventListener('input',e=>{if(e.target.id!=='kind')draw()});
+  form.addEventListener('change',e=>{
+    if(e.target.name==='place'&&e.target.value==='+')el('newplace').focus();
+    if(e.target.name==='often'&&e.target.value==='own'&&!el('n').value){el('n').value=s.kind?.every||'';draw()}
+  });
+  app.querySelectorAll('[data-by]').forEach(b=>b.onclick=()=>{el('n').value=Math.min(365,Math.max(1,(+el('n').value||0)+ +b.dataset.by));draw()});
+
+  /* kind search; a kind that isn't in the list is kept as typed */
+  const box=el('kind'),opts=el('opts');let hits=[],at=0;
+  const paint=()=>{
+    opts.innerHTML=hits.length?hits.map((k,i)=>`<li role="option" id="o${i}" data-i="${i}" class="${i===at?'on':''}" aria-selected="${k===s.kind}">${art(k.name)}${esc(k.name)}${k===s.kind?ic('check'):''}</li>`).join(''):'<li class="no">Not in the list. It is kept as you typed it.</li>';
+    hits.length?box.setAttribute('aria-activedescendant','o'+at):box.removeAttribute('aria-activedescendant');
+  };
+  const openOpts=q=>{q=q.trim().toLowerCase();hits=kinds.filter(k=>k.name.toLowerCase().includes(q));at=q?0:Math.max(0,hits.indexOf(s.kind));paint();opts.hidden=false;box.setAttribute('aria-expanded','true')};
+  const shut=()=>{opts.hidden=true;box.setAttribute('aria-expanded','false');box.removeAttribute('aria-activedescendant');box.value=s.kind?.name||''};
+  const choose=k=>{s.kind=k;if(k?.every&&!el('n').value)$('input[name=often][value=kind]').checked=true;shut();draw()};
+  const asTyped=()=>{const v=box.value.trim();choose(v?kinds.find(k=>k.name.toLowerCase()===v.toLowerCase())||{name:v}:null)};
+  box.onfocus=()=>{box.select();openOpts('')};
+  box.onclick=()=>{if(opts.hidden)openOpts('')};
+  box.oninput=()=>{openOpts(box.value);keepNew()};
+  box.onblur=asTyped;
+  box.onkeydown=e=>{
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(opts.hidden)return openOpts('');if(!hits.length)return;
+      at=(at+(e.key==='ArrowDown'?1:-1)+hits.length)%hits.length;paint();$('.on',opts).scrollIntoView({block:'nearest'})}
+    else if(e.key==='Enter'){e.preventDefault();if(!opts.hidden)hits[at]?choose(hits[at]):asTyped()}
+    else if(e.key==='Escape')shut();
+  };
+  opts.onmousedown=e=>{e.preventDefault();const li=e.target.closest('[data-i]');if(li)choose(hits[+li.dataset.i])};
+
+  form.onsubmit=e=>{
+    e.preventDefault();TODAY=now();const r=read();
+    if(!r.name){el('noname').hidden=false;return el('name').focus()}
+    if(!r.place){
+      const fresh=val('place')==='+';
+      el('noplace').textContent=fresh?'Name the place first.':'Pick a place first.';el('noplace').hidden=false;
+      return (fresh?el('newplace'):$('input[name=place]')).focus();
+    }
+    if(r.last==null||r.last>TODAY){el('nodate').hidden=false;return (val('when')==='date'?el('date'):$('input[name=when]')).focus()}
+    if(!r.every){el('nodays').hidden=false;return el('n').focus()}
+    const text=el('note').value.trim();let id;
+    const ok=change(st=>{
+      id='p'+(Math.max(0,...st.plants.map(p=>+p.id.slice(1)||0))+1);
+      st.plants.push({id,name:r.name,kind:s.kind?.name||'',place:r.place,every:r.every,note:'',notes:text?[{d:iso(TODAY),text}]:[],log:[{d:iso(r.last)}]});
+    });
+    if(ok){ready=false;keep('new')}
+    if(ok)leave('#item/'+id,[`${r.name} is added.`]);
+    else if(state){el('nosave').hidden=false;el('nosave').scrollIntoView()}
+  };
+  const d=typed.new;
+  if(d){
+    const pick=(name,v)=>{const i=[...form.querySelectorAll(`input[name=${name}]`)].find(i=>i.value===v);if(i)i.checked=true;return !!i};
+    for(const k of ['name','newplace','n','note','date'])el(k).value=d[k]||'';
+    if(d.place&&!pick('place',d.place)){pick('place','+');el('newplace').value=d.place}
+    // "Today" typed yesterday is yesterday now.
+    const day=d.when==='date'||!d.when?null:fromIso(d.on)-(d.when==='yesterday'?1:0);
+    if(day==null)pick('when',d.when);
+    else if(day===TODAY)pick('when','today');
+    else if(day===TODAY-1)pick('when','yesterday');
+    else{pick('when','date');el('date').value=iso(day)}
+    if(d.kind){box.value=d.kind;asTyped()}
+    pick('often',d.often);
+    el('kept').hidden=false;
+    $('#kept button').onclick=()=>{ready=false;keep('new');newPage()};
+  }
+  ready=true;draw();el('name').focus();
+}
+
+/* ---------- copies ---------- */
+/* The list from before the last copy was opened, if there is one that can be read. */
+function before(){try{const s=JSON.parse(localStorage.getItem(BEFORE));return looksRight(s)?s:null}catch{return null}}
+/* What is in one list and not in the other, in words. */
+function missing(have,next){
+  const out=[];
+  for(const p of have.plants){
+    const q=find(next,p.id);
+    if(!q){out.push(`${p.name}: the whole plant`);continue}
+    const gone=p.log.filter(e=>!q.log.some(x=>x.d===e.d)).map(e=>fromIso(e.d)).filter(n=>n!=null).sort((a,b)=>a-b);
+    if(gone.length)out.push(`${p.name}: watered ${gone.map(short).join(', ')}`);
+    const notes=(p.notes||[]).filter(n=>!(q.notes||[]).some(x=>x.text===n.text)).length;
+    if(notes)out.push(`${p.name}: ${notes===1?'a note':notes+' notes'}`);
+    if(['name','kind','place','every'].some(k=>p[k]!==q[k]))out.push(`${p.name}: what you changed about it`);
+  }
+  return out;
+}
+/* Puts another list in place of this one. It says first what will go, and keeps this one to come back to. */
+function replace(next,question,done){
+  load();mended(next);delete next.first;
+  const had=state,gone=had?missing(had,next):[];
+  if(!confirm(question+(gone.length?`\n\nThese are here now, but not in the other one, and will go:\n${gone.slice(0,8).map(t=>'• '+t).join('\n')}${gone.length>8?`\n…and ${gone.length-8} more`:''}\n\nIf that was a mistake, you can bring them back at the bottom of the list.`:'')))return;
+  try{const old=localStorage.getItem(KEY);if(old)localStorage.setItem(BEFORE,old)}
+  catch{if(had)return alert('The browser has no room to keep the list you have now. Nothing has changed.')}
+  hold();
+  if(had)next.opened=[...new Set([...had.opened,...next.opened])]; // the mornings were on this laptop, whichever list is open
+  state=next;
+  if(!store()){state=had;return draw()}
+  load();draw();
+  toast(done,had&&(()=>{hold();state=had;store();load();draw()}));
+}
+const actions={
+  begin(){change(s=>{delete s.first})},
+  back(){const s=before();if(s)replace(s,'Bring back the list from before you opened the copy?','The list from before is back.')},
+  copy(){
+    if(!change(s=>{s.copied=iso(TODAY)}))return;
+    const a=document.createElement('a'),url=URL.createObjectURL(new Blob([JSON.stringify(state,null,1)],{type:'application/json'}));
+    a.href=url;a.download=`plant-log-copy-${iso(TODAY)}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(url),1e4);
+    toast('A copy is going to your Downloads folder.');
+  },
+  open(){$('#file').value='';$('#file').click()}
+};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-do]');if(b)actions[b.dataset.do]()});
+$('#file').onchange=async e=>{
+  const file=e.target.files[0];if(!file)return;
+  let s=null;try{s=JSON.parse(await file.text())}catch{}
+  if(!looksRight(s))return alert('That file is not a Plant Log copy. Nothing has changed.');
+  replace(s,`Replace what is here with this copy (${s.plants.length} plants${fromIso(s.copied)!=null?', saved '+dayWords(fromIso(s.copied)):''})?`,'The copy is open.');
+};
+
+/* ---------- which page ---------- */
+function route(){
+  const [page,id]=location.hash.slice(1).split('/');
+  if(page==='new')return {page};
+  if(page==='item'){const plant=find(state,id);if(plant)return {page,plant}}
+  return {page:'list'};
+}
+/* Draws the page again after a change. A half-filled "Add a plant" is left alone. */
+function draw(){
+  TODAY=now();
+  if(!state){
+    app.innerHTML=`<header class="bar"><div class="wrap">${brand}</div></header><main class="wrap list"><div class="notice bad" role="alert"><span>${broken}</span><button type="button" class="btn line" data-do="open">Open a copy</button></div></main>`;
+    return;
+  }
+  const r=route();
+  if(r.page==='new'){if(!$('form.left'))newPage();return}
+  r.page==='item'?itemPage(r.plant):listPage();
+}
+let arrive=null; // what to say on the next page
+function leave(hash,say){arrive=say;location.hash=hash}
+function go(){
+  hush();openAct=null;app.innerHTML='';
+  if(!arrive)release(); // you went to another page yourself: nothing there has to wait
+  load();draw();
+  const r=state?route():{};
+  document.title=(r.page==='item'?r.plant.name:r.page==='new'?'Add a plant':'Today')+' | Plant Log';
+  scrollTo(0,0);
+  if(arrive){toast(...arrive);arrive=null}
+}
+addEventListener('hashchange',go);
+
+/* A new day, a second window, coming back to the page. Never over something half typed. */
+const busy=()=>!!openAct||(!!state&&route().page==='new');
+addEventListener('storage',e=>{if(e.key===TYPED)typed=readTyped(e.newValue);if(e.key===KEY&&!busy()){load();draw()}});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){if(now()!==TODAY&&!busy())draw();countOpening()}});
+setInterval(()=>{if(now()!==TODAY&&!busy())draw()},30000);
+
+go();countOpening();
+</script>
+</body>
+</html>
