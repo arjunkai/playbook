@@ -11,6 +11,6 @@ Measure what a picture doesn't show: is the page wider than the window, how many
 Mend each thing where its style is set, so that it's right everywhere. No new look, nothing moved to another place. Then show me before and after side by side, and list what you saw and left alone.
 ```
 
-If you say the same thing about the whole look twice, polishing won't help: the kind of look is wrong. Go to “Give an app a new look”.
+If you say the same thing about the whole look twice, polishing won't help: the kind of look is wrong. Go to the guide “Make it look good”.
 
 Learned since: Let the automatic tests take a picture of every screen they open, then look through all the pictures yourself. The tests already opened every window and rare state, so one added line took 365 pictures. Looking through them took half an hour and showed fifteen faults, although all tests had passed. (one of arjunkai’s apps, 27 December 2026) Check every warning: does its sign and colour say “warning”, and does it have a place of its own? The message that the app wasn't answering was a plain dark box, standing where the running job normally stands. arjunkai didn't recognise it as a warning. (Idea Tryouts, 27 December 2026) Remove a button that repeats another on the same screen, but keep whatever useful thing it did for people. “Start it again” repeated the start button already on screen. It was dropped, and the question people had typed now reappears in the form by itself. (Idea Tryouts, 27 December 2026)

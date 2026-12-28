@@ -1,5 +1,5 @@
 # Be the first to know when it breaks
-In 100 jobs of about eight months each, 18 of 20 AI models broke something old in at least half of them.
+Old things break quietly when new ones come. In 100 jobs of about eight months each, 18 of 20 AI models broke something old in at least half of them.
 
 - One test that does the app's main job to its last result, each time a version is saved.
 - No hidden errors: a plain line on the screen, the details in a log file, no passwords in it.

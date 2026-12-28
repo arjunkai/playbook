@@ -3,7 +3,7 @@ What others say without explaining it.
 
 | Word | What it is |
 |---|---|
-| Agent, helper, subagent | A second Claude that your chat sends off for one job. [More] |
+| Agent, helper, subagent | A second Claude that your chat sends off for one job. More (know/agent.md) |
 | Token | A piece of a word. What an AI reads and writes is counted in them, and your limit too. |
 | Terminal | A window where you type commands instead of pressing buttons. You don't need one: the Claude app does the same. |
 | Editor | A program that shows the files of your app, such as VS Code. You don't need that either. |

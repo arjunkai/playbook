@@ -18,8 +18,8 @@
 </p>
 
 You say what you want to do: build an app, change one, fix it, make it look good, check it before others use it.
-The playbook takes you through step by step. Each step says what you do, what the AI does, when to go on, and
-gives you the prompt to copy. You need no account, and what you type stays in your browser.
+The playbook takes you through step by step. Each step says what to do and when to go on, and nearly all give you
+the prompt to copy. The site needs no account, and what you type stays in your browser.
 
 <p align="center">
   <a href="https://arjunkai.github.io/playbook/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/start-dark.png"><img src="img/start-light.png" alt="The first page: eight things you may want to do, from building a new app to carrying on tomorrow" width="820"></picture></a>
@@ -43,7 +43,7 @@ gives you the prompt to copy. You need no account, and what you type stays in yo
 49 minutes of work for Claude. The page shows each message, what came back, and what went wrong.
 
 <p align="center">
-  <a href="https://arjunkai.github.io/playbook/#/examples/plant-log"><img src="docs/pics/plant-today.jpg" alt="Plant Log, finished: what wants water today, and what comes later this week" width="720"></a>
+  <a href="https://arjunkai.github.io/playbook/#/examples/plant-log"><img src="docs/pics/plant-today.webp" alt="Plant Log, finished: what wants water today, and what comes later this week" width="720"></a>
 </p>
 
 ## Let your AI use it

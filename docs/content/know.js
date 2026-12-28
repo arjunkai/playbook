@@ -4,7 +4,7 @@ PB.know = [
   "group": "Using the AI",
   "title": "Let it see and press your app",
   "when": "The most useful thing you can give it.",
-  "lead": "An AI that presses through the running app and mends what it finds comes out 16 to 24 points of 100 better. Left alone it often doesn't even look.",
+  "lead": "An AI that presses through the running app and mends what it finds comes out 16 to 22 points of 100 better. Left alone it often doesn't even look.",
   "do": [
    "Ask for it: “Use the app yourself, as I would, and show me a picture of each step.”",
    "The Claude desktop app opens what you build in its own Browser pane and checks its changes there. In an editor or a terminal Claude needs the browser extension “Claude in Chrome”.",
@@ -141,7 +141,7 @@ PB.know = [
   "group": "Using the AI",
   "title": "Make it read today's manual",
   "when": "Its knowledge ends on a certain day. The parts your app uses go on changing.",
-  "lead": "On things that had changed lately, 43 of 100 pieces of its code ran. With the manual in front of it, 66.",
+  "lead": "On things that had changed lately, 43 of 100 pieces of its code ran. With the manual in front of it, and a larger model, 66.",
   "do": [
    "Say “look it up first, on the official page”. It doesn't always do that by itself.",
    "You know the page? Paste its address. For a file, type `@` and its name.",

@@ -1,5 +1,5 @@
 # Use what most people use
-In a test with 17 kinds of small app, each built with six sets of tools, the widely used ones worked far more often.
+The AI builds best with what it has seen most. In a test with 17 kinds of small app, each built with six sets of tools, the widely used ones worked far more often.
 
 - Only for you: a page in your browser, or a small program on your computer.
 - For others: a web page. There is nothing to install.

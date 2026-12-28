@@ -4,7 +4,7 @@ PB.setup = {
   {
    "id": "folder",
    "t": "The folder of an app",
-   "l": "Three pages and four folders. Good names do most of the work: from the names alone, a model found the right file for 79 of 100 faults. [Why](#/research/names-carry)",
+   "l": "Three pages and a few folders. Good names do most of the work: from the names alone, a model found the right file for 79 of 100 faults. [Why](#/research/names-carry)",
    "pair": {
     "before": "ed-messy.jpg",
     "after": "ed-tidy.jpg",
@@ -30,7 +30,7 @@ PB.setup = {
    "list": [
     "A small arrow shows a file with others folded in it. **Open it before you delete or move that file**, or all of them go.",
     "One window for each app. The files at the side, the talk with Claude as a tab in the middle.",
-    "These lines work in VS Code and in Cursor: open the settings as a file and put them inside the brackets."
+    "These lines work in VS Code and in Cursor: open the settings as a file. If it is empty, paste everything. If not, leave out the first and the last bracket, and put the rest in with what is there."
    ],
    "file": "settings.json of the editor",
    "code": "{\n  \"explorer.fileNesting.enabled\": true,\n  \"explorer.fileNesting.expand\": false,\n  \"explorer.fileNesting.patterns\": {\n    \"*.md\": \"${capture}-*.md, old-${capture}*.md\",\n    \"README.md\": \"LICENSE*, CHANGELOG*, CONTRIBUTING*, CITATION*, SECURITY*, CODE_OF_CONDUCT*, ASSETS.md\",\n    \"CLAUDE.md\": \"AGENTS.md, CLAUDE.local.md, .impeccable.md, .mcp.json, .cursorrules, skills-lock.json\",\n    \"package.json\": \"package-lock.json, pnpm-*.yaml, yarn.lock, bun.lock*, .npmrc, .nvmrc, tsconfig*.json, biome.json*, eslint.config.*, .prettierrc*, vite.config.*, vitest.config.*, playwright.config.*, postcss.config.*, tailwind.config.*, wrangler.*\",\n    \"pyproject.toml\": \"uv.lock, poetry.lock, requirements*.txt, setup.*, pytest.ini, ruff.toml, .python-version, MANIFEST.in\",\n    \".gitignore\": \".gitattributes, .gitmodules, .git-blame*, .worktreeinclude\",\n    \".env\": \".env.*\",\n    \"*.ts\": \"${capture}.js, ${capture}.d.ts, ${capture}.test.ts, ${capture}.spec.ts\",\n    \"*.tsx\": \"${capture}.ts, ${capture}.test.tsx\"\n  },\n  \"explorer.autoReveal\": false,\n  \"files.exclude\": {\n    \"**/node_modules\": true,\n    \"**/.playwright-mcp\": true,\n    \"**/__pycache__\": true,\n    \"**/.pytest_cache\": true,\n    \"**/.ruff_cache\": true,\n    \"**/.cache_ggshield\": true\n  },\n  \"search.exclude\": {\n    \"**/package-lock.json\": true\n  }\n}",
@@ -42,9 +42,9 @@ PB.setup = {
    "l": "The one file that is read in every project. Without it, 59 things had to be said again in four weeks, because [each project kept its own notes](#/research/notes-dont-hold). Write down only what Claude can’t know.",
    "list": [
     "Copy it, put your name in, and take out what isn’t true for you.",
-    "It belongs into a file `CLAUDE.md` in the folder `.claude` of your user folder. Tell Claude “put this there”, and it does.",
+    "It belongs in a file `CLAUDE.md` in the folder `.claude` of your user folder. Tell Claude “put this there”, and it does.",
     "Under a page. When a line goes in, another goes out.",
-    "Say how much is enough. What the page asks for is done for every small wish, and arjunkai’s page made those 2.3 times as expensive until it did. [What was measured](#/research/page-cost)"
+    "Say how much is enough. Claude does what the page asks for on every small wish. arjunkai’s page made small wishes 2.3 times as expensive, until it said how much is enough. [What was measured](#/research/page-cost)"
    ],
    "file": "~/.claude/CLAUDE.md",
    "code": "# How I work\n\nI'm <name>. I make my own apps with you. I judge what I can see and press, not the code.\n\n## Talking to me\n- Begin with the answer: does it work, what is left, what do I have to do. Short, everyday words.\n- Read every message I send while you work, carry on, and answer each one before you finish. It is a stop only if it says stop.\n- If my wish can be read in two ways, ask first: once, all questions in one short list, each with the answer you would take. After that decide for yourself and tell me what you decided.\n- Before you act, check what I just said against the project and against what you told me. If something doesn't fit, say so first, and why.\n- \"Done\" means that you opened it and saw it work. Say plainly what you did not check.\n\n## My yes comes first\nAnything other people will see or get, anything that costs money, and deleting what you didn't make. Never open or print passwords and keys.\n\n## Making things\n- Don't change how an app looks before I have picked from samples I can press.\n- Build the smallest thing that does the main job. What I didn't ask for goes on a list for later.\n- Words on a screen: what a newcomer would say, one line where one is enough.\n- After a small change, try it once in the running app. For a new part, and for what goes out to others, try everything that comes after it, to the last result.\n\n## Working\n- One job in a chat, in the app's own folder. Read NOW.md first if there is one, and write it anew when a larger piece is done or I say that we stop, not after every wish: what is true today, what comes next, what I turned down.\n- When the notes and the code disagree, follow the code, and tell me where they do.\n\n## This computer\n- <what always bites here: too little memory, a missing program>",
@@ -53,7 +53,7 @@ PB.setup = {
   {
    "id": "locks",
    "t": "Locks, and a night that isn’t lost",
-   "l": "A rule in the notes is kept about three times in four; a lock is kept every time. So the few things that must never happen go here. The last three lines make Claude wait when your usage limit runs out, and go on by itself: without them arjunkai lost nine hours of a night. [Why locks](#/research/enforce)",
+   "l": "A rule in the notes is kept about three times in four; a lock is kept every time. So the few things that must never happen go here. The first two lines under “env” make Claude wait when your usage limit runs out, and go on by itself: without them arjunkai lost nine hours of a night. [Why locks](#/research/enforce)",
    "list": [
     "You have a settings file already? Then don’t paste over it. Give this text to Claude and say: add these lines to my settings and keep everything else.",
     "“Deny” is for what must never happen. “Ask” is for what may happen with your yes.",

@@ -1,5 +1,5 @@
 # Make it read today's manual
-On things that had changed lately, 43 of 100 pieces of its code ran. With the manual in front of it, 66.
+Its knowledge ends on a certain day. The parts your app uses go on changing. On things that had changed lately, 43 of 100 pieces of its code ran. With the manual in front of it, and a larger model, 66.
 
 - Say “look it up first, on the official page”. It doesn't always do that by itself.
 - You know the page? Paste its address. For a file, type `@` and its name.

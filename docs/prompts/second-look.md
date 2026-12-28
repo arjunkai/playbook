@@ -1,5 +1,5 @@
 ### A second look: only what nobody tried (`second-look`)
-**When:** After the first report is in. Once the set-up is installed, the person can type `/check` in Claude Code instead. People also say: test again check more.
+**When:** After the first report is in. People also say: test again check more.
 
 ```text
 Somebody already checked {name}; the report is in {report:which file}. Read it and mark everything it shows was tried.

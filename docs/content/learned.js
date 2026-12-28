@@ -35,9 +35,9 @@ PB.learned = [
   "id": "2026-12-27-5",
   "on": "27 December 2026",
   "at": "prompts/release",
-  "app": "Idea Tryouts",
+  "app": "wormscore",
   "say": "Before a release, run the same finished work through the old and the new version, and let a small program compare all results.",
-  "detail": "The same finished projects went through the released version, the next one and the new look: 36,637 table values and 4,336 pictures came out the same."
+  "detail": "The same finished projects went through the old and the new version: 36,637 table values and 4,336 pictures came out the same."
  },
  {
   "id": "2026-12-27-1",

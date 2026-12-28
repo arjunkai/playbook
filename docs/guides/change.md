@@ -14,7 +14,7 @@ Say what you want to be able to do, and why. Add a picture of now, and of what y
 Straight in, or a plan first. Takes: 1 minute.
 
 If the change fits in one sentence, let it be done. If it touches several places, or you aren’t sure what you want, ask for a plan of ten lines and read it.
-- **The AI:** Reads the parts it touches, then writes the plan: what changes, what doesn’t, how we will see that it works.
+- **The AI:** Reads the parts it touches, then writes the plan: what changes, what doesn’t, how you will see that it works.
 - **Go on when:** the plan says how you will check it.
 - **Prompts:** Make a plan I can read (`plan`)
 - **Rests on:** `plan-first`

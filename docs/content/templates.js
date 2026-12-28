@@ -71,7 +71,7 @@ PB.templates = [
   "why": [
    "moments"
   ],
-  "text": "# {name}: every page, every moment\n\nWhat must show, not how it looks. The smallest case first.\n\n## Rounds                 (what somebody comes here to find out; what they do next)\n| | Moment | What must show | What can be pressed | Built |\n|---|---|---|---|---|\n| R1 | nothing yet | | | |\n| R2 | the first one, its first second | | | |\n| R3 | one | | | |\n| R4 | the usual amount | | | |\n| R5 | a hundred, and the longest name | | | |\n| R6 | running | | | |\n| R7 | stopped half-way | | | |\n| R8 | failed, and why | | | |\n| R9 | finished while I look | | | |\n| R10 | finished while I was away | | | |\n| R11 | no network, app not answering | | | |\n| R12 | changed in another window | | | |\n\n## Rules for every page\n1. The title is the name of the page. News stands in the rows.\n2. One sentence under it at most, and only if somebody would do something wrong without it.\n3. One number once on a screen.\n4. Nothing moves by itself.\n5. What a press takes away comes back with Undo. What can't come back asks first, says what will be lost, and its buttons say what they do.\n6. Every list has a plan for fifty and for a thousand: it scrolls, folds or can be searched. Nothing is pushed off the page.\n7. What somebody typed is never lost without a question.",
+  "text": "# {name}: every page, every moment\n\nWhat must show, not how it looks. The smallest case first.\n\n## <name of the page>     (what somebody comes here to find out; what they do next)\n| | Moment | What must show | What can be pressed | Built |\n|---|---|---|---|---|\n| 1 | nothing yet | | | |\n| 2 | the first one, its first second | | | |\n| 3 | one | | | |\n| 4 | the usual amount | | | |\n| 5 | a hundred, and the longest name | | | |\n| 6 | running | | | |\n| 7 | stopped half-way | | | |\n| 8 | failed, and why | | | |\n| 9 | finished while I look | | | |\n| 10 | finished while I was away | | | |\n| 11 | no network, app not answering | | | |\n| 12 | changed in another window | | | |\n\n## Rules for every page\n1. The title is the name of the page. News stands in the rows.\n2. One sentence under it at most, and only if somebody would do something wrong without it.\n3. One number once on a screen.\n4. Nothing moves by itself.\n5. What a press takes away comes back with Undo. What can't come back asks first, says what will be lost, and its buttons say what they do.\n6. Every list has a plan for fifty and for a thousand: it scrolls, folds or can be searched. Nothing is pushed off the page.\n7. What somebody typed is never lost without a question.",
   "note": "Then draw and build from the numbers: “show me R7”."
  },
  {
@@ -83,7 +83,7 @@ PB.templates = [
   "why": [
    "freeze"
   ],
-  "text": "# The look of {name}\n\nIn five lines what kind of design it is:\n\n| | dark | light |\n|---|---|---|\n| page, box, control | | |\n| text, quiet text, line | | |\n| the one colour for what to press next | | |\n\nText: title .. / .., text .. / .., small .. / ..      weights: .. and ..\nRows .. high, corners .., spacing in steps of ..\n\n| Page | Modelled on (picture) |\n|---|---|\n\nFrozen on …. It changes only when the owner asks. A check guards it: …",
+  "text": "# The look of {name}\n\nIn five lines what kind of design it is:\n\n| | dark | light |\n|---|---|---|\n| page, box, control | | |\n| text, quiet text, line | | |\n| the one colour for what to press next | | |\n\nText: title .. / .., text .. / .., small .. / ..      weights: .. and ..\nRows .. high, corners .., spacing in steps of ..\n\n| Page | Modelled on (picture) |\n|---|---|\n\nFrozen on …. It changes only when I ask. A check guards it: …",
   "note": "Fill it by reading the numbers from the sample, not from memory."
  },
  {
@@ -96,7 +96,7 @@ PB.templates = [
    "who-is-affected",
    "whole-way"
   ],
-  "text": "# Before {name} goes out\n\n- [ ] every test passes, none skipped without a reason\n- [ ] the whole way once by hand, in the packaged app: first press to last result\n- [ ] every new feature carried through to the last result, not only its own page\n- [ ] opened a file made with the version before\n- [ ] updated from the version people have, and gone back\n- [ ] numbers people act on worked out a second time by separate code\n- [ ] nothing in it that isn't ours to give: names, keys, real data\n- [ ] notes in plain words; if a fault touched results: who is affected, what to do\n- [ ] the owner said yes\n- [ ] afterwards: downloaded it like a stranger, and it runs\n\nNot checked this time: …",
+  "text": "# Before {name} goes out\n\n- [ ] every test passes, none skipped without a reason\n- [ ] the whole way once by hand, in the packaged app: first press to last result\n- [ ] every new feature carried through to the last result, not only its own page\n- [ ] opened a file made with the version before\n- [ ] updated from the version people have, and gone back\n- [ ] numbers people act on worked out a second time by separate code\n- [ ] nothing in it that isn't mine to give: names, keys, real data\n- [ ] notes in plain words; if a fault touched results: who is affected, what to do\n- [ ] I said yes\n- [ ] afterwards: downloaded it like a stranger, and it runs\n\nNot checked this time: …",
   "note": "“Not checked this time” is the most useful line. Never leave it out."
  },
  {
@@ -108,7 +108,7 @@ PB.templates = [
   "why": [
    "own-tests"
   ],
-  "text": "# Does … beat …?      (written before it ran)\n\n**Ways.** A: …   B: …   and the plainest way there is:\n**The same for all.** model, material, time, no help by hand\n**Cases.** … different ones\n**Who judges, without knowing which is which.** the owner; …\n**Counted.** time, tokens, faults\n**It wins if** …            **otherwise we** …\n**What this can't show.** …",
+  "text": "# Does … beat …?      (written before it ran)\n\n**Ways.** A: …   B: …   and the plainest way there is:\n**The same for all.** model, material, time, no help by hand\n**Cases.** … different ones\n**Who judges, without knowing which is which.** me; …\n**Counted.** time, tokens, faults\n**It wins if** …            **otherwise we** …\n**What this can't show.** …",
   "note": "Write “it wins if” before you see anything. After that you will find reasons for what you hoped."
  },
  {

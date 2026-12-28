@@ -49,7 +49,7 @@ Write down exactly what stands on the main pages: real names, real numbers, real
 - **Rests on:** `content-test`
 
 ### 5. Make three samples (needs the person)
-Made apart, you pick one. Takes: 20 minutes each, at the same time.
+Made apart, you pick one. Takes: 6 to 20 minutes each, at the same time.
 
 Three whole samples of the main pages, each from a new chat that doesn’t know the others. They open in the browser and the buttons work. You see them side by side, without knowing how each was made.
 - **The person:** Do the same small job in each. Point at the best one, or say “none”.
@@ -129,7 +129,7 @@ AI finds what is broken. Only people show what confuses people. Three who have n
 ### 12. Give it to others (needs the person)
 An address, then new versions. Takes: an hour.
 
-The first time it needs an address and six short questions answered: [Get it to others, and onto a phone]. Every later version goes the whole way once more, from the outside.
+The first time it needs an address and six short questions answered: Get it to others, and onto a phone (know/onto-phones.md). Every later version goes the whole way once more, from the outside.
 - **The person:** Say yes. Nothing goes out without it.
 - **The AI:** Leads you to the address. For a new version: tries it from the one people have now, and writes what changed and who is affected.
 - **Comes out:** An address people can open, or a new version and a note they understand

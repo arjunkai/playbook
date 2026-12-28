@@ -35,11 +35,11 @@ An app that says every morning which of 31 plants need water. Claude made all of
 
 ## 9. Fix what hurts (10 minutes, $2.00)
 - **Sent:** “somebody new tried the app, their report is report.md. fix what loses something or isnt true, and what made them stop. the small stuff goes on a list for later. then show me it works”
-- **Came back:** The nine worst are mended. The same checks, made from the report: the old version fails 37 of 38, the new one passes all 47. The small things went on a list for later.
+- **Came back:** The nine worst are mended. Checks were made from the report. The old version failed 37 of 38; the new one passes all 47 there are now. The small things went on a list for later.
 
 ## What to take from it
 - Half of the time went into finding what was wrong and mending it. The first version had looked finished.
-- Three of the messages are plain sentences. That is enough: [Does a better prompt help?]
-- Nobody had asked whether it is safe. A security check afterwards found one hole: a saved copy that somebody had tampered with could run code when you opened it. Ask for it before others use your app: [Try to break in]
+- Three of the messages are plain sentences. That is enough: Does a better prompt help?
+- Nobody had asked whether it is safe. A security check afterwards found one hole: a saved copy that somebody had tampered with could run code when you opened it. Ask for it before others use your app: Try to break in (prompts/find-holes.md)
 - It isn't done yet. Two plants can have the same name, only Chrome was tried, and nobody has lived with it for two weeks. A person has to do that.
-- Your turn: [Build a new app].
+- Your turn: Build a new app (guides/build.md).

@@ -106,7 +106,7 @@ PB.flows = [
     "id": "samples",
     "t": "Make three samples",
     "s": "Made apart, you pick one",
-    "time": "20 minutes each, at the same time",
+    "time": "6 to 20 minutes each, at the same time",
     "gate": true,
     "lead": "Three whole samples of the main pages, each from a new chat that doesn’t know the others. They open in the browser and the buttons work. You see them side by side, without knowing how each was made.",
     "you": "Do the same small job in each. Point at the best one, or say “none”.",
@@ -323,7 +323,7 @@ PB.flows = [
     "s": "Straight in, or a plan first",
     "time": "1 minute",
     "lead": "If the change fits in one sentence, let it be done. If it touches several places, or you aren’t sure what you want, ask for a plan of ten lines and read it.",
-    "claude": "Reads the parts it touches, then writes the plan: what changes, what doesn’t, how we will see that it works.",
+    "claude": "Reads the parts it touches, then writes the plan: what changes, what doesn’t, how you will see that it works.",
     "go": "the plan says how you will check it.",
     "prompts": [
      "plan"
@@ -910,7 +910,7 @@ PB.flows = [
     "id": "page",
     "t": "Write one page",
     "s": "What is true, what comes next, what not",
-    "lead": "Where it stands, the next three things, what was tried and didn’t work, what must not be touched, and the owner’s words that matter.",
+    "lead": "Where it stands, the next three things, what was tried and didn’t work, what must not be touched, and those of your own words that matter.",
     "out": "`NOW.md`, replaced each time, never grown",
     "go": "it is under a page.",
     "prompts": [

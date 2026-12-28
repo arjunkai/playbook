@@ -1,5 +1,5 @@
 ### Test the risky part first (`hardest`)
-**When:** Before any design. After the one page. Once the set-up is installed, the person can type `/new-app` in Claude Code instead. People also say: risk idea worth it feasible proof.
+**When:** Before any design. After the one page. People also say: risk idea worth it feasible proof.
 
 ```text
 Read docs/one-page.md of {name}. Which one question, answered badly, makes the whole thing pointless? Tell me in a sentence, and what a good answer would look like.

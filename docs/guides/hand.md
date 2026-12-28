@@ -11,7 +11,7 @@ Hand over something that works, even if it is less. Half a change is hard to pic
 ### 2. Write one page
 What is true, what comes next, what not.
 
-Where it stands, the next three things, what was tried and didn’t work, what must not be touched, and the owner’s words that matter.
+Where it stands, the next three things, what was tried and didn’t work, what must not be touched, and those of your own words that matter.
 - **Comes out:** `NOW.md`, replaced each time, never grown
 - **Go on when:** it is under a page.
 - **Prompts:** Hand over to the next chat (`handover`)

@@ -1,5 +1,5 @@
 # Mend known holes once a month
-Sometimes one of them has a hole. React, which very many apps use, mended one of the worst kind on 3 December 2025; apps without a server weren't touched. Those who don't update keep it.
+Your app stands on ready-made parts by strangers. Sometimes one of them has a hole. React, which very many apps use, mended one of the worst kind on 3 December 2025; apps without a server weren't touched. Those who don't update keep it.
 
 - GitHub writes to you about known holes: Settings, Advanced Security, Dependabot alerts.
 - Update only what has a hole, one at a time, with every test after each.

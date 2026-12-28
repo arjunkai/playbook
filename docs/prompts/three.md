@@ -1,5 +1,5 @@
 ### Make me three samples (`three`)
-**When:** You have real apps to look at, and the real texts. Now see it. Once the set-up is installed, the person can type `/new-look` in Claude Code instead. People also say: ugly looks bad cheap design mockup prototype demo style pretty new look three.
+**When:** You have real apps to look at, and the real texts. Now see it. People also say: ugly looks bad cheap design mockup prototype demo style pretty new look three.
 
 ```text
 Make three samples of how {name} could look, so that I can pick one. It is {what}, used by {who}.

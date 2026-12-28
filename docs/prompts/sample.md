@@ -1,5 +1,5 @@
 ### One sample, the exact request (`sample`)
-**When:** For a chat without agents, or to repeat arjunkai’s test. Send it from three new chats. Once the set-up is installed, the person can type `/new-look` in Claude Code instead. People also say: ugly looks bad cheap design mockup prototype demo style pretty new look.
+**When:** For a chat without agents, or to repeat arjunkai’s test. Send it from three new chats. People also say: ugly looks bad cheap design mockup prototype demo style pretty new look.
 
 ```text
 {name}: {what}. It is used by {who}. The one job it must do well: {job}.

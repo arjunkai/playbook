@@ -1,5 +1,5 @@
 ### Hand over to the next chat (`handover`)
-**When:** The talk is long, it is late, or another computer goes on. Once the set-up is installed, the person can type `/handover` in Claude Code instead. People also say: new chat too long full context save continue tomorrow other computer.
+**When:** The talk is long, it is late, or another computer goes on. People also say: new chat too long full context save continue tomorrow other computer.
 
 ```text
 Write NOW.md anew, under a page, for somebody who knows nothing of this talk. Replace what stands there; don't add to it. The date and the last commit go at the top.

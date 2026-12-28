@@ -81,7 +81,7 @@ PB.start = {
   },
   {
    "t": "Taste, money and what goes out are yours",
-   "l": "Taste, money, what goes out. Everything else it can decide and tell you."
+   "l": "Those three it asks you about. Everything else it can decide and tell you."
   }
  ],
  "need": "Let your AI use this playbook",

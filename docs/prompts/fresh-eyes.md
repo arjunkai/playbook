@@ -1,5 +1,5 @@
 ### Use it like a real person (`fresh-eyes`)
-**When:** It works for you and others will use it. Once the set-up is installed, the person can type `/check` in Claude Code instead. People also say: test check try quality before launch.
+**When:** It works for you and others will use it. People also say: test check try quality before launch.
 
 ```text
 You have never seen {name}. It is {what}, for {who}.

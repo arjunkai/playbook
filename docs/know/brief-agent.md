@@ -1,5 +1,5 @@
 # How to brief an agent
-Claude writes the task for its agents itself. It does that better when you ask for these five things. Without them agents did the same work twice, or left gaps.
+Like a good colleague who just walked in. Claude writes the task for its agents itself. It does that better when you ask for these five things. Without them agents did the same work twice, or left gaps.
 
 - **The goal**, and what it is for.
 - **What is known already**, and what was ruled out.

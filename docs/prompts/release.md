@@ -12,4 +12,4 @@ Get a new version of {name} ready. Don't publish anything before I say yes.
 After my yes: publish it, download it like a stranger, and try that download. Then open it on my own computer with my real data: look only, change nothing, and tell me what is different from the copy you tested on.
 ```
 
-Learned since: Before a release, run the same finished work through the old and the new version, and let a small program compare all results. The same finished projects went through the released version, the next one and the new look: 36,637 table values and 4,336 pictures came out the same. (Idea Tryouts, 27 December 2026)
+Learned since: Before a release, run the same finished work through the old and the new version, and let a small program compare all results. The same finished projects went through the old and the new version: 36,637 table values and 4,336 pictures came out the same. (wormscore, 27 December 2026)

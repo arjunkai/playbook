@@ -1,5 +1,5 @@
 # Put a cap on every bill
-A stolen key cost a small company $82,314 in two days. Before that, it paid $180 a month.
+Before the first use, not after the first bill. A stolen key cost a small company $82,314 in two days. Before that, it paid $180 a month.
 
 - Begin with a plan that stops when it is full, instead of one that sends a bill.
 - You pay for something? Set the cap the same day.

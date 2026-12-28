@@ -95,7 +95,7 @@ PB.research = [
   "sure": "once",
   "say": "Settle the kind of design before polishing. It took 35 minutes, after four weeks without it.",
   "detail": "Four restyles of one layout were turned down with the same words. Then real products were photographed, arjunkai pointed at one, and a sample of nine pages stood 36 minutes later.",
-  "src": "Idea Tryouts, 3 to 25 December 2026"
+  "src": "Idea Tryouts, 26 November to 25 December 2026"
  },
  {
   "id": "two-strikes",
@@ -253,7 +253,7 @@ PB.research = [
   "topic": "Agents",
   "sure": "strong",
   "say": "One builds. On the newest models a single agent matched or beat every team at code, up to three times cheaper.",
-  "detail": "300 repairs and other work, December 2026. Two agents sharing one job had 30% less success than one doing both halves (600 tasks).",
+  "detail": "300 repairs and other work, December 2026.",
   "src": "Google and Cambridge 2026",
   "url": "https://arxiv.org/abs/2612.28759"
  },
@@ -361,14 +361,14 @@ PB.research = [
   "topic": "Checking",
   "sure": "own",
   "say": "Go the whole way, to the last result. Of 98 serious faults in wormscore’s releases, none was found by an automatic test.",
-  "detail": "wormscore, 65 releases: fresh reviews found 45, doing a whole job 23, other programs and readers 15. The formulas held every time. The two commonest causes: a microscope's file read wrongly (29), and something changed after a later step had used it (28).",
+  "detail": "wormscore, 65 releases: fresh reviews found 45, doing a whole job 23, other programs and readers 15. The formulas themselves held. The two commonest causes: a microscope's file read wrongly (29), and something changed after a later step had used it (28).",
   "src": "wormscore, October to December 2026"
  },
  {
   "id": "coverage",
   "topic": "Checking",
   "sure": "strong",
-  "say": "“100% tested” says little. A day after wormscore’s report said so, 30 faults were found.",
+  "say": "“100% tested” says little. A day after wormscore’s report said so, 33 faults were found.",
   "detail": "A study of 31,000 test suites says such a share should not be used as a target.",
   "src": "Inozemtseva and Holmes 2014",
   "url": "https://cs.ubc.ca/~rtholmes/papers/icse_2014_inozemtseva.pdf"
@@ -438,8 +438,8 @@ PB.research = [
   "id": "looks-first",
   "topic": "arjunkai’s own record",
   "sure": "own",
-  "say": "The look was built seven times, everything else once. Nothing about the look was in the plan.",
-  "detail": "Idea Tryouts, 798 commits: of every 100 lines added to the dashboard 45 were taken out again; of the server 7. The plan had 12 lines on the look and no picture. “Pretty bulky” came 43 minutes after the first pages.",
+  "say": "The look was built seven times, everything else once. The plan said almost nothing about it.",
+  "detail": "Idea Tryouts, 798 commits: of every 100 lines added to the dashboard 45 were taken out again; of the server 7. The plan had 12 lines on the look and no picture. “Pretty bulky” came 41 minutes after the first pages.",
   "src": "Idea Tryouts's history"
  },
  {
@@ -456,7 +456,7 @@ PB.research = [
   "sure": "own",
   "say": "A page of notes costs what it asks for, not what it weighs. arjunkai’s page made small wishes 2.3 times as expensive, until two lines were changed.",
   "detail": "Eight small wishes in a row, in two small apps, four times each, 35 hidden checks. Without the page: 138 of 140, $2.31, 7 minutes. With it: 139, $5.37, 17 minutes. With “check in proportion”, and the note for tomorrow no longer written after every wish: 140, $3.40, 11 minutes.",
-  "src": "arjunkai, 27 December 2026"
+  "src": "27 December 2026"
  },
  {
   "id": "notes-dont-hold",
@@ -464,7 +464,7 @@ PB.research = [
   "sure": "own",
   "say": "Writing it down often didn't help: 59 times arjunkai had to say something again, mostly with a note already there.",
   "detail": "Notes are kept per project and don't travel. There were too many (668 lines in one file). Nothing checked them.",
-  "src": "arjunkai’s chats, counted"
+  "src": "counted in the chats"
  },
  {
   "id": "one-action",
@@ -472,7 +472,7 @@ PB.research = [
   "sure": "own",
   "say": "Rules that name one action held (“ask before publishing”). Rules that need judgement didn't (“look at everything”).",
   "detail": "So turn a wish into an action, or into a check that runs by itself.",
-  "src": "arjunkai’s chats, counted"
+  "src": "counted in the chats"
  },
  {
   "id": "own-marks",
@@ -480,14 +480,14 @@ PB.research = [
   "sure": "own",
   "say": "Claude's own marks said nothing about what arjunkai would say.",
   "detail": "6 of 6 screens “at production standard”; the next two chats, the same evening, brought 27 corrections. 596 of 598 points ticked; thirteen minutes later came the first complaint.",
-  "src": "arjunkai’s chats, counted"
+  "src": "counted in the chats"
  },
  {
   "id": "content-test",
   "topic": "Design",
   "sure": "medium",
   "say": "Real content makes a page look better. 101 people rated pages with realistic content higher than the same pages without.",
-  "detail": "An older model. In arjunkai’s own test no page was picked that had the content but nothing real to look at: content alone isn't enough.",
+  "detail": "An older model. In arjunkai’s own test no page was picked that had only the content: content alone isn't enough.",
   "src": "Kolthoff, chapter 6",
   "url": "https://arxiv.org/html/2608.24749"
  },
@@ -497,7 +497,7 @@ PB.research = [
   "sure": "own",
   "say": "Photographs of real products won. Seven apps, five ways of asking, arjunkai choosing blind: every pick was a page made with help, six of seven with photographs.",
   "detail": "Photographs alone 4, with written directions and measured numbers 2, directions alone 1, plain 0, one sentence 0. The price hardly differed: $1.49 against $1.37 a page. One person's eye, one try each, and the photographs were of products they had pointed at.",
-  "src": "arjunkai’s design test, 26 December 2026"
+  "src": "design test, 26 December 2026"
  },
  {
   "id": "judges-wrong",
@@ -505,7 +505,7 @@ PB.research = [
   "sure": "own",
   "say": "AI judges never once agreed with arjunkai’s first pick: 0 of 21. They loved the inventive pages; arjunkai chose the calm ones.",
   "detail": "Where there was a page made from a single sentence, they put it first 17 times of 18. arjunkai never chose one of those.",
-  "src": "arjunkai’s design test, 26 December 2026"
+  "src": "design test, 26 December 2026"
  },
  {
   "id": "praise",
@@ -513,7 +513,7 @@ PB.research = [
   "sure": "own",
   "say": "What was praised had been shown side by side, or modelled on something real.",
   "detail": "The logo: seven simple marks side by side, after four single tries had failed. The look: 35 real products, then a sample.",
-  "src": "arjunkai’s chats, counted"
+  "src": "counted in the chats"
  },
  {
   "id": "second-look",
@@ -521,7 +521,7 @@ PB.research = [
   "sure": "own",
   "say": "A second, fresh look that tries only what the first didn't adds more than a second full check.",
   "detail": "On one app: 13 more serious faults, against 3 from a second full run, for less money. On wormscore: 14 faults at first, then 19 more. After those were mended and 1,700 tests had passed, another fresh look at the changes found four serious ones in what they did together.",
-  "src": "arjunkai, 25 and 26 December 2026"
+  "src": "25 and 26 December 2026"
  },
  {
   "id": "moments",
@@ -543,7 +543,7 @@ PB.research = [
   "id": "extras-out",
   "topic": "arjunkai’s own record",
   "sure": "own",
-  "say": "Leave the extras out of the first build. arjunkai’s first app got 56 of them, and most were questioned or dropped.",
+  "say": "Leave the extras out of the first build. Idea Tryouts got 56 of them, and most were questioned or dropped.",
   "detail": "Play money, raises, hiring, moods, a walk through the town: built, defended, hidden, and then taken out one by one.",
   "src": "Idea Tryouts"
  },
@@ -632,7 +632,7 @@ PB.research = [
   "sure": "own",
   "say": "Everything loaded at the start is paid for in every chat: arjunkai’s began with 68,250 tokens before the first word. About 44% of that could go.",
   "detail": "A quarter was one project's notes, 16% the list of 93 skills, of which 53 had never been used. Taking it out saves only 5 to 9% of the cost; the better reason is that some of it was wrong.",
-  "src": "arjunkai’s set-up, 25 December 2026"
+  "src": "the set-up, 25 December 2026"
  },
  {
   "id": "clash",
@@ -649,7 +649,7 @@ PB.research = [
   "sure": "own",
   "say": "What a tool checks holds. What a note asks for often doesn't.",
   "detail": "The scanner for secrets, the wording test and the security check held every time. “Never force push” was only written down, while the settings allowed every push.",
-  "src": "arjunkai’s set-up, 25 December 2026"
+  "src": "the set-up, 25 December 2026"
  },
  {
   "id": "long-talks",
@@ -657,7 +657,7 @@ PB.research = [
   "sure": "own",
   "say": "Long talks are what costs most. With the limit at a million tokens each step re-read 436,000; before, 254,000.",
   "detail": "Reading again was 64% of the price. The default shortens a talk at about 400,000.",
-  "src": "arjunkai’s chats, counted, December 2026"
+  "src": "counted in the chats, December 2026"
  },
  {
   "id": "undo-first",
@@ -799,7 +799,7 @@ PB.research = [
   "topic": "Notes and memory",
   "sure": "weak",
   "say": "Keep what is true now apart from what happened. That took away a third of the corrections; halving the lines did nothing.",
-  "detail": "One owner who wrote no code, 391 chats in a month. Their own report, and the case closest to this one.",
+  "detail": "One owner who wrote no code, 391 chats in a month. Their own report, and the case most like arjunkai’s.",
   "src": "arXiv 2606.19121",
   "url": "https://arxiv.org/abs/2606.19121"
  },
@@ -907,7 +907,7 @@ PB.research = [
   "sure": "once",
   "say": "A night was lost to a usage limit. It ran out at 1:20 because many agents ran at once; it came back at 2:40, and nothing started the work again until 10:27.",
   "detail": "Two rules since then: at most two agents at once, and an hourly timer that goes on with the work.",
-  "src": "arjunkai, 26 December 2026"
+  "src": "26 December 2026"
  },
  {
   "id": "short-words",
@@ -1230,15 +1230,15 @@ PB.research = [
   "sure": "own",
   "say": "Don't polish your messages. Typed loosely and with mistakes, everything came out right; a ready-made prompt or a rewrite added nothing.",
   "detail": "Seven small apps, 60 chats, hidden checks. As typed: 100 of 100. With a card on how such a job is done well: 100. Rewritten into a full prompt first: 100, for 24% more. Eight wishes in a row in one chat: 100 as typed, 99.5 with the cards. With Opus 5.6 and a page of notes on how arjunkai works; without that page the last one was 98.6. It says nothing about looks or about very large apps.",
-  "src": "arjunkai, 26 December 2026"
+  "src": "26 December 2026"
  },
  {
   "id": "own-skill-test",
   "topic": "arjunkai’s own record",
   "sure": "own",
   "say": "A good checking skill pays: it found 10 true and serious new faults, plain Claude 5, for 1.4 times the price.",
-  "detail": "One app, each way a first check and a fresh second look; every new finding was tried again by somebody who didn't know where it came from. The skill, production-pass, had partly grown up on this app, so the test leans its way.",
-  "src": "arjunkai, 26 December 2026",
+  "detail": "One app, each way a first check and a fresh second look; every new finding was tried again by somebody who didn't know where it came from. The skill, production-pass, had partly grown up on Idea Tryouts, the app it was tested on, so the test leans its way.",
+  "src": "26 December 2026",
   "url": "https://github.com/arjunkai/production-pass"
  },
  {

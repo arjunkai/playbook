@@ -1,5 +1,5 @@
 # Logins and privacy: who sees what
-Of 200 apps built with an AI and put online, 64 in 100 let people reach what wasn't theirs.
+As soon as others reach it online. Of 200 apps built with an AI and put online, 64 in 100 let people reach what wasn't theirs.
 
 - A few people you know: a ready-made login in front of the whole app, such as Cloudflare Access (free for up to 50).
 - Many people: a ready-made login inside, such as Google's or Supabase's. Never let the AI invent one.

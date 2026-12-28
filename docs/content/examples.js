@@ -113,7 +113,7 @@ PB.examples = [
     "sent": {
      "own": "somebody new tried the app, their report is report.md. fix what loses something or isnt true, and what made them stop. the small stuff goes on a list for later. then show me it works"
     },
-    "back": "The nine worst are mended. The same checks, made from the report: the old version fails 37 of 38, the new one passes all 47. The small things went on a list for later.",
+    "back": "The nine worst are mended. Checks were made from the report. The old version failed 37 of 38; the new one passes all 47 there are now. The small things went on a list for later.",
     "pic": "plant-today.jpg",
     "alt": "Plant Log, finished: what wants water today, and what comes later this week.",
     "foot": "10 minutes, $2.00"
@@ -135,7 +135,7 @@ PB.examples = [
   "kind": "test",
   "found": "Photographs of real apps help: six of the seven pages arjunkai picked were made with them.",
   "t": "One request, five ways",
-  "line": "Does it help to show Claude something, or does it do better alone? Seven apps, each asked for in five ways: one sentence; plain, with the real texts; plus directions in words; plus photographs of real apps; and all of it together. Every page was made by a new chat that knew nothing else. arjunkai chose without knowing how each was made.",
+  "line": "Does it help to show Claude something, or does it do better alone? Seven apps, asked for in up to five ways: one sentence; plain, with the real texts; plus directions in words; plus photographs of real apps; and all of it together. Every page was made by a new chat that knew nothing else. arjunkai chose without knowing how each was made.",
   "strips": [
    {
     "id": "shed",
@@ -440,7 +440,7 @@ PB.examples = [
    "l": [
     "Before others rely on your app, a checking skill is worth it. arjunkai’s is free: [production-pass](https://github.com/arjunkai/production-pass). Without it, [this prompt](#/prompts/fresh-eyes) and [a second look](#/prompts/second-look) do about half of it.",
     "Then use the app yourself for ten minutes. No check replaces that.",
-    "It is one app, and the skill had partly grown up on it. For looks, a skill was no help at all: see [One request, five ways](#/examples/ways)."
+    "It is one app, and the skill had partly grown up on it. For looks, design skills did no better than none in four tests by others: [what they found](#/research/rulebook)."
    ]
   }
  },
@@ -449,7 +449,7 @@ PB.examples = [
   "t": "Idea Tryouts, the look",
   "line": "[Idea Tryouts](https://github.com/arjunkai/idea-tryouts) is a small town of AIs that write ideas and grade each other’s. What was planned was built once. The look, which the plan left open, was built seven times in 30 days. What ended it was an evening with real apps.",
   "strip": {
-   "t": "One page, nine days apart and then two",
+   "t": "One page, from 16 to 25 December",
    "shots": [
     {
      "pic": "look-1.jpg",
@@ -462,7 +462,7 @@ PB.examples = [
      "when": "24 December, 1:21",
      "name": "The same, polished",
      "said": "the spacing just looks weird here",
-     "l": "Nine days and about 270 changes later. Every number was right and it was still the same kind of page."
+     "l": "Eight days and about 270 changes later. Every number was right and it was still the same kind of page."
     },
     {
      "pic": "look-3.jpg",
@@ -535,7 +535,7 @@ PB.examples = [
  {
   "id": "strangers",
   "t": "Idea Tryouts, first strangers",
-  "line": "For 26 days only the one who built Idea Tryouts and the one who owned it had used it. Then four AI people used it for hours, on a day when all 1,203 tests passed.",
+  "line": "For 26 days only arjunkai, and Claude who built it, had used Idea Tryouts. Then four AI people used it for hours, on a day when all 1,203 tests passed.",
   "bars": [
    {
     "t": "Who met the 69 problems of 22 December",
@@ -566,7 +566,7 @@ PB.examples = [
    },
    {
     "t": "Then lists were made from the code and tried line by line",
-    "max": 184,
+    "max": 477,
     "rows": [
      [
       "Promises on screen",
@@ -591,6 +591,12 @@ PB.examples = [
       50,
       "",
       "7 were wrong"
+     ],
+     [
+      "Buttons",
+      477,
+      "",
+      "19 could only say no"
      ]
     ],
     "l": "About 90 faults more, in an app whose tests all passed."
@@ -657,7 +663,7 @@ PB.examples = [
       ""
      ],
      [
-      "arjunkai’s own images",
+      "Real images",
       3,
       ""
      ],
@@ -672,7 +678,7 @@ PB.examples = [
       ""
      ]
     ],
-    "l": "There were 1,578 tests, and the day before, the report said that 100% of the buttons were covered. Tests keep old faults from coming back. They did not find these. [Why the whole way](#/research/whole-way)"
+    "l": "There were 1,578 tests, and on 24 December the report said that 100% of the buttons were covered. Tests keep old faults from coming back. They did not find these. [Why the whole way](#/research/whole-way)"
    },
    {
     "t": "Where the serious ones sat",
@@ -699,7 +705,7 @@ PB.examples = [
       ""
      ],
      [
-      "Sums",
+      "Measuring and statistics",
       8,
       ""
      ],
@@ -718,7 +724,7 @@ PB.examples = [
    }
   ],
   "time": {
-   "t": "Four days that taught the most",
+   "t": "Four moments that taught the most",
    "l": [
     [
      "8 to 18 November",

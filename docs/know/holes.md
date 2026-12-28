@@ -1,5 +1,5 @@
 # Have somebody else look for holes
-Asked to be safe from the start, the same six apps came out with 24 holes instead of 51.
+Before others use it. Asked to be safe from the start, the same six apps came out with 24 holes instead of 51.
 
 - Say in the first request who will use it, and that it has to be “ready for production”. In one test that alone brought known holes back in 11 of 100 tries instead of 26.
 - Then let a fresh chat try to break in, on a copy.

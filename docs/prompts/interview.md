@@ -1,5 +1,5 @@
 ### Ask me until it is clear (`interview`)
-**When:** You have an idea and it is still foggy. Once the set-up is installed, the person can type `/new-app` in Claude Code instead. Works in any AI chat; without files, write the result into the chat. People also say: new app idea start begin plan project describe.
+**When:** You have an idea and it is still foggy. Works in any AI chat; without files, write the result into the chat. People also say: new app idea start begin plan project describe.
 
 ```text
 I want to build something: {what}.

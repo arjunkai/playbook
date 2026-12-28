@@ -1,5 +1,5 @@
 # What an agent is
-Your chat can start other Claudes. Each gets one task, works on its own with an empty memory, and comes back with a report. Claude Code calls them subagents. You don't have to set anything up: say “send an agent to …”.
+A second Claude that your chat sends off for one job. Your chat can start other Claudes. Each gets one task, works on its own with an empty memory, and comes back with a report. Claude Code calls them subagents. You don't have to set anything up: say “send an agent to …”.
 
 You (ask) -> Your chat (hands out) -> Agent (does one task) + Agent (does one task) -> Your chat (puts it together) -> You (decide)
 

@@ -333,6 +333,23 @@ dialog.large::backdrop{background:rgba(0,0,0,.8)}
 .lessons section,.lessons section+section{margin:0;padding:18px 0;border-bottom:1px solid var(--line)}
 .lessons section>.link{display:inline-block;margin-top:8px}
 
+/* a picture on its way: its place is kept, grey and softly moving, then it fades in */
+:where(img[data-i]){height:auto}
+img[data-i]:not(.in),.wait i{--g:color-mix(in srgb,var(--ink) 6%,transparent);background:linear-gradient(100deg,var(--g) 42%,color-mix(in srgb,var(--ink) 12%,transparent) 50%,var(--g) 58%) 0 0/280% 100%;animation:wait 1.5s linear infinite;color:transparent}
+img[data-i].in.late{animation:come .3s ease-out}
+@keyframes wait{from{background-position:115% 0}to{background-position:-15% 0}}
+@keyframes come{from{opacity:.25}to{opacity:1}}
+/* the page before its words are there; only seen when that takes longer than a blink */
+.wait{opacity:0;animation:show .2s .35s forwards;padding:44px 40px 44px 280px;max-width:1400px;grid-column:1/-1}
+.wait::before{content:"";position:fixed;inset:0 auto 0 0;width:240px;background:var(--menu);border-right:1px solid var(--line)}
+.wait i{display:block;border-radius:var(--r-box);height:150px}
+.wait>i:nth-child(1){height:30px;width:min(320px,70%);border-radius:8px}
+.wait>i:nth-child(2){height:16px;width:min(560px,90%);margin:14px 0 30px;border-radius:6px}
+.wait div{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+@media (max-width:760px){.wait{padding:76px 18px 40px}.wait::before{inset:0 0 auto 0;width:auto;height:52px;border-right:0;border-bottom:1px solid var(--line)}}
+@keyframes show{to{opacity:1}}
+@media (prefers-reduced-motion:reduce){img[data-i]:not(.in),.wait i,img[data-i].in.late{animation:none}}
+
 /* on a phone: the menu is one row, and a page that was opened comes before the list it stands in */
 @media (max-width:760px){.menu{position:static;height:auto;flex-direction:row;align-items:center;overflow-x:auto;scrollbar-width:none;border-right:0;border-bottom:1px solid var(--line);padding:8px 12px;gap:4px}.menu .brand{margin:0 8px 0 4px;font-size:0;gap:0}.menu ul{display:flex;gap:2px;padding:0}.menu li+li{margin-top:0}.menu li>*{gap:0;white-space:nowrap}.menu li svg{display:none}.menu .foot{margin:0;padding:0;display:flex;align-items:center}.menu .mine:empty{display:none}.menu .mine small{display:none}.menu .look,.menu .mine button{width:auto}
 .split>.rail{position:static;height:auto;padding:20px 18px 0;border:0}.split>.rail .top{padding:0;margin:0}.split>.rail .find,.split>.rail .grp,.split>.rail .sl{display:none}.split>.rail h2{font-size:var(--t-text);font-weight:400}.split>.rail h2 a::before{content:"\2039\00a0"}.read{padding-top:14px}}

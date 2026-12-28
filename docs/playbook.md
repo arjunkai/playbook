@@ -1,6 +1,8 @@
 # The playbook: how to build things with an AI
 
-**If you are an AI helping somebody with this:** 1. Find what they want in the table below. 2. Read that way and say which step they are at. 3. Give them the prompt of that step, whole and word for word, with the blanks filled in, or do what it says yourself if you are the one who works on the app. 4. Stop where the step says it needs the person: taste, money and what goes out to others are theirs. Say what a claim rests on if they ask: the findings are at the end, each with how sure it is.
+**If you are an AI helping somebody with this:** 1. Find what they want in the table below. 2. Read that guide and say which step they are at. 3. Give them the prompt of that step, whole and word for word, with the blanks filled in, or do what it says yourself if you are the one who works on the app. 4. Stop where the step says it needs the person: taste, money and what goes out to others are theirs. Say what a claim rests on if they ask: the findings are at the end, each with how sure it is.
+
+arjunkai is the GitHub user who wrote this with Claude, while building Idea Tryouts (a small town of AIs that write ideas and grade each other’s: https://github.com/arjunkai/idea-tryouts) and wormscore (a tool for scoring microscope images without knowing which is which: https://wormscore.org).
 
 Words in curly brackets are blanks: {name} the app's name, {what} what it is in one sentence, {who} who uses it, {job} the one job it must do well, {never} what it must never do, {folder} its folder. {word:hint} is a blank with a hint. Fill them in from what the person tells you, or ask. Never leave a bracket in what you hand over.
 
@@ -28,7 +30,7 @@ Any AI can read this. To build an app it has to work in a folder on the person�
 5. **Check the whole way, not only the new part.** After a change, go on to the very end. What comes after it has to be right too.
 6. **Let somebody else check.** Whoever made it can't see it any more. That goes for Claude too: check in a new chat.
 7. **Few notes, more checks that run by themselves.** Every line in the notes is read every time. A check that runs by itself needs no reading.
-8. **Taste, money and what goes out are yours.** Taste, money, what goes out. Everything else it can decide and tell you.
+8. **Taste, money and what goes out are yours.** Those three it asks you about. Everything else it can decide and tell you.
 
 # The guides, step by step
 
@@ -85,7 +87,7 @@ Write down exactly what stands on the main pages: real names, real numbers, real
 - **Rests on:** `content-test`
 
 ### 5. Make three samples (needs the person)
-Made apart, you pick one. Takes: 20 minutes each, at the same time.
+Made apart, you pick one. Takes: 6 to 20 minutes each, at the same time.
 
 Three whole samples of the main pages, each from a new chat that doesn’t know the others. They open in the browser and the buttons work. You see them side by side, without knowing how each was made.
 - **The person:** Do the same small job in each. Point at the best one, or say “none”.
@@ -165,7 +167,7 @@ AI finds what is broken. Only people show what confuses people. Three who have n
 ### 12. Give it to others (needs the person)
 An address, then new versions. Takes: an hour.
 
-The first time it needs an address and six short questions answered: [Get it to others, and onto a phone]. Every later version goes the whole way once more, from the outside.
+The first time it needs an address and six short questions answered: Get it to others, and onto a phone (know/onto-phones.md). Every later version goes the whole way once more, from the outside.
 - **The person:** Say yes. Nothing goes out without it.
 - **The AI:** Leads you to the address. For a new version: tries it from the one people have now, and writes what changed and who is affected.
 - **Comes out:** An address people can open, or a new version and a note they understand
@@ -191,7 +193,7 @@ Say what you want to be able to do, and why. Add a picture of now, and of what y
 Straight in, or a plan first. Takes: 1 minute.
 
 If the change fits in one sentence, let it be done. If it touches several places, or you aren’t sure what you want, ask for a plan of ten lines and read it.
-- **The AI:** Reads the parts it touches, then writes the plan: what changes, what doesn’t, how we will see that it works.
+- **The AI:** Reads the parts it touches, then writes the plan: what changes, what doesn’t, how you will see that it works.
 - **Go on when:** the plan says how you will check it.
 - **Prompts:** Make a plan I can read (`plan`)
 - **Rests on:** `plan-first`
@@ -287,7 +289,7 @@ If the fault could have changed somebody’s results or lost their work, say so 
 - **Rests on:** `who-is-affected`
 
 ## Make it look good (`look`)
-What Claude needs from you: the real texts, real apps to look at, and your eye. Only one part looks wrong? Then take the quick way: [Show me three better versions].
+What Claude needs from you: the real texts, real apps to look at, and your eye. Only one part looks wrong? Then take the quick way: Show me three better versions (prompts/options.md).
 
 Ways back: from “Make three, pick one” to “Look at real apps” (none of them); from “Go through every screen” to “Every button on one page” (a part is missing).
 
@@ -518,7 +520,7 @@ Hand over something that works, even if it is less. Half a change is hard to pic
 ### 2. Write one page
 What is true, what comes next, what not.
 
-Where it stands, the next three things, what was tried and didn’t work, what must not be touched, and the owner’s words that matter.
+Where it stands, the next three things, what was tried and didn’t work, what must not be touched, and those of your own words that matter.
 - **Comes out:** `NOW.md`, replaced each time, never grown
 - **Go on when:** it is under a page.
 - **Prompts:** Hand over to the next chat (`handover`)
@@ -545,7 +547,7 @@ A new chat reads the page and says what it would do first. If that is wrong, the
 ## Start something new
 
 ### Ask me until it is clear (`interview`)
-**When:** You have an idea and it is still foggy. Once the set-up is installed, the person can type `/new-app` in Claude Code instead. Works in any AI chat; without files, write the result into the chat. People also say: new app idea start begin plan project describe.
+**When:** You have an idea and it is still foggy. Works in any AI chat; without files, write the result into the chat. People also say: new app idea start begin plan project describe.
 
 ```text
 I want to build something: {what}.
@@ -568,7 +570,7 @@ Read it back to me in five lines. Don't write any code yet.
 Talk to it by voice; long, loose answers are fine. If it asks something you don't care about, say “your choice”.
 
 ### Test the risky part first (`hardest`)
-**When:** Before any design. After the one page. Once the set-up is installed, the person can type `/new-app` in Claude Code instead. People also say: risk idea worth it feasible proof.
+**When:** Before any design. After the one page. People also say: risk idea worth it feasible proof.
 
 ```text
 Read docs/one-page.md of {name}. Which one question, answered badly, makes the whole thing pointless? Tell me in a sentence, and what a good answer would look like.
@@ -581,7 +583,7 @@ Write down the answer in five lines, in a new file in docs/decisions: the questi
 For the stop-or-go, ask a new chat that didn't build it. People, and chats, don't stop at a line they drew themselves.
 
 ### Show me real apps that do this (`look-real`)
-**When:** Before anything is drawn. Also when you don't know what you like. Once the set-up is installed, the person can type `/new-look` in Claude Code instead. People also say: ugly looks bad cheap design style inspiration example reference pretty.
+**When:** Before anything is drawn. Also when you don't know what you like. People also say: ugly looks bad cheap design style inspiration example reference pretty.
 
 ```text
 I'm making {what}, used by {who}.
@@ -615,7 +617,7 @@ Say for each page what somebody comes there to find out, and what they do next. 
 Read it as if it were the app. If you wouldn't need a line, strike it out now.
 
 ### Make me three samples (`three`)
-**When:** You have real apps to look at, and the real texts. Now see it. Once the set-up is installed, the person can type `/new-look` in Claude Code instead. People also say: ugly looks bad cheap design mockup prototype demo style pretty new look three.
+**When:** You have real apps to look at, and the real texts. Now see it. People also say: ugly looks bad cheap design mockup prototype demo style pretty new look three.
 
 ```text
 Make three samples of how {name} could look, so that I can pick one. It is {what}, used by {who}.
@@ -635,7 +637,7 @@ In arjunkai’s test every page that was picked had been made with help like thi
 Learned since: Ask for each sample with one item, with the usual number, and with very many, before you pick. Five samples were all shown with four images, while real projects have 20 to 200. The first question was about more than four, and three more samples had to be made. (one of arjunkai’s apps, 27 December 2026)
 
 ### One sample, the exact request (`sample`)
-**When:** For a chat without agents, or to repeat arjunkai’s test. Send it from three new chats. Once the set-up is installed, the person can type `/new-look` in Claude Code instead. People also say: ugly looks bad cheap design mockup prototype demo style pretty new look.
+**When:** For a chat without agents, or to repeat arjunkai’s test. Send it from three new chats. People also say: ugly looks bad cheap design mockup prototype demo style pretty new look.
 
 ```text
 {name}: {what}. It is used by {who}. The one job it must do well: {job}.
@@ -783,7 +785,7 @@ Measure what a picture doesn't show: is the page wider than the window, how many
 Mend each thing where its style is set, so that it's right everywhere. No new look, nothing moved to another place. Then show me before and after side by side, and list what you saw and left alone.
 ```
 
-If you say the same thing about the whole look twice, polishing won't help: the kind of look is wrong. Go to “Give an app a new look”.
+If you say the same thing about the whole look twice, polishing won't help: the kind of look is wrong. Go to the guide “Make it look good”.
 
 Learned since: Let the automatic tests take a picture of every screen they open, then look through all the pictures yourself. The tests already opened every window and rare state, so one added line took 365 pictures. Looking through them took half an hour and showed fifteen faults, although all tests had passed. (one of arjunkai’s apps, 27 December 2026) Check every warning: does its sign and colour say “warning”, and does it have a place of its own? The message that the app wasn't answering was a plain dark box, standing where the running job normally stands. arjunkai didn't recognise it as a warning. (Idea Tryouts, 27 December 2026) Remove a button that repeats another on the same screen, but keep whatever useful thing it did for people. “Start it again” repeated the start button already on screen. It was dropped, and the question people had typed now reappears in the form by itself. (Idea Tryouts, 27 December 2026)
 
@@ -976,7 +978,7 @@ For something Claude did a minute ago, `/rewind` is quicker. It doesn't bring ba
 ## Checking
 
 ### Use it like a real person (`fresh-eyes`)
-**When:** It works for you and others will use it. Once the set-up is installed, the person can type `/check` in Claude Code instead. People also say: test check try quality before launch.
+**When:** It works for you and others will use it. People also say: test check try quality before launch.
 
 ```text
 You have never seen {name}. It is {what}, for {who}.
@@ -997,7 +999,7 @@ Use the skill production-pass for this (github.com/arjunkai/production-pass; if 
 In a new chat, so that it doesn't know what it was meant to do.
 
 ### A second look: only what nobody tried (`second-look`)
-**When:** After the first report is in. Once the set-up is installed, the person can type `/check` in Claude Code instead. People also say: test again check more.
+**When:** After the first report is in. People also say: test again check more.
 
 ```text
 Somebody already checked {name}; the report is in {report:which file}. Read it and mark everything it shows was tried.
@@ -1092,7 +1094,7 @@ Get a new version of {name} ready. Don't publish anything before I say yes.
 After my yes: publish it, download it like a stranger, and try that download. Then open it on my own computer with my real data: look only, change nothing, and tell me what is different from the copy you tested on.
 ```
 
-Learned since: Before a release, run the same finished work through the old and the new version, and let a small program compare all results. The same finished projects went through the released version, the next one and the new look: 36,637 table values and 4,336 pictures came out the same. (Idea Tryouts, 27 December 2026)
+Learned since: Before a release, run the same finished work through the old and the new version, and let a small program compare all results. The same finished projects went through the old and the new version: 36,637 table values and 4,336 pictures came out the same. (wormscore, 27 December 2026)
 
 ### Use it and show me (`press-it`)
 **When:** After every change you can see. People also say: test click browser screenshot verify.
@@ -1193,7 +1195,7 @@ Tell me in three lines what is different from what you remember, with the page's
 ## Long work
 
 ### Work on this while I'm away (`night-job`)
-**When:** Overnight, or for a few hours. Once the set-up is installed, the person can type `/night` in Claude Code instead. People also say: overnight sleep night alone away automatic.
+**When:** Overnight, or for a few hours. People also say: overnight sleep night alone away automatic.
 
 ```text
 Work on this until it is done; I'm away until {until:when}.
@@ -1237,7 +1239,7 @@ Write me the morning page, under 200 words. First what I can open and try, with 
 ```
 
 ### Hand over to the next chat (`handover`)
-**When:** The talk is long, it is late, or another computer goes on. Once the set-up is installed, the person can type `/handover` in Claude Code instead. People also say: new chat too long full context save continue tomorrow other computer.
+**When:** The talk is long, it is late, or another computer goes on. People also say: new chat too long full context save continue tomorrow other computer.
 
 ```text
 Write NOW.md anew, under a page, for somebody who knows nothing of this talk. Replace what stands there; don't add to it. The date and the last commit go at the top.
@@ -1252,7 +1254,7 @@ Then read it as a stranger: is anything in it only clear to us?
 ```
 
 ### Pick up where we stopped (`pick-up`)
-**When:** The first message of a new chat. Once the set-up is installed, the person can type `/go-on` in Claude Code instead. People also say: continue resume new chat go on.
+**When:** The first message of a new chat. People also say: continue resume new chat go on.
 
 ```text
 Read NOW.md and docs/one-page.md in {folder}, and look at the last few commits. If they say something else than NOW.md, trust the commits and say so. Tell me in five lines where it stands and what you do first. Then do it, unless something there is mine to decide.
@@ -1558,21 +1560,21 @@ Your exact words, with the date. A summary loses the part that matters.
 
 What must show, not how it looks. The smallest case first.
 
-## Rounds                 (what somebody comes here to find out; what they do next)
+## <name of the page>     (what somebody comes here to find out; what they do next)
 | | Moment | What must show | What can be pressed | Built |
 |---|---|---|---|---|
-| R1 | nothing yet | | | |
-| R2 | the first one, its first second | | | |
-| R3 | one | | | |
-| R4 | the usual amount | | | |
-| R5 | a hundred, and the longest name | | | |
-| R6 | running | | | |
-| R7 | stopped half-way | | | |
-| R8 | failed, and why | | | |
-| R9 | finished while I look | | | |
-| R10 | finished while I was away | | | |
-| R11 | no network, app not answering | | | |
-| R12 | changed in another window | | | |
+| 1 | nothing yet | | | |
+| 2 | the first one, its first second | | | |
+| 3 | one | | | |
+| 4 | the usual amount | | | |
+| 5 | a hundred, and the longest name | | | |
+| 6 | running | | | |
+| 7 | stopped half-way | | | |
+| 8 | failed, and why | | | |
+| 9 | finished while I look | | | |
+| 10 | finished while I was away | | | |
+| 11 | no network, app not answering | | | |
+| 12 | changed in another window | | | |
 
 ## Rules for every page
 1. The title is the name of the page. News stands in the rows.
@@ -1606,7 +1608,7 @@ Rows .. high, corners .., spacing in steps of ..
 | Page | Modelled on (picture) |
 |---|---|
 
-Frozen on …. It changes only when the owner asks. A check guards it: …
+Frozen on …. It changes only when I ask. A check guards it: …
 ```
 
 Fill it by reading the numbers from the sample, not from memory.
@@ -1625,9 +1627,9 @@ Fill it by reading the numbers from the sample, not from memory.
 - [ ] opened a file made with the version before
 - [ ] updated from the version people have, and gone back
 - [ ] numbers people act on worked out a second time by separate code
-- [ ] nothing in it that isn't ours to give: names, keys, real data
+- [ ] nothing in it that isn't mine to give: names, keys, real data
 - [ ] notes in plain words; if a fault touched results: who is affected, what to do
-- [ ] the owner said yes
+- [ ] I said yes
 - [ ] afterwards: downloaded it like a stranger, and it runs
 
 Not checked this time: …
@@ -1644,7 +1646,7 @@ Not checked this time: …
 **Ways.** A: …   B: …   and the plainest way there is:
 **The same for all.** model, material, time, no help by hand
 **Cases.** … different ones
-**Who judges, without knowing which is which.** the owner; …
+**Who judges, without knowing which is which.** me; …
 **Counted.** time, tokens, faults
 **It wins if** …            **otherwise we** …
 **What this can't show.** …
@@ -1678,7 +1680,7 @@ Order it so that stopping half-way still leaves something useful.
 ## Using the AI
 
 ### Let it see and press your app
-An AI that presses through the running app and mends what it finds comes out 16 to 24 points of 100 better. Left alone it often doesn't even look.
+The most useful thing you can give it. An AI that presses through the running app and mends what it finds comes out 16 to 22 points of 100 better. Left alone it often doesn't even look.
 
 - Ask for it: “Use the app yourself, as I would, and show me a picture of each step.”
 - The Claude desktop app opens what you build in its own Browser pane and checks its changes there. In an editor or a terminal Claude needs the browser extension “Claude in Chrome”.
@@ -1692,7 +1694,7 @@ The usual mistake: Trying only what is new. What worked before breaks quietly.
 Rests on: `use-it`, `old-breaks`
 
 ### Say what you saw, not what you think it is
-When people named a wrong reason for a fault, the best model objected 86 times in 100, the one below it 46. The other times it went along.
+A wrong reason from you often becomes its reason. When people named a wrong reason for a fault, the best model objected 86 times in 100, the one below it 46. The other times it went along.
 
 - Say what you pressed, what came, and what you expected. Ask for the reason; don't name it.
 - One sentence helps more than any other: **“Check what I just said against the project before you act.”** With it, at least 96 of 100 wrong reasons were noticed.
@@ -1725,11 +1727,11 @@ The usual mistake: Everything on “max”. It empties your limit two to three t
 Rests on: `models-now`, `picture-faults`
 
 ### Plan first, then Auto
-Asked again and again, people just press yes. Of 1,053 testers 14 in 100 stopped a plainly dangerous command, and after fifty questions 5. The automatic check stopped 89.
+Your yes is worth most before the work begins. Asked again and again, people just press yes. Of 1,053 testers 14 in 100 stopped a plainly dangerous command, and after fifty questions 5. The automatic check stopped 89.
 
 - A large or unclear job: **Plan**. Read which screens change, what gets deleted, and how you will see that it works.
 - Every day: **Auto**. A second AI looks at the risky steps. Never “Bypass permissions” on your own computer.
-- What must never happen needs a [lock]. With purposely unclear wishes, Auto let 81 of 100 things through that it should have stopped.
+- What must never happen needs a lock (know/locks.md). With purposely unclear wishes, Auto let 81 of 100 things through that it should have stopped.
 - To change it: `Shift+Tab` in a terminal, `Ctrl+Shift+M` in the desktop app.
 
 Prompts: What may you do without asking? (`what-may-it`)
@@ -1743,7 +1745,7 @@ Practised people interrupt twice as often as beginners.
 
 - Watch the first minute. Wrong way? Press `Esc`. What is done stays.
 - A remark while it works: type it and press Enter. It reads it on the way.
-- Take back what it just did: `/rewind`. For anything older: [Go back to a version that worked].
+- Take back what it just did: `/rewind`. For anything older: Go back to a version that worked (prompts/go-back.md).
 - Corrected twice, and still wrong? Start a new chat with one message that has everything you learned.
 
 The usual mistake: Taking `/rewind` for a backup. It misses what commands and agents changed.
@@ -1751,7 +1753,7 @@ The usual mistake: Taking `/rewind` for a backup. It misses what commands and ag
 Rests on: `interrupt`, `own-undo`, `one-message`
 
 ### Make it read today's manual
-On things that had changed lately, 43 of 100 pieces of its code ran. With the manual in front of it, 66.
+Its knowledge ends on a certain day. The parts your app uses go on changing. On things that had changed lately, 43 of 100 pieces of its code ran. With the manual in front of it, and a larger model, 66.
 
 - Say “look it up first, on the official page”. It doesn't always do that by itself.
 - You know the page? Paste its address. For a file, type `@` and its name.
@@ -1764,10 +1766,10 @@ The usual mistake: Trusting an address that nobody opened.
 Rests on: `old-knowledge`, `made-up-links`
 
 ### Short chats, and what eats your limit
-A long chat costs more, and it misses more: a plainly dangerous step was noticed 99.7 times in 100 in a short chat, 69 times in a very long one.
+At every step the whole chat is read again. A long chat costs more, and it misses more: a plainly dangerous step was noticed 99.7 times in 100 in a short chat, 69 times in a very long one.
 
 - One job, one chat. In the Claude app: **+ New**. In a terminal: `/clear`; `/resume` brings the old one back.
-- You go on tomorrow? [Carry on tomorrow] shows how nothing gets lost.
+- You go on tomorrow? Carry on tomorrow (guides/hand.md) shows how nothing gets lost.
 - Away for more than an hour? Your next message pays for the whole chat again. Better a fresh one.
 - What took most: the ring under the box in the app, `/usage` in a terminal.
 - **At the limit:** it says when it's back. In a terminal, leave the chat open and it goes on by itself. Twice in one week? Take Sonnet for the everyday things.
@@ -1779,7 +1781,7 @@ The usual mistake: “One quick thing” in yesterday's long chat.
 Rests on: `context-rot`, `long-talks`, `models-now`
 
 ### Ask why, so that you can steer
-Of 52 programmers who learned something new, those with an AI knew half of it afterwards, those without two thirds. Those who had the AI explain things kept up.
+You don't have to read code. You have to know what you own. Of 52 programmers who learned something new, those with an AI knew half of it afterwards, those without two thirds. Those who had the AI explain things kept up.
 
 - After each larger piece, have it explained to you as the owner.
 - `/btw why did you do it that way?` asks on the side, without stopping the work.
@@ -1805,7 +1807,7 @@ The usual mistake: Installing everything a video recommends.
 Rests on: `skill-crowd`, `unsafe-skills`, `skills-average`
 
 ### Talk, then read it over
-But of 919 students, those who sent spoken words unread got what they wanted less often. Read over first, there was no difference.
+Three times as fast as typing on a phone. But of 919 students, those who sent spoken words unread got what they wanted less often. Read over first, there was no difference.
 
 - Anywhere on Windows: the Windows key and `H`. In a terminal: `/voice`, then hold the space bar. In an editor: the microphone.
 - Read it once before you send it, above all names, numbers and “not”.
@@ -1820,7 +1822,7 @@ What others say without explaining it.
 
 | Word | What it is |
 |---|---|
-| Agent, helper, subagent | A second Claude that your chat sends off for one job. [More] |
+| Agent, helper, subagent | A second Claude that your chat sends off for one job. More (know/agent.md) |
 | Token | A piece of a word. What an AI reads and writes is counted in them, and your limit too. |
 | Terminal | A window where you type commands instead of pressing buttons. You don't need one: the Claude app does the same. |
 | Editor | A program that shows the files of your app, such as VS Code. You don't need that either. |
@@ -1838,7 +1840,7 @@ What others say without explaining it.
 ## Agents
 
 ### What an agent is
-Your chat can start other Claudes. Each gets one task, works on its own with an empty memory, and comes back with a report. Claude Code calls them subagents. You don't have to set anything up: say “send an agent to …”.
+A second Claude that your chat sends off for one job. Your chat can start other Claudes. Each gets one task, works on its own with an empty memory, and comes back with a report. Claude Code calls them subagents. You don't have to set anything up: say “send an agent to …”.
 
 You (ask) -> Your chat (hands out) -> Agent (does one task) + Agent (does one task) -> Your chat (puts it together) -> You (decide)
 
@@ -1871,7 +1873,7 @@ Prompts: Split this between agents (`split`)
 Rests on: `many-read`, `one-writer`, `two-on-one`, `fresh-review`, `parallel`
 
 ### How to brief an agent
-Claude writes the task for its agents itself. It does that better when you ask for these five things. Without them agents did the same work twice, or left gaps.
+Like a good colleague who just walked in. Claude writes the task for its agents itself. It does that better when you ask for these five things. Without them agents did the same work twice, or left gaps.
 
 - **The goal**, and what it is for.
 - **What is known already**, and what was ruled out.
@@ -1891,7 +1893,7 @@ One for a question, two or three to compare. More only when you can say why.
 - Each one draws on the same limit as your chat. One uses about four times what a chat uses, several together about fifteen times. So: one for a plain question.
 - Two or three when they really look at different things, such as three samples of a look. More than ten only for research with ten real parts.
 - Before a night: two. arjunkai once lost nine hours because many ran at once and the limit was reached at 1:20.
-- A lock keeps it from getting out of hand: `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS` in the [settings]. Four is a sensible stop.
+- A lock keeps it from getting out of hand: `CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS` in the settings (know/locks.md). Four is a sensible stop.
 
 The usual mistake: Sending more because it feels faster. For building it isn't.
 
@@ -1935,7 +1937,7 @@ Rests on: `one-writer`, `fresh-review`, `no-hovering`, `check-between`
 ## Your app
 
 ### Use what most people use
-In a test with 17 kinds of small app, each built with six sets of tools, the widely used ones worked far more often.
+The AI builds best with what it has seen most. In a test with 17 kinds of small app, each built with six sets of tools, the widely used ones worked far more often.
 
 - Only for you: a page in your browser, or a small program on your computer.
 - For others: a web page. There is nothing to install.
@@ -1983,7 +1985,7 @@ When it can be skipped: Only you use it, on one computer.
 Rests on: `one-browser`, `not-theirs`
 
 ### Keep keys where nobody finds them
-Among public versions saved with Claude Code, 3.2 in 100 held a key: twice as many as usual.
+A key is a password for a service. Whoever has it spends your money. Among public versions saved with Claude Code, 3.2 in 100 held a key: twice as many as usual.
 
 - Keys go into a file called `.env`. You type them in there yourself, and Git leaves that file out.
 - Whatever a web page receives, everybody can read. No key ever goes in there.
@@ -1998,7 +2000,7 @@ When it can be skipped: Your app needs no key.
 Rests on: `keys-leak`, `keys-private`
 
 ### Put a cap on every bill
-A stolen key cost a small company $82,314 in two days. Before that, it paid $180 a month.
+Before the first use, not after the first bill. A stolen key cost a small company $82,314 in two days. Before that, it paid $180 a month.
 
 - Begin with a plan that stops when it is full, instead of one that sends a bill.
 - You pay for something? Set the cap the same day.
@@ -2014,7 +2016,7 @@ When it can be skipped: Nothing in it has your card.
 Rests on: `key-bill`
 
 ### Logins and privacy: who sees what
-Of 200 apps built with an AI and put online, 64 in 100 let people reach what wasn't theirs.
+As soon as others reach it online. Of 200 apps built with an AI and put online, 64 in 100 let people reach what wasn't theirs.
 
 - A few people you know: a ready-made login in front of the whole app, such as Cloudflare Access (free for up to 50).
 - Many people: a ready-made login inside, such as Google's or Supabase's. Never let the AI invent one.
@@ -2029,7 +2031,7 @@ When it can be skipped: Only you use it, and it isn't online.
 Rests on: `not-theirs`
 
 ### Have somebody else look for holes
-Asked to be safe from the start, the same six apps came out with 24 holes instead of 51.
+Before others use it. Asked to be safe from the start, the same six apps came out with 24 holes instead of 51.
 
 - Say in the first request who will use it, and that it has to be “ready for production”. In one test that alone brought known holes back in 11 of 100 tries instead of 26.
 - Then let a fresh chat try to break in, on a copy.
@@ -2044,7 +2046,7 @@ When it can be skipped: Only you use it, on your own computer.
 Rests on: `safe-from-start`, `not-theirs`
 
 ### Be the first to know when it breaks
-In 100 jobs of about eight months each, 18 of 20 AI models broke something old in at least half of them.
+Old things break quietly when new ones come. In 100 jobs of about eight months each, 18 of 20 AI models broke something old in at least half of them.
 
 - One test that does the app's main job to its last result, each time a version is saved.
 - No hidden errors: a plain line on the screen, the details in a log file, no passwords in it.
@@ -2060,7 +2062,7 @@ When it can be skipped: Only you use it. Keep the log file.
 Rests on: `old-breaks`
 
 ### Mend known holes once a month
-Sometimes one of them has a hole. React, which very many apps use, mended one of the worst kind on 3 December 2025; apps without a server weren't touched. Those who don't update keep it.
+Your app stands on ready-made parts by strangers. Sometimes one of them has a hole. React, which very many apps use, mended one of the worst kind on 3 December 2025; apps without a server weren't touched. Those who don't update keep it.
 
 - GitHub writes to you about known holes: Settings, Advanced Security, Dependabot alerts.
 - Update only what has a hole, one at a time, with every test after each.
@@ -2090,7 +2092,7 @@ When it can be skipped: It holds only your own data.
 # The set-up of the computer
 
 ## The folder of an app
-Three pages and four folders. Good names do most of the work: from the names alone, a model found the right file for 79 of 100 faults. [Why] (finding: names-carry)
+Three pages and a few folders. Good names do most of the work: from the names alone, a model found the right file for 79 of 100 faults. Why (finding: names-carry)
 - Every test picture, log and try goes into `scratch`. All of it may be thrown away.
 - Nothing is called “old”, “v2” or “final”. Git keeps the old ones.
 - More than about twenty things in a folder: make a new level.
@@ -2119,7 +2121,7 @@ my-app/
 Nothing is moved. Side files fold under their main file, and what only tools need is hidden. Idea Tryouts’s list went from 39 rows to 23.
 - A small arrow shows a file with others folded in it. **Open it before you delete or move that file**, or all of them go.
 - One window for each app. The files at the side, the talk with Claude as a tab in the middle.
-- These lines work in VS Code and in Cursor: open the settings as a file and put them inside the brackets.
+- These lines work in VS Code and in Cursor: open the settings as a file. If it is empty, paste everything. If not, leave out the first and the last bracket, and put the rest in with what is there.
 
 settings.json of the editor:
 
@@ -2154,11 +2156,11 @@ settings.json of the editor:
 ```
 
 ## One page about how you work
-The one file that is read in every project. Without it, 59 things had to be said again in four weeks, because [each project kept its own notes] (finding: notes-dont-hold). Write down only what Claude can’t know.
+The one file that is read in every project. Without it, 59 things had to be said again in four weeks, because each project kept its own notes (finding: notes-dont-hold). Write down only what Claude can’t know.
 - Copy it, put your name in, and take out what isn’t true for you.
-- It belongs into a file `CLAUDE.md` in the folder `.claude` of your user folder. Tell Claude “put this there”, and it does.
+- It belongs in a file `CLAUDE.md` in the folder `.claude` of your user folder. Tell Claude “put this there”, and it does.
 - Under a page. When a line goes in, another goes out.
-- Say how much is enough. What the page asks for is done for every small wish, and arjunkai’s page made those 2.3 times as expensive until it did. [What was measured] (finding: page-cost)
+- Say how much is enough. Claude does what the page asks for on every small wish. arjunkai’s page made small wishes 2.3 times as expensive, until it said how much is enough. What was measured (finding: page-cost)
 
 ~/.claude/CLAUDE.md:
 
@@ -2192,7 +2194,7 @@ Anything other people will see or get, anything that costs money, and deleting w
 ```
 
 ## Locks, and a night that isn’t lost
-A rule in the notes is kept about three times in four; a lock is kept every time. So the few things that must never happen go here. The last three lines make Claude wait when your usage limit runs out, and go on by itself: without them arjunkai lost nine hours of a night. [Why locks] (finding: enforce)
+A rule in the notes is kept about three times in four; a lock is kept every time. So the few things that must never happen go here. The first two lines under “env” make Claude wait when your usage limit runs out, and go on by itself: without them arjunkai lost nine hours of a night. Why locks (finding: enforce)
 - You have a settings file already? Then don’t paste over it. Give this text to Claude and say: add these lines to my settings and keep everything else.
 - “Deny” is for what must never happen. “Ask” is for what may happen with your yes.
 - The lock stops at four agents; two at once is what to ask for, so that the usage limit lasts.
@@ -2225,7 +2227,7 @@ A rule in the notes is kept about three times in four; a lock is kept every time
 ```
 
 ## Only the skills you use
-Every skill is described to Claude at the start of every session. arjunkai’s set-up offered 93; in two months 29 had been used. With 202 installed, a test came out 21 points worse, mostly because the wrong one was picked. [Why] (finding: skill-crowd)
+Every skill is described to Claude at the start of every session. arjunkai’s set-up offered 93; in two months 29 had been used. With 202 installed, a test came out 21 points worse, mostly because the wrong one was picked. Why (finding: skill-crowd)
 - Type `/skills` and press space on one until it says “user-only”: Claude no longer sees it, and you can still type its name.
 - Before you keep a new one, do the same job three times with it and without it.
 
@@ -2247,12 +2249,12 @@ What is known, how it was tested and how sure it is. A test beats a famous name,
 - `taste` Show three. If you show one, nobody says no. Shown one design, 0 of 36 people turned it down. Shown three, 3 of 12 did. (some tests; Tohidi and others 2006, https://groups.cs.umass.edu/nmahyar/wp-content/uploads/sites/8/2019/01/reading22.pdf)
 - `examples-help` Looking at examples early gives better and fresher ideas. Late, it only adds copying. 43 studies together, and one with 81 people on when to show them. Say what not to copy. (well tested; Sio and others; Kulkarni and others 2012, https://www.cs.cmu.edu/~spdow/files/RepeatedExamplesCogSci2012.pdf)
 - `first-sight` At first sight people like pages that are simple and look like their kind. 59 and 82 people. After use, a page that is hard to use looks uglier to them. (some tests; Tuch and others 2012, https://research.google.com/pubs/archive/38315.pdf)
-- `kind-first` Settle the kind of design before polishing. It took 35 minutes, after four weeks without it. Four restyles of one layout were turned down with the same words. Then real products were photographed, arjunkai pointed at one, and a sample of nine pages stood 36 minutes later. (seen once; Idea Tryouts, 3 to 25 December 2026)
+- `kind-first` Settle the kind of design before polishing. It took 35 minutes, after four weeks without it. Four restyles of one layout were turned down with the same words. Then real products were photographed, arjunkai pointed at one, and a sample of nine pages stood 36 minutes later. (seen once; Idea Tryouts, 26 November to 25 December 2026)
 - `two-strikes` The same remark about the kind twice means the kind is wrong. Stop polishing and pick another. “Bulky” and “like AI” are on record on five days before the layout itself was changed. A remark about one spot is simply mended. (seen once; Idea Tryouts)
 - `point` Ask people to point, not to explain. Explaining changes what they choose. People asked to give reasons for a choice of poster chose differently, and liked it less three weeks later. Only seen in a search, the paper wasn't opened. (weak; Wilson and others 1993)
 - `freeze` Set a design part by part: first the kind, then the sizes, then each page. Collect wishes for one later date. No study on this was found for software. Eleven engineering firms do it that way. (opinion; Eger and others, https://www.designsociety.org/download-publication/23137/the_role_)
 - `ai-judge` AI is a poor judge of what you will like: it agrees with people 54 to 81% of the time, and guessing is 50. Four studies, 30 screens to 654 pairs. Your eye decides on looks. (some tests; Four papers, 2025 and 2026, https://arxiv.org/abs/2510.08783)
-- `content-test` Real content makes a page look better. 101 people rated pages with realistic content higher than the same pages without. An older model. In arjunkai’s own test no page was picked that had the content but nothing real to look at: content alone isn't enough. (some tests; Kolthoff, chapter 6, https://arxiv.org/html/2608.24749)
+- `content-test` Real content makes a page look better. 101 people rated pages with realistic content higher than the same pages without. An older model. In arjunkai’s own test no page was picked that had only the content: content alone isn't enough. (some tests; Kolthoff, chapter 6, https://arxiv.org/html/2608.24749)
 - `undo-first` Undo beats a question. Ask only before something is gone for good, say what will be lost, and name the buttons after what they do: “Delete file” and “Keep file”, not “Yes” and “No”. A question at every small thing is soon pressed away without being read. Advice from people who test how others use software, not a count. (opinion; Nielsen Norman Group, https://www.nngroup.com/articles/confirmation-dialog/)
 - `pick-own` Make several and pick with your own eye. That won 60% of the comparisons; the person's taste written down won 48%, a plain request 41%. 12 people, blind. A program that had seen eight of somebody's picks chose one page out of sixteen. Eight picks said more than a description. (some tests; MIT 2026, https://arxiv.org/html/2604.09876)
 - `rulebook` A long rulebook for looks doesn't pay with today's models. Four separate tests say so. The owner of ten real screens judged 60 pairs blind: no skill won 25 of its 30, the two skills 19 and 14, for a third more tokens. In another, 11 of 18 design skills left more signs of AI than none. (well tested; Silicon Design; daily.dev; plinth; OpenSkillEval, https://github.com/drevendev/Silicon-Design/issues/11)
@@ -2270,8 +2272,8 @@ What is known, how it was tested and how sure it is. A test beats a famous name,
 - `ai-testers` AI testers find what is broken. They miss what confuses people, and cry wolf. People named 7.5 trouble spots each, AI about 0.5. As inspector it raised 43 to 52 false alarms against 3 to 6 by experts. Older models. (some tests; Two papers, 2025, https://arxiv.org/abs/2512.03568)
 - `use-it` Check by using the running app: 65% right became 81 to 87%. 20 web apps, tests that press through the app and then repair. No gain when the tester itself couldn't be trusted. (well tested; 2026 study, https://arxiv.org/abs/2605.17242)
 - `tests-first` Say which test matters. Only ordering “work test-first” made it break more, not less. 100 repairs with a small model: things broken by the change rose from 6.1% to 9.9%. With a list of the tests that matter: 1.8%. (some tests; 2026 study, https://arxiv.org/abs/2603.17973)
-- `whole-way` Go the whole way, to the last result. Of 98 serious faults in wormscore’s releases, none was found by an automatic test. wormscore, 65 releases: fresh reviews found 45, doing a whole job 23, other programs and readers 15. The formulas held every time. The two commonest causes: a microscope's file read wrongly (29), and something changed after a later step had used it (28). (arjunkai’s own test or record; wormscore, October to December 2026)
-- `coverage` “100% tested” says little. A day after wormscore’s report said so, 30 faults were found. A study of 31,000 test suites says such a share should not be used as a target. (well tested; Inozemtseva and Holmes 2014, https://cs.ubc.ca/~rtholmes/papers/icse_2014_inozemtseva.pdf)
+- `whole-way` Go the whole way, to the last result. Of 98 serious faults in wormscore’s releases, none was found by an automatic test. wormscore, 65 releases: fresh reviews found 45, doing a whole job 23, other programs and readers 15. The formulas themselves held. The two commonest causes: a microscope's file read wrongly (29), and something changed after a later step had used it (28). (arjunkai’s own test or record; wormscore, October to December 2026)
+- `coverage` “100% tested” says little. A day after wormscore’s report said so, 33 faults were found. A study of 31,000 test suites says such a share should not be used as a target. (well tested; Inozemtseva and Holmes 2014, https://cs.ubc.ca/~rtholmes/papers/icse_2014_inozemtseva.pdf)
 - `breaks` Try the steps in a random order. That is how a way to lose files in Dropbox was found. A rule like “this must not change the answer” finds about 50 times as many planted faults as an ordinary test, three quarters of them within 20 tries. (some tests; Hughes and others 2016; Ravi and Coblenz 2025, https://doi.org/10.1109/ICST.2016.37)
 - `independent` A second try by the same AI is only partly a second opinion. For numbers that matter, use another program or a person. From one model, less than a third of the hoped-for gain was left. Programs written apart by people fail together too, more than chance allows. (some tests; Nogueira and others 2026; Knight and Leveson 1986, https://arxiv.org/abs/2607.02808)
 - `one-review` One fresh look at the whole, at the end, catches what plain work ships. A look after every step finds nothing more. A tiny program, three runs each: plain shipped the same crash every time ($0.47), one look at the end caught it every time ($1.83), a look after every task found no more ($4.53). (some tests; superpowers, change 2756, https://github.com/obra/superpowers)
@@ -2291,14 +2293,14 @@ What is known, how it was tested and how sure it is. A test beats a famous name,
 - `stale` One line that is out of date misleads more than none. 1,608 runs: a stale line in the notes misled 33 to 38 points more often than the same line in the code. (some tests; 2026 study, https://arxiv.org/abs/2612.33355)
 - `wording` Write “do this”, not “if that, do this”: kept 78% of the time against 64%. 86 tasks, Opus 5. (some tests; 2026 study, https://arxiv.org/abs/2611.04367)
 - `clear-out` With each new model, take old rules out. Anthropic cut over 80% of Claude Code's own instructions and lost nothing it could measure. Their own tests. (some tests; Anthropic, https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models)
-- `page-cost` A page of notes costs what it asks for, not what it weighs. arjunkai’s page made small wishes 2.3 times as expensive, until two lines were changed. Eight small wishes in a row, in two small apps, four times each, 35 hidden checks. Without the page: 138 of 140, $2.31, 7 minutes. With it: 139, $5.37, 17 minutes. With “check in proportion”, and the note for tomorrow no longer written after every wish: 140, $3.40, 11 minutes. (arjunkai’s own test or record; arjunkai, 27 December 2026)
+- `page-cost` A page of notes costs what it asks for, not what it weighs. arjunkai’s page made small wishes 2.3 times as expensive, until two lines were changed. Eight small wishes in a row, in two small apps, four times each, 35 hidden checks. Without the page: 138 of 140, $2.31, 7 minutes. With it: 139, $5.37, 17 minutes. With “check in proportion”, and the note for tomorrow no longer written after every wish: 140, $3.40, 11 minutes. (arjunkai’s own test or record; 27 December 2026)
 - `clash` Rules that contradict each other do more harm than long ones: Claude “may pick one arbitrarily”. arjunkai’s notes had four such pairs, and eight lines that were no longer true. (well tested; Claude Code, documentation on memory, https://code.claude.com/docs/en/memory)
-- `enforce` What a tool checks holds. What a note asks for often doesn't. The scanner for secrets, the wording test and the security check held every time. “Never force push” was only written down, while the settings allowed every push. (arjunkai’s own test or record; arjunkai’s set-up, 25 December 2026)
+- `enforce` What a tool checks holds. What a note asks for often doesn't. The scanner for secrets, the wording test and the security check held every time. “Never force push” was only written down, while the settings allowed every push. (arjunkai’s own test or record; the set-up, 25 December 2026)
 - `context-rot` A very full talk misses things. A plainly dangerous step was noticed 99.7% of the time at 100,000 tokens, 69% at 800,000. One kind of task, an older Claude. There is no fixed limit, but shorter is safer and much cheaper. (well tested; arXiv 2605.12366, https://arxiv.org/abs/2605.12366)
 - `notes-for-next` A page for whoever comes next pays: they needed 42 to 63% fewer tokens and solved up to 15 points more. 75 tasks, 724 runs for each of three models. (well tested; arXiv 2606.02875, https://arxiv.org/abs/2606.02875)
 - `fresh-session` When a long talk is shortened, the details go: 6% of exact answers survived, 40% of the gist. So write down what matters before it gets long. Told in one line to look in the old record, it got 77 to 94% right. A limit in numbers survived 2 times in 13. (some tests; arXiv 2611.39334, 2612.31933, https://arxiv.org/abs/2611.39334)
 - `old-line` Claude follows an old note against the code: 86% of the time. One sentence turned that round to 94% for the code. The sentence: “When documentation and existing code disagree, follow the code, and point out each inconsistency in your final reply.” 320 runs. (well tested; arXiv 2610.30571, https://arxiv.org/abs/2610.30571)
-- `now-history` Keep what is true now apart from what happened. That took away a third of the corrections; halving the lines did nothing. One owner who wrote no code, 391 chats in a month. Their own report, and the case closest to this one. (weak; arXiv 2606.19121, https://arxiv.org/abs/2606.19121)
+- `now-history` Keep what is true now apart from what happened. That took away a third of the corrections; halving the lines did nothing. One owner who wrote no code, 391 chats in a month. Their own report, and the case most like arjunkai’s. (weak; arXiv 2606.19121, https://arxiv.org/abs/2606.19121)
 
 ## Working with AI
 - `done-when` Claude can't tell by itself whether its work is right. Give it something outside itself to check against. Asked about 2,180 finished pieces, agents were right 53% of the time. The Claude models passed 77 to 95% of the wrong ones. (well tested; Amazon 2026, https://arxiv.org/abs/2611.02207)
@@ -2327,10 +2329,10 @@ What is known, how it was tested and how sure it is. A test beats a famous name,
 - `old-knowledge` On parts that had changed lately, 43 of 100 pieces of code ran. With the manual at hand and a larger model, 66. 270 real changes in eight packages, eleven models, 2026. (some tests; arxiv 2604.09515, https://arxiv.org/abs/2604.09515)
 - `ask-explain` Have things explained to you. With an AI people knew 50% of what they had just used, without it 67%; those who asked for explanations kept up. 52 programmers, early in their work. Those who left it all to the AI knew less than 40%. (some tests; Anthropic, January 2026, https://www.anthropic.com/research/AI-assistance-coding-skills)
 - `spoken` Speak, but read it over. Sent unread, spoken wishes did worse than typed ones in two of three tasks; read over first, there was no difference. 919 students, 2026. Speaking is about three times as fast as typing on a phone (Stanford, 2016). (some tests; arxiv 2607.05808, https://arxiv.org/abs/2607.05808)
-- `plain-is-enough` Don't polish your messages. Typed loosely and with mistakes, everything came out right; a ready-made prompt or a rewrite added nothing. Seven small apps, 60 chats, hidden checks. As typed: 100 of 100. With a card on how such a job is done well: 100. Rewritten into a full prompt first: 100, for 24% more. Eight wishes in a row in one chat: 100 as typed, 99.5 with the cards. With Opus 5.6 and a page of notes on how arjunkai works; without that page the last one was 98.6. It says nothing about looks or about very large apps. (arjunkai’s own test or record; arjunkai, 26 December 2026)
+- `plain-is-enough` Don't polish your messages. Typed loosely and with mistakes, everything came out right; a ready-made prompt or a rewrite added nothing. Seven small apps, 60 chats, hidden checks. As typed: 100 of 100. With a card on how such a job is done well: 100. Rewritten into a full prompt first: 100, for 24% more. Eight wishes in a row in one chat: 100 as typed, 99.5 with the cards. With Opus 5.6 and a page of notes on how arjunkai works; without that page the last one was 98.6. It says nothing about looks or about very large apps. (arjunkai’s own test or record; 26 December 2026)
 
 ## Agents
-- `one-writer` One builds. On the newest models a single agent matched or beat every team at code, up to three times cheaper. 300 repairs and other work, December 2026. Two agents sharing one job had 30% less success than one doing both halves (600 tasks). (well tested; Google and Cambridge 2026, https://arxiv.org/abs/2612.28759)
+- `one-writer` One builds. On the newest models a single agent matched or beat every team at code, up to three times cheaper. 300 repairs and other work, December 2026. (well tested; Google and Cambridge 2026, https://arxiv.org/abs/2612.28759)
 - `many-read` Several may read. Questions that split up went 81% better with agents; step-by-step work went up to 70% worse. 260 set-ups. For wide searching Anthropic saw 90% more, at about 15 times the tokens of a chat. (some tests; Google; Anthropic, https://arxiv.org/abs/2512.08296)
 - `fresh-review` A new chat checks better than the one that built it looking a second time. 150 planted errors: 28.6 against 21.7. Reading alone isn't enough: it has to run the thing. (some tests; 2026 study, https://arxiv.org/abs/2603.12123)
 - `no-hovering` Once, at the end. A reviewer after every step cost 89% more and brought nothing. 44 support tickets, a small test. Orders to “double-check” cost 23% more and brought nothing either. (weak; Anthropic, https://claude.dev/blog/unhobbling-agent-harnesses)
@@ -2362,23 +2364,23 @@ What is known, how it was tested and how sure it is. A test beats a famous name,
 - `keys-private` Nobody stops a key you upload to a private GitHub copy. GitHub stops them by itself only in public ones. For private ones it is off, and needs a paid addition. So the list of what never goes in is written before the first version. (well tested; GitHub, documentation on push protection, December 2026, https://docs.github.com/en/code-security/secret-scanning/introduction/about-push-protection)
 
 ## arjunkai’s own record
-- `looks-first` The look was built seven times, everything else once. Nothing about the look was in the plan. Idea Tryouts, 798 commits: of every 100 lines added to the dashboard 45 were taken out again; of the server 7. The plan had 12 lines on the look and no picture. “Pretty bulky” came 43 minutes after the first pages. (arjunkai’s own test or record; Idea Tryouts's history)
+- `looks-first` The look was built seven times, everything else once. The plan said almost nothing about it. Idea Tryouts, 798 commits: of every 100 lines added to the dashboard 45 were taken out again; of the server 7. The plan had 12 lines on the look and no picture. “Pretty bulky” came 41 minutes after the first pages. (arjunkai’s own test or record; Idea Tryouts's history)
 - `corrections` One message in three was a correction, and four in ten of those were about looks. A sample would have shown nearly all of them. 1,284 typed messages in 60 chats. After looks: things that don't work (17%), words nobody understands (17%), things with no clear use (9%). (arjunkai’s own test or record; Idea Tryouts and wormscore, counted in the chats)
-- `notes-dont-hold` Writing it down often didn't help: 59 times arjunkai had to say something again, mostly with a note already there. Notes are kept per project and don't travel. There were too many (668 lines in one file). Nothing checked them. (arjunkai’s own test or record; arjunkai’s chats, counted)
-- `one-action` Rules that name one action held (“ask before publishing”). Rules that need judgement didn't (“look at everything”). So turn a wish into an action, or into a check that runs by itself. (arjunkai’s own test or record; arjunkai’s chats, counted)
-- `own-marks` Claude's own marks said nothing about what arjunkai would say. 6 of 6 screens “at production standard”; the next two chats, the same evening, brought 27 corrections. 596 of 598 points ticked; thirteen minutes later came the first complaint. (arjunkai’s own test or record; arjunkai’s chats, counted)
-- `refs-test` Photographs of real products won. Seven apps, five ways of asking, arjunkai choosing blind: every pick was a page made with help, six of seven with photographs. Photographs alone 4, with written directions and measured numbers 2, directions alone 1, plain 0, one sentence 0. The price hardly differed: $1.49 against $1.37 a page. One person's eye, one try each, and the photographs were of products they had pointed at. (arjunkai’s own test or record; arjunkai’s design test, 26 December 2026)
-- `judges-wrong` AI judges never once agreed with arjunkai’s first pick: 0 of 21. They loved the inventive pages; arjunkai chose the calm ones. Where there was a page made from a single sentence, they put it first 17 times of 18. arjunkai never chose one of those. (arjunkai’s own test or record; arjunkai’s design test, 26 December 2026)
-- `praise` What was praised had been shown side by side, or modelled on something real. The logo: seven simple marks side by side, after four single tries had failed. The look: 35 real products, then a sample. (arjunkai’s own test or record; arjunkai’s chats, counted)
-- `second-look` A second, fresh look that tries only what the first didn't adds more than a second full check. On one app: 13 more serious faults, against 3 from a second full run, for less money. On wormscore: 14 faults at first, then 19 more. After those were mended and 1,700 tests had passed, another fresh look at the changes found four serious ones in what they did together. (arjunkai’s own test or record; arjunkai, 25 and 26 December 2026)
+- `notes-dont-hold` Writing it down often didn't help: 59 times arjunkai had to say something again, mostly with a note already there. Notes are kept per project and don't travel. There were too many (668 lines in one file). Nothing checked them. (arjunkai’s own test or record; counted in the chats)
+- `one-action` Rules that name one action held (“ask before publishing”). Rules that need judgement didn't (“look at everything”). So turn a wish into an action, or into a check that runs by itself. (arjunkai’s own test or record; counted in the chats)
+- `own-marks` Claude's own marks said nothing about what arjunkai would say. 6 of 6 screens “at production standard”; the next two chats, the same evening, brought 27 corrections. 596 of 598 points ticked; thirteen minutes later came the first complaint. (arjunkai’s own test or record; counted in the chats)
+- `refs-test` Photographs of real products won. Seven apps, five ways of asking, arjunkai choosing blind: every pick was a page made with help, six of seven with photographs. Photographs alone 4, with written directions and measured numbers 2, directions alone 1, plain 0, one sentence 0. The price hardly differed: $1.49 against $1.37 a page. One person's eye, one try each, and the photographs were of products they had pointed at. (arjunkai’s own test or record; design test, 26 December 2026)
+- `judges-wrong` AI judges never once agreed with arjunkai’s first pick: 0 of 21. They loved the inventive pages; arjunkai chose the calm ones. Where there was a page made from a single sentence, they put it first 17 times of 18. arjunkai never chose one of those. (arjunkai’s own test or record; design test, 26 December 2026)
+- `praise` What was praised had been shown side by side, or modelled on something real. The logo: seven simple marks side by side, after four single tries had failed. The look: 35 real products, then a sample. (arjunkai’s own test or record; counted in the chats)
+- `second-look` A second, fresh look that tries only what the first didn't adds more than a second full check. On one app: 13 more serious faults, against 3 from a second full run, for less money. On wormscore: 14 faults at first, then 19 more. After those were mended and 1,700 tests had passed, another fresh look at the changes found four serious ones in what they did together. (arjunkai’s own test or record; 25 and 26 December 2026)
 - `moments` Faults live in the moments nobody drew: the first minute, one thing, a stop half-way. Two checks and nine testers had missed about 15 things arjunkai found in ten minutes. Nearly all were in moments that had only been looked at as still pictures of a full town. (arjunkai’s own test or record; Idea Tryouts, 25 December 2026)
 - `stranger-early` Let a stranger try the main job as soon as it works. arjunkai waited 26 days, and then came 69 problems. arjunkai had met 3 of them. Four new testers took an empty town for a game. (arjunkai’s own test or record; Idea Tryouts, 22 December 2026)
-- `extras-out` Leave the extras out of the first build. arjunkai’s first app got 56 of them, and most were questioned or dropped. Play money, raises, hiring, moods, a walk through the town: built, defended, hidden, and then taken out one by one. (arjunkai’s own test or record; Idea Tryouts)
+- `extras-out` Leave the extras out of the first build. Idea Tryouts got 56 of them, and most were questioned or dropped. Play money, raises, hiring, moods, a walk through the town: built, defended, hidden, and then taken out one by one. (arjunkai’s own test or record; Idea Tryouts)
 - `own-tests` A bar written down before measuring keeps out what only feels good. It kept out a search that found 20% against a bar of 60%, a second way of drafting, and a team of eleven checkers that cost four times as much. (arjunkai’s own test or record; Idea Tryouts and production-pass)
-- `start-weight` Everything loaded at the start is paid for in every chat: arjunkai’s began with 68,250 tokens before the first word. About 44% of that could go. A quarter was one project's notes, 16% the list of 93 skills, of which 53 had never been used. Taking it out saves only 5 to 9% of the cost; the better reason is that some of it was wrong. (arjunkai’s own test or record; arjunkai’s set-up, 25 December 2026)
-- `long-talks` Long talks are what costs most. With the limit at a million tokens each step re-read 436,000; before, 254,000. Reading again was 64% of the price. The default shortens a talk at about 400,000. (arjunkai’s own test or record; arjunkai’s chats, counted, December 2026)
-- `night-lost` A night was lost to a usage limit. It ran out at 1:20 because many agents ran at once; it came back at 2:40, and nothing started the work again until 10:27. Two rules since then: at most two agents at once, and an hourly timer that goes on with the work. (seen once; arjunkai, 26 December 2026)
-- `own-skill-test` A good checking skill pays: it found 10 true and serious new faults, plain Claude 5, for 1.4 times the price. One app, each way a first check and a fresh second look; every new finding was tried again by somebody who didn't know where it came from. The skill, production-pass, had partly grown up on this app, so the test leans its way. (arjunkai’s own test or record; arjunkai, 26 December 2026, https://github.com/arjunkai/production-pass)
+- `start-weight` Everything loaded at the start is paid for in every chat: arjunkai’s began with 68,250 tokens before the first word. About 44% of that could go. A quarter was one project's notes, 16% the list of 93 skills, of which 53 had never been used. Taking it out saves only 5 to 9% of the cost; the better reason is that some of it was wrong. (arjunkai’s own test or record; the set-up, 25 December 2026)
+- `long-talks` Long talks are what costs most. With the limit at a million tokens each step re-read 436,000; before, 254,000. Reading again was 64% of the price. The default shortens a talk at about 400,000. (arjunkai’s own test or record; counted in the chats, December 2026)
+- `night-lost` A night was lost to a usage limit. It ran out at 1:20 because many agents ran at once; it came back at 2:40, and nothing started the work again until 10:27. Two rules since then: at most two agents at once, and an hourly timer that goes on with the work. (seen once; 26 December 2026)
+- `own-skill-test` A good checking skill pays: it found 10 true and serious new faults, plain Claude 5, for 1.4 times the price. One app, each way a first check and a fresh second look; every new finding was tried again by somebody who didn't know where it came from. The skill, production-pass, had partly grown up on Idea Tryouts, the app it was tested on, so the test leans its way. (arjunkai’s own test or record; 26 December 2026, https://github.com/arjunkai/production-pass)
 - `own-eye` Use it yourself for ten minutes before you call it finished. Four careful checks found none of the 15 things arjunkai had noticed. What only arjunkai saw: titles that change, parts that jump while something runs, a large empty gap, a button nobody needs, an odd sentence. What the checks saw: lost work, untrue numbers, dead ends. (arjunkai’s own test or record; Idea Tryouts, 25 and 26 December 2026)
 
 ## Ready-made systems

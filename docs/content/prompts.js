@@ -1,7 +1,6 @@
 PB.prompts = [
  {
   "id": "interview",
-  "cmd": "/new-app",
   "group": "Start something new",
   "title": "Ask me until it is clear",
   "when": "You have an idea and it is still foggy.",
@@ -17,7 +16,6 @@ PB.prompts = [
  },
  {
   "id": "hardest",
-  "cmd": "/new-app",
   "group": "Start something new",
   "title": "Test the risky part first",
   "when": "Before any design. After the one page.",
@@ -32,7 +30,6 @@ PB.prompts = [
  },
  {
   "id": "look-real",
-  "cmd": "/new-look",
   "group": "Start something new",
   "title": "Show me real apps that do this",
   "when": "Before anything is drawn. Also when you don't know what you like.",
@@ -59,7 +56,6 @@ PB.prompts = [
  },
  {
   "id": "three",
-  "cmd": "/new-look",
   "group": "Start something new",
   "title": "Make me three samples",
   "also": "ugly looks bad cheap design mockup prototype demo style pretty new look three",
@@ -74,7 +70,6 @@ PB.prompts = [
  },
  {
   "id": "sample",
-  "cmd": "/new-look",
   "group": "Start something new",
   "title": "One sample, the exact request",
   "when": "For a chat without agents, or to repeat arjunkai’s test. Send it from three new chats.",
@@ -295,7 +290,6 @@ PB.prompts = [
  },
  {
   "id": "fresh-eyes",
-  "cmd": "/check",
   "group": "Checking",
   "title": "Use it like a real person",
   "when": "It works for you and others will use it.",
@@ -318,7 +312,6 @@ PB.prompts = [
  },
  {
   "id": "second-look",
-  "cmd": "/check",
   "group": "Checking",
   "title": "A second look: only what nobody tried",
   "when": "After the first report is in.",
@@ -467,7 +460,6 @@ PB.prompts = [
  },
  {
   "id": "night-job",
-  "cmd": "/night",
   "group": "Long work",
   "title": "Work on this while I'm away",
   "when": "Overnight, or for a few hours.",
@@ -508,7 +500,6 @@ PB.prompts = [
  },
  {
   "id": "handover",
-  "cmd": "/handover",
   "group": "Long work",
   "title": "Hand over to the next chat",
   "when": "The talk is long, it is late, or another computer goes on.",
@@ -521,7 +512,6 @@ PB.prompts = [
  },
  {
   "id": "pick-up",
-  "cmd": "/go-on",
   "group": "Long work",
   "title": "Pick up where we stopped",
   "when": "The first message of a new chat.",
@@ -564,7 +554,7 @@ PB.prompts = [
    "one-mend"
   ],
   "text": "Go over every screen of {name} the way I see it: a window of {size:1400 by 700}, with my own data or a copy of it, every page down to its end. Then with nothing in it, with one thing, with very long words, in a small window, and light and dark.\n\nTake a picture of each and look at the picture, not at the code. Write down what is off: spaces that differ for no reason, edges that don't line up, text that is cut off, the same thing drawn in two ways, two buttons that shout equally loud, something that moves when it shouldn't, a blurred picture, a message that doesn't go away.\n\nMeasure what a picture doesn't show: is the page wider than the window, how many different sizes and spaces are there, how much empty space is at the end?\n\nMend each thing where its style is set, so that it's right everywhere. No new look, nothing moved to another place. Then show me before and after side by side, and list what you saw and left alone.",
-  "note": "If you say the same thing about the whole look twice, polishing won't help: the kind of look is wrong. Go to “Give an app a new look”.",
+  "note": "If you say the same thing about the whole look twice, polishing won't help: the kind of look is wrong. Go to the guide “Make it look good”.",
   "also": "polish spacing alignment buttons padding pixel ui looks off weird check all pages"
  },
  {

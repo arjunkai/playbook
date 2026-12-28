@@ -1,5 +1,5 @@
 # Let it see and press your app
-An AI that presses through the running app and mends what it finds comes out 16 to 24 points of 100 better. Left alone it often doesn't even look.
+The most useful thing you can give it. An AI that presses through the running app and mends what it finds comes out 16 to 22 points of 100 better. Left alone it often doesn't even look.
 
 - Ask for it: “Use the app yourself, as I would, and show me a picture of each step.”
 - The Claude desktop app opens what you build in its own Browser pane and checks its changes there. In an editor or a terminal Claude needs the browser extension “Claude in Chrome”.

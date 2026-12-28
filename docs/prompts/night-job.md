@@ -1,5 +1,5 @@
 ### Work on this while I'm away (`night-job`)
-**When:** Overnight, or for a few hours. Once the set-up is installed, the person can type `/night` in Claude Code instead. People also say: overnight sleep night alone away automatic.
+**When:** Overnight, or for a few hours. People also say: overnight sleep night alone away automatic.
 
 ```text
 Work on this until it is done; I'm away until {until:when}.

@@ -1,5 +1,5 @@
 ### Show me real apps that do this (`look-real`)
-**When:** Before anything is drawn. Also when you don't know what you like. Once the set-up is installed, the person can type `/new-look` in Claude Code instead. People also say: ugly looks bad cheap design style inspiration example reference pretty.
+**When:** Before anything is drawn. Also when you don't know what you like. People also say: ugly looks bad cheap design style inspiration example reference pretty.
 
 ```text
 I'm making {what}, used by {who}.

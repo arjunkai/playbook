@@ -1,5 +1,5 @@
 # Make it look good
-What Claude needs from you: the real texts, real apps to look at, and your eye. Only one part looks wrong? Then take the quick way: [Show me three better versions].
+What Claude needs from you: the real texts, real apps to look at, and your eye. Only one part looks wrong? Then take the quick way: Show me three better versions (prompts/options.md).
 
 ### 1. Look at real apps (needs the person)
 The same job, in use. Takes: 35 minutes for Claude, 15 for you.
