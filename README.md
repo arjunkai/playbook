@@ -15,13 +15,11 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
-  <img alt="No account needed" src="https://img.shields.io/badge/account-not_needed-blue">
-  <img alt="What you type stays in your browser" src="https://img.shields.io/badge/what_you_type-stays_in_your_browser-blue">
 </p>
 
 You say what you want to do: build an app, change one, fix it, make it look good, check it before others use it.
 The playbook takes you through step by step. Each step says what you do, what the AI does, when to go on, and
-gives you the prompt to copy.
+gives you the prompt to copy. You need no account, and what you type stays in your browser.
 
 <p align="center">
   <a href="https://arjunkai.github.io/playbook/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/start-dark.png"><img src="img/start-light.png" alt="The first page: eight things you may want to do, from building a new app to carrying on tomorrow" width="820"></picture></a>
