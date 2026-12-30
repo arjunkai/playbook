@@ -1,35 +1,35 @@
-# Carry on tomorrow
-To a new chat, another computer, or you in two weeks. A short page in the project beats a long talk that nobody can read.
+# Pick up where you left off
+For a new chat, another computer, or you in two weeks. One short page in the project works better than a long chat nobody will read again.
 
-### 1. Stop at a good place
-Saved, working, tests green.
+### 1. Stop at a good point
+Saved, with all tests passing.
 
-Hand over something that works, even if it is less. Half a change is hard to pick up.
-- **Go on when:** it runs and is saved.
+Stop when something works, even if it’s less than you planned. A half-finished change is hard to pick up again.
+- **Move on when:** it runs and it’s saved.
 - **Rests on:** `fresh-session`
 
 ### 2. Write one page
-What is true, what comes next, what not.
+Where things stand and what’s next.
 
-Where it stands, the next three things, what was tried and didn’t work, what must not be touched, and those of your own words that matter.
-- **Comes out:** `NOW.md`, replaced each time, never grown
-- **Go on when:** it is under a page.
-- **Prompts:** Hand over to the next chat (`handover`)
+Where it stands, the next three things to do, what you tried that didn’t work, what not to touch, and anything you said that matters, in your own words.
+- **You get:** `NOW.md`, rewritten each time so it stays short
+- **Move on when:** it’s less than a page.
+- **Prompts:** Get ready for a new chat (`handover`)
 - **Rests on:** `notes-for-next`, `now-history`
 
-### 3. Who does what
-Two computers, two parts.
+### 3. Split the work
+If you use two computers.
 
-Each computer or chat has its own branch and its own part. The shared list says who has what.
-- **Go on when:** nobody writes where another writes.
+Each computer or chat gets its own branch and its own part of the app. A shared list says who’s doing what.
+- **Move on when:** no two chats change the same files.
 - **Prompts:** Two computers, one app (`who-has-what`)
 - **Rests on:** `one-writer`, `list-finished`
 
-### 4. Try the page on a new chat
-It reads only the page.
+### 4. Test the page in a new chat
+Give it nothing else.
 
-A new chat reads the page and says what it would do first. If that is wrong, the page is wrong.
-- **Go on when:** its first step is the right one.
+Have a new chat read the page and say what it would do first. If it gets that wrong, fix the page.
+- **Move on when:** it starts with the right thing.
 - **Prompts:** Pick up where we stopped (`pick-up`)
 - **Rests on:** `fresh-session`
 

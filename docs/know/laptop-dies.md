@@ -1,15 +1,15 @@
 # If your computer breaks
-Two copies: one of the app, one of what is in it.
+Keep two copies: one of the app, and one of the data in it.
 
-- **The app.** Git remembers every version, and Claude does it for you. The copy elsewhere is the switch in the first prompt below: **turn it on** if this is your only computer.
-- **What is in it.** Git doesn't keep what people typed. Ask where that lies. In a simple web page it is in one browser: cleaning it up deletes it, and Safari may do that by itself after a week without a visit.
-- At home: a copy every day, on another disk or in a cloud folder. Online: some hosts throw the app's files away at every update, so ask first.
-- Once a month, bring a copy back into a practice version.
+- **The app.** Git remembers every version, and Claude does it for you. The switch in the first prompt below also keeps a copy online. **Turn it on** if this is your only computer.
+- **The data.** Git doesn’t keep what people typed in. Ask Claude where it’s stored. A simple web page keeps it in one browser. Clearing that browser deletes it, and Safari may do that by itself after a week without a visit.
+- At home, make a copy every day on another disk or in a cloud folder. Online, some hosts delete the app’s files at every update, so ask first.
+- Once a month, restore a copy into a practice version.
 
-Prompts: Keep every version of my app (`keep-versions`), Copy my data every day (`data-copy-p`)
+Prompts: Save every version of my app (`keep-versions`), Back up my data every day (`data-copy-p`)
 
-The usual mistake: A copy that nobody ever brought back. And taking `/rewind` for one: it is only for what Claude just did.
+Common mistake: Having a backup nobody ever restored. And using `/rewind` as one: it only covers what Claude just did.
 
-When it can be skipped: You could make it all again in ten minutes.
+When it can be skipped: You could redo it all in ten minutes.
 
 Rests on: `cant-undo`, `own-undo`, `keys-private`

@@ -1,5 +1,5 @@
 ### Should I install this? (`worth-it`)
-**When:** Somebody recommends a skill, a plugin or a program. People also say: skill plugin extension tool safe install recommend mcp download trust.
+**When:** Someone recommends a skill, a plugin or a program. People also say: skill plugin extension tool safe install recommend mcp download trust.
 
 ```text
 Look at {link} before I install it. Don't install or run anything.
@@ -13,4 +13,4 @@ Look at {link} before I install it. Don't install or run anything.
 Then say: yes, no, or try it first. If I should try it: how, in ten minutes, in a folder of its own, and how I get rid of it completely.
 ```
 
-Learned since: Before a service goes into your app, sign up for it yourself and run it once. A service from a list of free ones was added untried. It needed a foreign phone app to sign up and had no free use left. arjunkai hit that wall, and it had to come out everywhere. (Idea Tryouts, 27 December 2026)
+Added later: Before a service goes into your app, sign up for it yourself and run it once. A service from a list of free ones was added untried. It needed a foreign phone app to sign up and had no free use left. arjunkai got stuck there, and the service had to be removed everywhere. (Idea Tryouts, 27 December 2026)

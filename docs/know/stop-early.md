@@ -1,11 +1,11 @@
-# Stop it early, and go back
-Practised people interrupt twice as often as beginners.
+# Stop it early and go back
+Experienced people interrupt twice as often as beginners.
 
-- Watch the first minute. Wrong way? Press `Esc`. What is done stays.
-- A remark while it works: type it and press Enter. It reads it on the way.
-- Take back what it just did: `/rewind`. For anything older: Go back to a version that worked (prompts/go-back.md).
-- Corrected twice, and still wrong? Start a new chat with one message that has everything you learned.
+- Watch the first minute. If it’s going the wrong way, press `Esc`. Whatever is already done stays.
+- To add something while it works, type it and press Enter. Claude reads it as it goes.
+- To undo what it just did, type `/rewind`. For anything older: Go back to a version that worked (prompts/go-back.md).
+- If you’ve corrected it twice and it’s still wrong, start a new chat with one message that has everything you learned.
 
-The usual mistake: Taking `/rewind` for a backup. It misses what commands and agents changed.
+Common mistake: Using `/rewind` as a backup. It misses what commands and agents changed.
 
 Rests on: `interrupt`, `own-undo`, `one-message`

@@ -1,5 +1,5 @@
 ### Try to break it (`break-it`)
-**When:** Before anybody trusts it with their work. People also say: test edge case delete crash hard robust security.
+**When:** Before anyone trusts it with their work. People also say: test edge case delete crash hard robust security.
 
 ```text
 Try to break {name}, on a copy. Go to the end each time and check that nothing is lost and nothing it shows is untrue.
@@ -9,7 +9,7 @@ Try to break {name}, on a copy. Go to the end each time and check that nothing i
 - close it in the middle, let the computer sleep, open it again
 - no network, a slow one, a service that answers with nonsense
 - empty, enormous, strange letters, a number with a comma, a date in another country's order
-- delete everything that can be deleted, also something in use: can it be brought back? If not, does it ask first and say what will be lost? Is it gone everywhere it stood, and nothing else with it?
+- delete everything that can be deleted, also something in use: can it be brought back? If not, does it ask first and say what will be lost? Is it gone from every place it appeared, and is everything else still there?
 - rename something that is in use; change a setting while a page is open
 - one, none, fifty and a thousand of everything that makes a list; a name of a hundred letters
 - a file from the version before; a disk that is full

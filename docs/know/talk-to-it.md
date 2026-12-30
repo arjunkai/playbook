@@ -1,10 +1,10 @@
-# Talk, then read it over
-Three times as fast as typing on a phone. But of 919 students, those who sent spoken words unread got what they wanted less often. Read over first, there was no difference.
+# Talk instead of typing
+On a phone it’s three times as fast. In a test with 919 students, the ones who sent spoken messages without reading them got what they wanted less often. When they read them first, there was no difference.
 
-- Anywhere on Windows: the Windows key and `H`. In a terminal: `/voice`, then hold the space bar. In an editor: the microphone.
-- Read it once before you send it, above all names, numbers and “not”.
-- Say what you want first, then why. What you say along the way is read too.
+- Anywhere on Windows: the Windows key and `H`. In a terminal: `/voice`, then hold the space bar. In an editor: the microphone button.
+- Read it once before you send it, especially names, numbers and the word “not”.
+- Say what you want first, then why. Claude also reads everything you say along the way.
 
-The usual mistake: Sending it unread.
+Common mistake: Sending it without reading it.
 
 Rests on: `spoken`

@@ -12,7 +12,7 @@ PB.learned = [
   "on": "27 December 2026",
   "at": "prompts/numbers",
   "app": "one of arjunkai’s apps",
-  "say": "Before you trust a program that compares two versions, change one value on purpose and see that it finds it.",
+  "say": "Before you trust a program that compares two versions, change one value on purpose and check that the program finds it.",
   "detail": "A comparison that never finds anything looks the same as one where nothing is wrong. One value changed on purpose tells the two apart."
  },
  {
@@ -21,7 +21,7 @@ PB.learned = [
   "at": "prompts/weigh",
   "app": "one of arjunkai’s apps",
   "say": "Ask an AI what will happen, not how good something is.",
-  "detail": "On the same 161 pairs, the same AI picked the better project 55% of the time with marks for “useful” and “original”, and 71% when asked how likely great interest was."
+  "detail": "On the same 161 pairs, the same AI picked the better project 55% of the time when it gave scores for “useful” and “original”, and 71% when asked how likely each one was to attract a lot of interest."
  },
  {
   "id": "2026-12-27-4",
@@ -29,7 +29,7 @@ PB.learned = [
   "at": "flow/check/second",
   "app": "one of arjunkai’s apps",
   "say": "After the tests have passed, ask which sentences and buttons no test has ever shown on a screen.",
-  "detail": "Seven pieces of one day's work had passed every test without being on a screen once."
+  "detail": "Seven things built in one day had passed every test without ever appearing on a screen."
  },
  {
   "id": "2026-12-27-5",
@@ -53,7 +53,7 @@ PB.learned = [
   "at": "flow/look/moments",
   "app": "one of arjunkai’s apps",
   "say": "Look at every page in both the light and the dark look, because something visible in one can vanish in the other.",
-  "detail": "The band behind a heading showed in the dark look. In the light look band and page were both white, so it was gone, and no test had noticed."
+  "detail": "The band behind a heading showed in the dark look. In the light look, the band and the page were both white, so the band disappeared, and no test noticed."
  },
  {
   "id": "2026-12-27-3",
@@ -69,14 +69,14 @@ PB.learned = [
   "at": "prompts/three",
   "app": "one of arjunkai’s apps",
   "say": "Ask for each sample with one item, with the usual number, and with very many, before you pick.",
-  "detail": "Five samples were all shown with four images, while real projects have 20 to 200. The first question was about more than four, and three more samples had to be made."
+  "detail": "Five samples were all shown with four images, while real projects have 20 to 200. arjunkai’s first question was how it would look with more than four, and three more samples had to be made."
  },
  {
   "id": "2026-12-27-5",
   "on": "27 December 2026",
   "at": "prompts/blind-test",
   "app": "one of arjunkai’s apps",
-  "say": "When you compare two things, do exactly the same to both before anybody judges them.",
+  "say": "When you compare two things, do exactly the same to both before anyone judges them.",
   "detail": "A test cut the unfinished ending off only one of the two things compared, so the one being tried had to lose. Nobody noticed for ten days."
  },
  {
@@ -93,7 +93,7 @@ PB.learned = [
   "at": "prompts/every-screen",
   "app": "one of arjunkai’s apps",
   "say": "Let the automatic tests take a picture of every screen they open, then look through all the pictures yourself.",
-  "detail": "The tests already opened every window and rare state, so one added line took 365 pictures. Looking through them took half an hour and showed fifteen faults, although all tests had passed."
+  "detail": "The tests already opened every window and rare state, so one added line took 365 pictures. Looking through them took half an hour and showed fifteen bugs, although all tests had passed."
  },
  {
   "id": "2026-12-27-1",
@@ -108,8 +108,8 @@ PB.learned = [
   "on": "27 December 2026",
   "at": "prompts/every-screen",
   "app": "Idea Tryouts",
-  "say": "Check every warning: does its sign and colour say “warning”, and does it have a place of its own?",
-  "detail": "The message that the app wasn't answering was a plain dark box, standing where the running job normally stands. arjunkai didn't recognise it as a warning."
+  "say": "Check every warning: does its sign and color say “warning”, and does it have a place of its own?",
+  "detail": "The message that the app wasn't answering was a plain dark box, standing where the running job normally stands. arjunkai didn't recognize it as a warning."
  },
  {
   "id": "2026-12-27-3",
@@ -125,7 +125,7 @@ PB.learned = [
   "at": "flow/check/numbers",
   "app": "Idea Tryouts",
   "say": "Where the app states a fact, let it show where that fact came from and when.",
-  "detail": "The app showed something “learned” as a bare sentence, and arjunkai asked whether it was simply typed in. The app already knew the round, day and idea behind it."
+  "detail": "The app showed something it had “learned” without saying where it came from, and arjunkai asked whether someone had just typed it in. The app already knew the round, day and idea behind it."
  },
  {
   "id": "2026-12-27-5",
@@ -133,14 +133,14 @@ PB.learned = [
   "at": "prompts/touches",
   "app": "Idea Tryouts",
   "say": "After adding a new way to change something, check that the reset button notices it too.",
-  "detail": "A new turn button changed the view, but “Reset view” stayed grey, as if there were nothing to reset."
+  "detail": "A new turn button changed the view, but “Reset view” stayed gray, as if there were nothing to reset."
  },
  {
   "id": "2026-12-27-6",
   "on": "27 December 2026",
   "at": "prompts/parts",
   "app": "Idea Tryouts",
-  "say": "Make headings in a list look clearly different from the rows, for example with a coloured band behind them.",
+  "say": "Make headings in a list look clearly different from the rows, for example with a colored band behind them.",
   "detail": "The heading “Season 2” looked just like the row “Round 29”. A band behind it told them apart; larger type would have competed with the tabs."
  },
  {
@@ -181,6 +181,6 @@ PB.learned = [
   "at": "prompts/worth-it",
   "app": "Idea Tryouts",
   "say": "Before a service goes into your app, sign up for it yourself and run it once.",
-  "detail": "A service from a list of free ones was added untried. It needed a foreign phone app to sign up and had no free use left. arjunkai hit that wall, and it had to come out everywhere."
+  "detail": "A service from a list of free ones was added untried. It needed a foreign phone app to sign up and had no free use left. arjunkai got stuck there, and the service had to be removed everywhere."
  }
 ];

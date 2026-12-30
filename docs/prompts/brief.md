@@ -1,8 +1,8 @@
-### Send one agent, well briefed (`brief`)
-**When:** One question or one check that would fill your chat. People also say: agent subagent delegate dispatch task research check.
+### Send one agent (`brief`)
+**When:** For one question or one check that would fill up your chat. People also say: agent subagent delegate dispatch task research check.
 
 ```text
-Send an agent to {job:find out, read or check what}. Write its task as for a good colleague who just walked in and knows nothing of this talk:
+Send an agent to {job:find out, read or check what}. Write its task as for a good colleague who just walked in and knows nothing about this chat:
 
 - what it is for, and what I will decide with the answer
 - what we know already, and what we ruled out

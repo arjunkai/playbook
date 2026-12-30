@@ -1,62 +1,62 @@
-# Check it before others use it
-Using it finds more than reading it. Two fresh looks find more than one long one.
+# Test your app
+Using the app finds more bugs than reading the code, and two short tests in new chats find more bugs than one long test does.
 
-### 1. Do its main job yourself
-For real, to the end.
+### 1. Use it yourself
+For something real, start to finish.
 
-Do what the app is for, with real things, from start to finish, and look at what comes out at the end.
-- **Go on when:** the last result is right.
-- **Prompts:** Use it like a real person (`fresh-eyes`)
+Use the app for what it’s made for, with real data, from start to finish. Then look closely at the result.
+- **Move on when:** the final result is right.
+- **Prompts:** Test it like a real user (`fresh-eyes`)
 - **Rests on:** `whole-way`, `use-it`, `room-left`
 
-### 2. Let somebody new try it
-Knows nothing, says what they think.
+### 2. Let someone new try it
+And listen to what they say.
 
-Somebody who has never seen it gets one task and thinks aloud. A real person if you can get one; else a new chat.
-- **Go on when:** they finish without help.
-- **Prompts:** Try it as somebody new (`new-person`)
+Give someone who has never seen the app one task and ask them to think out loud. If you can’t find a person, use a new chat.
+- **Move on when:** they finish without help.
+- **Prompts:** Try it as a new user (`new-person`)
 - **Rests on:** `five-users`, `ai-testers`
 
 ### 3. Try to break it
-Twice, half-way, two windows.
+Double clicks, two windows, stopping halfway.
 
-Press twice. Two windows. Close in the middle. Pull the plug. Type nonsense. Fill a list with a thousand things. Delete something that is in use, and see whether it can come back.
-- **Go on when:** nothing is lost and nothing lies.
+Click everything twice. Open two windows. Close it halfway through. Turn off the internet. Type nonsense. Put a thousand things in a list. Delete something that’s in use and see if you can get it back.
+- **Move on when:** nothing gets lost, and everything on the screen is true.
 - **Prompts:** Try to break it (`break-it`)
 - **Rests on:** `breaks`, `elsewhere`
 
 ### 4. Check the numbers
-Work them out another way.
+Calculate them a second way.
 
-Every number people will act on is worked out a second time from the raw data, by separate code.
-- **Go on when:** they agree, or you know why not.
+If people will act on a number, calculate it again from the raw data with separate code.
+- **Move on when:** both match, or you know why they don’t.
 - **Prompts:** Check the numbers (`numbers`)
 - **Rests on:** `independent`
 
-Learned since: Where the app states a fact, let it show where that fact came from and when. The app showed something “learned” as a bare sentence, and arjunkai asked whether it was simply typed in. The app already knew the round, day and idea behind it. (Idea Tryouts, 27 December 2026)
+Added later: Where the app states a fact, let it show where that fact came from and when. The app showed something it had “learned” without saying where it came from, and arjunkai asked whether someone had just typed it in. The app already knew the round, day and idea behind it. (Idea Tryouts, 27 December 2026)
 
-### 5. A second look
-Only what nobody tried.
+### 5. Test it a second time
+Only what hasn’t been tried.
 
-One new chat reads the first report and tries only what isn’t in it.
-- **Go on when:** what it finds is small.
-- **Prompts:** A second look: only what nobody tried (`second-look`)
+A new chat reads the first report and tries only what isn’t in it.
+- **Move on when:** it only finds small things.
+- **Prompts:** Test what the first one missed (`second-look`)
 - **Rests on:** `second-look`
 
-Learned since: After the tests have passed, ask which sentences and buttons no test has ever shown on a screen. Seven pieces of one day's work had passed every test without being on a screen once. (one of arjunkai’s apps, 27 December 2026)
+Added later: After the tests have passed, ask which sentences and buttons no test has ever shown on a screen. Seven things built in one day had passed every test without ever appearing on a screen. (one of arjunkai’s apps, 27 December 2026)
 
-### 6. Worst first
-Mend, list, or let be.
+### 6. Fix the worst first
+The rest goes on a list.
 
-Mend what loses work, gives wrong results or stops people. The rest goes on a list.
-- **Go on when:** nothing serious is left.
-- **Prompts:** Sort what was found (`sort-findings`)
+Fix anything that loses work, gives wrong results or stops people from finishing. Put the rest on a list.
+- **Move on when:** no serious problems are left.
+- **Prompts:** Sort the problems (`sort-findings`)
 
-### 7. Give it to others
-And check the download.
+### 7. Share it with others
+And test the download.
 
-Install it as a stranger would, update from the version before, and read the notes once as somebody who was affected.
-- **Go on when:** the old version updates and still works.
+Install it the way a stranger would. Update it from the previous version too, and read the release notes as if you were one of the people affected.
+- **Move on when:** the old version updates and still works.
 - **Prompts:** Get a new version ready (`release`)
 - **Rests on:** `who-is-affected`
 

@@ -1,8 +1,8 @@
-### Copy my data every day (`data-copy-p`)
-**When:** As soon as something is in it that you would miss. People also say: backup restore database.
+### Back up my data every day (`data-copy-p`)
+**When:** As soon as there’s something in it you’d miss. People also say: backup restore database.
 
 ```text
-Where do the data of {name} lie, and what could wipe them out?
+Where is the data of {name} stored, and what could wipe it out?
 
 Set up a daily copy that is still there when the app, its host or this computer is gone. Bring one back into a practice version, and compare the counts.
 

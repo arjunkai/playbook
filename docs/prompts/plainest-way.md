@@ -1,8 +1,8 @@
-### Show me the plainest way to build it (`plainest-way`)
-**When:** Before the first line, when you don't know what to build it with. People also say: stack technology framework database hosting choose.
+### What’s the simplest way to build this? (`plainest-way`)
+**When:** Before you start, when you don’t know what to build it with. People also say: stack technology framework database hosting choose.
 
 ```text
-Before you build {name} for {who}: what is the plainest way?
+Before you build {name} for {who}: what is the simplest way to build it?
 
 Does it have to be online? Does it need a server, a login, a database? What do we lose without each of them? Use only tools that very many people have used for years.
 

@@ -1,15 +1,15 @@
-# When to send an agent, and when not
-Several read better than one. One builds as well as a team, for less.
+# When to use an agent
+Several agents are better at reading than one. For building, one does just as well and costs less.
 
-| The job | Send agents? | What was measured |
+| The job | Use agents? | What the tests showed |
 |---|---|---|
-| Search in several places at once | **Yes** | Questions that split up went 81% better. |
-| Read a lot to bring back a little | **Yes**, one | Your chat stays short, and a short chat misses less. |
-| Check something that is finished | **Yes**, one that didn't build it | Found more planted mistakes than the builder looking again: 28.6 against 21.7. |
-| Make several versions to choose from | **Yes**, one each | Several whole designs at once came out better than improving one. |
-| Build one thing | No, one alone | One did as well as every team, up to three times cheaper. |
-| Two on the same part | No | Together they did half as well as one alone. |
-| Steps that each need the one before | No | Up to 70% worse. |
+| Searching several places at once | **Yes** | Agents did 81% better on questions that can be split up. |
+| Reading a lot to find a little | **Yes**, one | Your chat stays short, and Claude misses less in a short chat. |
+| Checking something that’s finished | **Yes**, one that didn't build it | It found more planted mistakes than the builder checking its own work: it scored 28.6 out of 100, and the builder scored 21.7. |
+| Making several versions to choose from | **Yes**, one for each | Several complete designs at once turned out better than improving one. |
+| Building one thing | No, just one | One did as well as every team and was up to three times cheaper. |
+| Two working on the same part | No | Together they did half as well as one alone. |
+| Steps that depend on each other | No | Up to 70% worse. |
 | Something small | No | Explaining it takes longer than doing it. |
 
 Prompts: Split this between agents (`split`)

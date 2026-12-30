@@ -1,5 +1,5 @@
 ### Should we write this down? (`lesson`)
-**When:** Something surprised you and cost time. People also say: remember note rule claude.md learn.
+**When:** Something surprised you and cost you time. People also say: remember note rule claude.md learn.
 
 ```text
 That cost us time: {what_happened:in one line}. What would have caught it earlier?

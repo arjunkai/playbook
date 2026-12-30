@@ -1,14 +1,14 @@
-# Mend known holes once a month
-Your app stands on ready-made parts by strangers. Sometimes one of them has a hole. React, which very many apps use, mended one of the worst kind on 3 December 2025; apps without a server weren't touched. Those who don't update keep it.
+# Update it once a month
+Your app is built on code written by other people. Sometimes that code has a security hole. React, which a huge number of apps use, fixed one of the worst kind on December 3, 2025. Apps without a server weren’t affected. If you never update, you still have the hole.
 
-- GitHub writes to you about known holes: Settings, Advanced Security, Dependabot alerts.
-- Update only what has a hole, one at a time, with every test after each.
-- Look up a new part before it goes in: 4 or 5 of 100 that AIs name don't exist, and somebody may be waiting under that name.
+- GitHub can email you about known holes: Settings, Advanced Security, Dependabot alerts.
+- Only update what has a hole, one at a time, and run every test after each.
+- Look up any new package before you install it. Of 100 that AIs suggest, 4 or 5 don’t exist, and someone may have put something harmful under that name.
 
-Prompts: Once a month: known holes (`monthly-mends`)
+Prompts: Monthly security updates (`monthly-mends`)
 
-The usual mistake: “Update everything”, the evening before others need it.
+Common mistake: Updating everything the evening before other people need it.
 
-When it can be skipped: It is only on your computer. Then twice a year will do.
+When it can be skipped: It only runs on your computer. Then twice a year is enough.
 
 Rests on: `made-up-parts`

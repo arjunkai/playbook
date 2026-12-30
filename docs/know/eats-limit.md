@@ -1,14 +1,14 @@
-# Short chats, and what eats your limit
-At every step the whole chat is read again. A long chat costs more, and it misses more: a plainly dangerous step was noticed 99.7 times in 100 in a short chat, 69 times in a very long one.
+# Keep chats short
+Claude rereads the whole chat at every step. A long chat costs more, and Claude misses more in it. It noticed a clearly dangerous step 99.7 times out of 100 in a short chat, and 69 times in a very long one.
 
-- One job, one chat. In the Claude app: **+ New**. In a terminal: `/clear`; `/resume` brings the old one back.
-- You go on tomorrow? Carry on tomorrow (guides/hand.md) shows how nothing gets lost.
-- Away for more than an hour? Your next message pays for the whole chat again. Better a fresh one.
-- What took most: the ring under the box in the app, `/usage` in a terminal.
-- **At the limit:** it says when it's back. In a terminal, leave the chat open and it goes on by itself. Twice in one week? Take Sonnet for the everyday things.
+- Use one chat for one job. In the Claude app: **+ New**. In a terminal: `/clear`, and `/resume` brings the old one back.
+- Continuing tomorrow? Pick up where you left off (guides/hand.md) shows how to do it without losing anything.
+- If you’ve been away for more than an hour, your next message makes Claude process the whole chat again, and that counts against your limit. Starting a new one is cheaper.
+- To see what used the most: the ring under the text box in the app, or `/usage` in a terminal.
+- **If you hit the limit,** it tells you when it’s back. In a terminal, leave the chat open and it continues by itself. If it happens twice in one week, use Sonnet for everyday things.
 
-Prompts: Hand over to the next chat (`handover`)
+Prompts: Get ready for a new chat (`handover`)
 
-The usual mistake: “One quick thing” in yesterday's long chat.
+Common mistake: Asking “one quick thing” in yesterday’s long chat.
 
 Rests on: `context-rot`, `long-talks`, `models-now`

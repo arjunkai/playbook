@@ -1,59 +1,59 @@
 # Change or add something
-For an app that already works. Small things go straight in; anything you can’t say in one sentence gets a short plan first.
+For an app that already works. Small changes can go straight in. If you can’t describe the change in one sentence, make a short plan first.
 
-### 1. Say what should be different
-The result, not the way there. Takes: 2 minutes.
+### 1. Say what should change
+And why you want it. Takes: 2 minutes.
 
-Say what you want to be able to do, and why. Add a picture of now, and of what you would like.
-- **The person:** One change at a time. What must stay as it is belongs in it too.
-- **Go on when:** Claude can say it back in one sentence and it is what you meant.
-- **Prompts:** Change this (`change`)
+Say what you want to be able to do, and why. Add a screenshot of how it looks now and a picture of what you’d like.
+- **The person:** Ask for one change at a time, and mention anything that has to stay the same.
+- **Move on when:** Claude can repeat it in one sentence and gets it right.
+- **Prompts:** Change something (`change`)
 - **Rests on:** `ask-first`
 
 ### 2. Small or big?
-Straight in, or a plan first. Takes: 1 minute.
+Big changes get a plan first. Takes: 1 minute.
 
-If the change fits in one sentence, let it be done. If it touches several places, or you aren’t sure what you want, ask for a plan of ten lines and read it.
-- **The AI:** Reads the parts it touches, then writes the plan: what changes, what doesn’t, how you will see that it works.
-- **Go on when:** the plan says how you will check it.
-- **Prompts:** Make a plan I can read (`plan`)
+If the change fits in one sentence, just ask for it. If it affects several places, or you aren’t sure what you want, ask for a ten-line plan and read it.
+- **The AI:** Reads the code it would touch, then writes the plan: what changes, what stays the same, and how you can tell it works.
+- **Move on when:** the plan says how you’ll check it.
+- **Prompts:** Make a short plan first (`plan`)
 - **Rests on:** `plan-first`
 
-### 3. See it first (needs the person)
-If it shows on the screen. Takes: 10 to 30 minutes.
+### 3. Preview it (needs the person)
+For anything you can see. Takes: 10 to 30 minutes.
 
-For anything you can see: a sketch you can press, beside how it is now, before the app is touched.
-- **The person:** Pick, or say what is off.
-- **Go on when:** you say yes to the sketch.
+If the change shows on the screen, ask for a preview you can click, next to how it looks now, before Claude touches the app.
+- **The person:** Say yes, or say what’s wrong with it.
+- **Move on when:** you’ve said yes to the preview.
 - **Prompts:** Show me three better versions (`options`)
 - **Rests on:** `parallel`
 
 ### 4. Build it
-With a test that goes the whole way.
+With a test for it.
 
-Then the change itself, as small as it can be, with a test that would fail without it.
-- **Comes out:** One change that does one thing
-- **Go on when:** the test fails without the change and passes with it.
-- **Prompts:** Build one thing, to its end (`slice`)
+Now make the change, as small as possible, with a test that would fail without it.
+- **You get:** One small change
+- **Move on when:** the test fails without the change and passes with it.
+- **Prompts:** Build one complete feature (`slice`)
 - **Rests on:** `tests-first`
 
-Learned since: Have the AI build and test in a separate folder, and tell you before it replaces the copy you have open. A test build removed files from the page arjunkai had open, and a swap showed them “the app isn't answering”. The open copy then got its own build folder. (Idea Tryouts, 27 December 2026)
+Added later: Have the AI build and test in a separate folder, and tell you before it replaces the copy you have open. A test build removed files from the page arjunkai had open, and a swap showed them “the app isn't answering”. The open copy then got its own build folder. (Idea Tryouts, 27 December 2026)
 
-### 5. What else does it change?
-Everything that comes after it.
+### 5. What else does it affect?
+Check everything that uses it.
 
-Go through what comes after it: other pages that show the same number, saved files, the last result.
-- **The AI:** Lists every place that reads what was changed, and tries each.
-- **Go on when:** the list is empty.
-- **Prompts:** What else does this change? (`touches`)
+Check everything that depends on what you changed: other pages that show the same number, saved files, and the final result.
+- **The AI:** Lists every place that uses it, and tries each one.
+- **Move on when:** everything on the list has been tried.
+- **Prompts:** What else does this affect? (`touches`)
 - **Rests on:** `whole-way`, `elsewhere`
 
-### 6. Write one line down
-Only if it would bite again.
+### 6. Write down one lesson
+Only if it could happen again.
 
-If something surprised you, one line goes into the notes. If a check can enforce it, a check is better than a line.
-- **Comes out:** At most one line in `CLAUDE.md`
-- **Go on when:** the notes got no longer than they had to.
+If something surprised you, add a line to the project notes. If an automatic test can catch it, add the test instead.
+- **You get:** At most one new line in `CLAUDE.md`
+- **Move on when:** the notes are still short.
 - **Prompts:** Should we write this down? (`lesson`)
 - **Rests on:** `short-notes`, `enforce`
 

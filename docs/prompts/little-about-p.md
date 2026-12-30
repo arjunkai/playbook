@@ -1,5 +1,5 @@
-### What do we keep about people? (`little-about-p`)
-**When:** Before strangers type something in. People also say: privacy gdpr personal data policy.
+### What do we store about people? (`little-about-p`)
+**When:** Before strangers type anything in. People also say: privacy gdpr personal data policy.
 
 ```text
 List everything {name} keeps about people: what for, where it lies, which company gets it, how long. Say what the app could do without, and take it out after my yes.

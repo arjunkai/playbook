@@ -1,14 +1,14 @@
-# Be the first to know when it breaks
-Old things break quietly when new ones come. In 100 jobs of about eight months each, 18 of 20 AI models broke something old in at least half of them.
+# Find out first when it breaks
+New features can break old ones without anyone noticing. In 100 projects of about eight months each, 18 of 20 AI models broke something old in at least half of them.
 
-- One test that does the app's main job to its last result, each time a version is saved.
-- No hidden errors: a plain line on the screen, the details in a log file, no passwords in it.
-- Others use it? A service writes to you when it's down (UptimeRobot) or has an error (Sentry). Both have a free plan.
-- In the app itself: “Something wrong? Write to me.”
+- Have one test that does the app’s main job all the way to the result, every time you save a version.
+- Don’t hide errors. Show a short message on the screen and put the details in a log file, without any passwords.
+- If other people use it, a service can email you when it’s down (UptimeRobot) or has an error (Sentry). Both have a free plan.
+- Add a link in the app: “Something wrong? Write to me.”
 
 Prompts: Tell me when it breaks (`tell-me-first`)
 
-The usual mistake: Taking passed tests for a working app. They guard only what worked before.
+Common mistake: Thinking the app works because the tests pass. They only cover what worked before.
 
 When it can be skipped: Only you use it. Keep the log file.
 

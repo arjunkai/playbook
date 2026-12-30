@@ -1,5 +1,5 @@
-### Try it as somebody new (`new-person`)
-**When:** You want to know whether people understand it. People also say: user test beginner confusing understand easy.
+### Try it as a new user (`new-person`)
+**When:** You want to know if people understand it. People also say: user test beginner confusing understand easy.
 
 ```text
 You are {who}. You have never seen this app and nobody explained it. Your task: {task:something they would really want to do}.

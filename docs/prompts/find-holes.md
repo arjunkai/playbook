@@ -1,5 +1,5 @@
 ### Try to break in (`find-holes`)
-**When:** Before others use it. In a new chat. People also say: security hacker audit vulnerability.
+**When:** Before other people use it. Send it in a new chat. People also say: security hacker audit vulnerability.
 
 ```text
 You didn't build {name}. On a copy that runs, try to get at other people's data, to do what you aren't allowed to, to run up my bill, and to find the keys.

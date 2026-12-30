@@ -1,63 +1,63 @@
 # Make it look good
-What Claude needs from you: the real texts, real apps to look at, and your eye. Only one part looks wrong? Then take the quick way: Show me three better versions (prompts/options.md).
+Claude needs three things from you: your real text, real apps to look at, and your opinion. If only one part looks wrong, try Show me three better versions (prompts/options.md) instead.
 
 ### 1. Look at real apps (needs the person)
-The same job, in use. Takes: 35 minutes for Claude, 15 for you.
+Open 10 to 30 and point at one you like. Takes: 35 minutes for Claude, 15 for you.
 
-Real products, opened live at your window size. Look at them until one makes you say “like this”.
-- **Go on when:** you pointed at one.
-- **Prompts:** Show me real apps that do this (`look-real`)
+Open real products at the window size you use, and keep looking until you see one you really like.
+- **Move on when:** you’ve picked one.
+- **Prompts:** Show me real apps like this (`look-real`)
 - **Rests on:** `examples-help`, `refs-test`, `p-vs-refs`
 
-### 2. Write the real texts (needs the person)
-What stands there, word for word.
+### 2. Write the real text (needs the person)
+Exactly what each page will say.
 
-The real words and numbers of each page, before anything is drawn. Take every sentence away once: if nobody would miss it, it stays away.
-- **Go on when:** each page has only what somebody needs.
-- **Prompts:** Write the real texts (`content`), Make the words on the screen plain (`plain-words`)
+Write the real words and numbers for each page before anyone designs it. Try taking out each sentence. If nobody would miss it, leave it out.
+- **Move on when:** each page has only what people need.
+- **Prompts:** Write the real text (`content`), Make the text sound normal (`plain-words`)
 - **Rests on:** `content-test`, `words-less`
 
-### 3. Make three, pick one (needs the person)
-Made apart, you don’t know which is which.
+### 3. Make three and pick one (needs the person)
+Each one from a new chat.
 
-Two or three whole looks, each from a new chat. You pick without knowing which is which.
-- **Go on when:** you picked one.
-- **Prompts:** Make me three samples (`three`)
+Get two or three complete designs, each from a new chat. Pick one without knowing how each was made.
+- **Move on when:** you’ve picked one.
+- **Prompts:** Make me three designs (`three`)
 - **Rests on:** `parallel`, `taste`, `pick-own`, `judges-wrong`
 
-### 4. Put it into your app
-One page first, the old look kept.
+### 4. Put it in your app
+Start with one page.
 
-The sample is a page of its own. Now the look goes into your real app: one page first, beside the sample, until they match. Then the others. Everything the app could do before must still be there.
-- **The AI:** Works on a copy, so that the old look can come back.
-- **Go on when:** the page in your app and the sample look the same at the same size, and nothing is missing.
-- **Prompts:** Put the look into my app (`into-app`)
+The design is still a separate page. Now bring it into your real app, starting with one page, until the two match. Then do the other pages. Everything the app could do before should still be there.
+- **The AI:** Works on a copy, so you can go back to the old design.
+- **Move on when:** the page in your app matches the design at the same size, and nothing is missing.
+- **Prompts:** Put the design in my app (`into-app`)
 - **Rests on:** `early-working`, `whole-way`
 
-### 5. Every button on one page
-So that all pages look alike.
+### 5. Put every button on one page
+So all your pages match.
 
-Button, row, title, box, field, message: each once, in every state, dark and light. Nothing else may be drawn afterwards.
-- **Go on when:** a script finds nothing that isn’t on the page.
+Show every button, row, title, box, field and message once, in every state, in dark and light. From then on, every page is built from these.
+- **Move on when:** a script finds nothing that isn’t on that page.
 - **Prompts:** One page with every button and box (`parts`)
 - **Rests on:** `freeze`
 
 ### 6. Go through every screen
-The empty one first.
+Start with the empty one.
 
-Now every page in every state, from those parts only. Watch what moves; still pictures hide it.
-- **Go on when:** you looked at each in your own window.
+Now check every page in every state. Watch what moves while you use it, because screenshots won’t show that.
+- **Move on when:** you’ve looked at each one in your own window.
 - **Prompts:** List every screen (`map`), Go over every screen (`every-screen`)
 - **Rests on:** `moments`
 
-Learned since: Look at every page in both the light and the dark look, because something visible in one can vanish in the other. The band behind a heading showed in the dark look. In the light look band and page were both white, so it was gone, and no test had noticed. (one of arjunkai’s apps, 27 December 2026) Keep an empty page honest: one line and one button, never suggestions that look like the person's own things. A page for saved things showed five suggested ideas while nothing was saved. arjunkai took them for saved items and wondered why none had the bookmark filled in. (Idea Tryouts, 27 December 2026)
+Added later: Look at every page in both the light and the dark look, because something visible in one can vanish in the other. The band behind a heading showed in the dark look. In the light look, the band and the page were both white, so the band disappeared, and no test noticed. (one of arjunkai’s apps, 27 December 2026) Keep an empty page honest: one line and one button, never suggestions that look like the person's own things. A page for saved things showed five suggested ideas while nothing was saved. arjunkai took them for saved items and wondered why none had the bookmark filled in. (Idea Tryouts, 27 December 2026)
 
 ### 7. Keep it that way
-A small check guards it.
+With a small automatic check.
 
-Once you said yes, it changes only when you ask for it. A small check refuses any size or colour that isn’t on the list.
-- **Go on when:** the check runs with the other tests.
-- **Prompts:** Write down the look I picked (`type`)
+Once you’ve said yes, the design only changes when you ask for it. A small check catches any size or color that isn’t on the list.
+- **Move on when:** the check runs with your other tests.
+- **Prompts:** Save the design I picked (`type`)
 - **Rests on:** `enforce`, `freeze`
 
 The prompts are in ../prompts/<id>.md.

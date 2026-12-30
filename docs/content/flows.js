@@ -3,35 +3,35 @@ PB.flows = [
   "id": "build",
   "icon": "hammer",
   "t": "Build a new app",
-  "line": "From an idea to something you use every day, and others can too. The first six steps take about two days and decide nearly everything.",
+  "line": "From an idea to something you and other people use. The first six steps take about two days, and most of the big decisions happen there.",
   "back": [
    [
     "samples",
     "real",
-    "None of them"
+    "Don’t like any of them"
    ],
    [
     "live",
     "samples",
-    "Not it yet"
+    "Changed your mind"
    ],
    [
     "new3",
     "map",
-    "They got stuck"
+    "People got stuck"
    ]
   ],
   "steps": [
    {
     "id": "page",
     "t": "Describe your app",
-    "s": "What it is, for whom, and when to stop",
+    "s": "One page about what it does and who it’s for",
     "time": "15 minutes",
-    "lead": "Before any code: one page that says what the app is, who opens it and when, the one job it must do well, and how many days it is worth to you. Also the date on which somebody looks at it and says stop or go.",
-    "you": "Answer questions, by voice if you like. “I don’t know” is a good answer.",
-    "claude": "Asks everything in one short list, each with the answer it thinks likely. Then writes the page and reads it back.",
-    "out": "`docs/one-page.md`, under a page.",
-    "go": "you could read it to a friend and they would know in a minute what it is for.",
+    "lead": "Start with one page and no code. It says what the app is, who will use it and when, the one job it has to do well, and how many days you want to spend on it. Also pick a date when someone will look at it and decide whether to keep going.",
+    "you": "Answer Claude’s questions, out loud if that’s easier. “I don’t know” is a fine answer.",
+    "claude": "Asks everything in one short list and suggests an answer for each. Then it writes the page and shows it to you.",
+    "out": "`docs/one-page.md`, less than a page long",
+    "go": "a friend could read it and tell you what the app is for.",
     "prompts": [
      "interview"
     ],
@@ -45,13 +45,13 @@ PB.flows = [
    {
     "id": "hard",
     "t": "Test the risky part first",
-    "s": "Roughly, then thrown away",
+    "s": "Build a rough version and throw it away",
     "time": "an evening",
-    "lead": "Most ideas have one part that could make the whole thing pointless. Can an AI really find good ideas? Is the plant list right if you go away for a week? Try exactly that part first, as roughly as you like, before anything is made pretty. Then throw the try away. If nothing about your app is risky, skip this step.",
-    "you": "Judge the result as if you had paid for it.",
-    "claude": "Says what the risky part is, and builds only what tests it. Then a new chat that built nothing says stop or go, with its reasons; you decide.",
-    "out": "An answer, in five lines, in `docs/decisions`",
-    "go": "you have seen it work on the real thing, or you stopped.",
+    "lead": "Most app ideas depend on one thing that might not work. Can an AI really come up with good ideas? Will a plant-watering app still have the right dates after you’ve been away for a week? Test that part first, as roughly as you like, and throw the test away afterwards. If nothing about your app is risky, skip this step.",
+    "you": "Judge the result as if you’d paid for it.",
+    "claude": "Tells you what the risky part is and builds only enough to test it. Then a new chat, which didn’t build anything, says whether to keep going and why. You decide.",
+    "out": "An answer of about five lines in `docs/decisions`",
+    "go": "you’ve seen it work with real data, or you’ve decided to stop.",
     "prompts": [
      "hardest"
     ],
@@ -64,17 +64,17 @@ PB.flows = [
    {
     "id": "real",
     "t": "Look at real apps",
-    "s": "In use, not their adverts",
+    "s": "Open 10 to 30 and point at one you like",
     "time": "35 minutes for Claude, 15 for you",
-    "lead": "Open about ten to thirty real products that do the same kind of job, live, at your own window size. You only have to point: like this, not like that.",
-    "you": "Look, and point at one. You don’t need to say why.",
-    "claude": "Opens them without signing in, photographs them, measures text, rows, greys and spacing, and shows you the best side by side.",
-    "out": "`docs/design/refs/`, and one line each: what to take, what not to copy, what only yours has.",
-    "go": "there is one where you said “like this”.",
+    "lead": "Open 10 to 30 real apps or websites that do a similar job, at the window size you use. All you have to do is say which ones you like.",
+    "you": "Look through them and point at one. You don’t have to explain why.",
+    "claude": "Opens them without signing in, takes screenshots, measures the text sizes, spacing and grays, and shows you the best ones side by side.",
+    "out": "`docs/design/refs/`, with a line for each one: what to borrow, what not to copy, and what only your app has.",
+    "go": "you’ve said “I want it like this” about one of them.",
     "prompts": [
      "look-real"
     ],
-    "watch": "No app-store pictures and no selling pages: they show nothing of how it is to use.",
+    "watch": "Skip app store pictures and marketing pages. They don’t show what the app is like to use.",
     "why": [
      "examples-help",
      "kind-first",
@@ -86,14 +86,14 @@ PB.flows = [
    },
    {
     "id": "content",
-    "t": "Write the real texts",
-    "s": "Word for word, nothing invented",
+    "t": "Write the real text",
+    "s": "Use your own names and numbers",
     "time": "30 minutes",
-    "lead": "Write down exactly what stands on the main pages: real names, real numbers, real sentences, also the odd ones. A sample is only worth judging with the real thing in it: a page can look good with invented names and fall apart with yours.",
-    "you": "Say which pages your app will have; three are enough to begin with: the list, one thing opened, adding a new one. Give it your own data, or check what Claude drafts: would this really stand there?",
-    "claude": "Writes the content page by page, with the empty, the shortest and the longest case.",
+    "lead": "Write down exactly what the main pages will say, with real names, real numbers and real sentences. Include the awkward ones. A design can look great with made-up names and fall apart once your own data is in it.",
+    "you": "Say which pages the app needs. Three are enough to start: the list, one item opened, and adding a new one. Give Claude your own data, or check what it drafts.",
+    "claude": "Writes the text for each page, including what it says when it’s empty and what the shortest and longest entries look like.",
     "out": "`docs/design/content.md`",
-    "go": "nothing in it says “example”.",
+    "go": "nothing on the pages is a placeholder.",
     "prompts": [
      "content"
     ],
@@ -104,19 +104,19 @@ PB.flows = [
    },
    {
     "id": "samples",
-    "t": "Make three samples",
-    "s": "Made apart, you pick one",
+    "t": "Make three designs",
+    "s": "Then pick one",
     "time": "6 to 20 minutes each, at the same time",
     "gate": true,
-    "lead": "Three whole samples of the main pages, each from a new chat that doesn’t know the others. They open in the browser and the buttons work. You see them side by side, without knowing how each was made.",
-    "you": "Do the same small job in each. Point at the best one, or say “none”.",
-    "claude": "Three new chats get the same texts, also the case with nothing in it yet.",
-    "out": "`docs/design/samples/`, and your words, written down as you said them.",
-    "go": "you pointed at one.",
+    "lead": "Three new chats each design the main pages without seeing the others’ work. The designs open in your browser and the buttons work. You see them side by side without knowing how each one was made.",
+    "you": "Do the same small task in all three. Pick the best one, or say “none of them”.",
+    "claude": "Gives the three chats the same text, including an empty page with no data in it yet.",
+    "out": "`docs/design/samples/`, plus what you said about them in your own words",
+    "go": "you’ve picked one.",
     "prompts": [
      "three"
     ],
-    "watch": "If the whole kind of design is wrong for you (“bulky”, “like AI”) and you say so for the second time, stop mending: go back and point at another real app.",
+    "watch": "If you’ve said twice that the whole style is wrong (“bulky”, “looks like AI”), stop adjusting it. Go back and pick a different real app to start from.",
     "why": [
      "parallel",
      "taste",
@@ -127,44 +127,44 @@ PB.flows = [
      "judges-wrong"
     ],
     "pic": "plant-a.jpg",
-    "alt": "One of three samples for a small app: the real texts, and everything can be pressed."
+    "alt": "One of three designs for a small app. It has the real text, and every button works."
    },
    {
     "id": "live",
     "t": "Build one part that works",
-    "s": "You use it on two days",
-    "time": "a day for Claude, two times 15 minutes for you",
+    "s": "Then use it for two days",
+    "time": "a day for Claude, 15 minutes twice for you",
     "gate": true,
-    "lead": "The picked sample, with one way through it that really works from the first press to the result. Use it for a real job today and again tomorrow. Only then say yes.",
-    "you": "Do your real work with it. Note what annoys you the moment it does.",
-    "claude": "Builds that one way, nothing beside it.",
-    "out": "One working way through, and your yes.",
-    "go": "you used it on two days and it is still the one.",
+    "lead": "Take the design you picked and make one thing in it really work, from the first click to the result. Use it for something real today and again tomorrow before you say yes.",
+    "you": "Use it for real work. When something annoys you, write it down right away.",
+    "claude": "Builds that one part and nothing else.",
+    "out": "One part that really works, and your yes",
+    "go": "you’ve used it on two days and still like it.",
     "prompts": [
      "slice"
     ],
-    "watch": "First praise isn’t a yes. Taste after a day is worth more than taste at first sight.",
+    "watch": "Liking it right away doesn’t count yet. How you feel after a day of using it matters more.",
     "why": [
      "early-working",
      "first-sight",
      "use-it"
     ],
     "short": {
-     "lead": "Now the app itself, but only its main job: one way through it that really works, from the first press to the result, with your real texts in it. Use it for real today and again tomorrow. Then say what bothers you.",
-     "claude": "Builds that one way and nothing beside it, and makes it look clean and finished."
+     "lead": "Now the app itself, but only its main job, working from the first click to the result with your real text in it. Use it for something real today and again tomorrow. Then tell Claude what bothers you.",
+     "claude": "Builds that one part and nothing else, and makes it look clean and finished."
     }
    },
    {
     "id": "type",
-    "t": "Write the look down",
-    "s": "So that it stays the same",
+    "t": "Save the design",
+    "s": "Sizes, colors and buttons on one page",
     "time": "15 minutes",
-    "lead": "Now set what you said yes to: text sizes, greys, spacing, corners, the parts. From here on nothing is drawn that isn’t on that page. Wishes go on a list for one later date.",
-    "claude": "Reads the numbers from the working piece, writes the page, draws every part in every state, and makes a check that refuses anything else.",
+    "lead": "Now write down the design you said yes to: text sizes, grays, spacing, corners and buttons. From here on, Claude only uses what’s on that page. Put new design ideas on a list and go through them together later.",
+    "claude": "Reads the numbers from the part that works and writes the page. It also makes a page that shows every button and box, and a check that catches anything that doesn’t match.",
     "pic": "step-parts.jpg",
-    "alt": "Idea Tryouts’s page of parts, dark beside light.",
-    "out": "`docs/design/type.md`, one file with all sizes and colours, one page with every button and box",
-    "go": "the check passes on everything there is.",
+    "alt": "Idea Tryouts’s page with every button and box, in dark and light.",
+    "out": "`docs/design/type.md`, one file with all sizes and colors, and one page with every button and box",
+    "go": "the check passes for everything built so far.",
     "prompts": [
      "type",
      "parts"
@@ -177,15 +177,15 @@ PB.flows = [
    {
     "id": "map",
     "t": "List every screen",
-    "s": "Also the empty and the broken one",
+    "s": "Include the empty and error screens",
     "time": "an hour",
-    "lead": "List every page and every state it can be in. Faults live in the moments nobody drew: the first minute, one thing, a stop half-way, no answer.",
-    "you": "Read the list and add what you know from real life.",
-    "claude": "Goes through every page and writes one line for each moment: what must show, what can be pressed.",
+    "lead": "List every page and every state it can be in. Bugs hide in the ones nobody designed: the first minute with no data, a list with one item, stopping halfway, no internet.",
+    "you": "Read the list and add anything you know from real life.",
+    "claude": "Goes through every page and writes a line for each state, with what it shows and what you can click.",
     "pic": "step-map.jpg",
-    "alt": "Idea Tryouts’s map: 242 moments, each with a number and a picture.",
-    "out": "`docs/design/map.md`, one line each, numbered",
-    "go": "you can’t think of a moment that isn’t on it.",
+    "alt": "Idea Tryouts’s list: 242 screens and states, each with a number and a picture.",
+    "out": "`docs/design/map.md`, with a numbered line for each one",
+    "go": "you can’t think of anything that’s missing.",
     "prompts": [
      "map"
     ],
@@ -196,18 +196,18 @@ PB.flows = [
    {
     "id": "slice",
     "t": "Build the rest",
-    "s": "One thing at a time, to its end",
+    "s": "One feature at a time",
     "time": "a few hours each",
-    "lead": "Not page by page. One whole job your app does, from the first press to what comes out at the end; then the next. Each is something you can use.",
-    "you": "Use each one the moment it works.",
-    "claude": "Builds it, with a test that goes the whole way to the last result, and saves it.",
-    "out": "Something that works, every time",
-    "go": "the test goes to the end, and you have done it once by hand.",
+    "lead": "Build one complete feature, from the first click to the final result, then start the next one. That way you always have something you can use.",
+    "you": "Use each one as soon as it works.",
+    "claude": "Builds it, writes a test that runs all the way to the final result, and saves the version.",
+    "out": "One more feature that works",
+    "go": "the test passes all the way through, and you’ve done it once yourself.",
     "prompts": [
      "slice",
      "touches"
     ],
-    "watch": "A new feature isn’t done when its own page works. It is done when everything after it still comes out right.",
+    "watch": "A new feature isn’t done when its own page works. Check that everything after it still comes out right.",
     "why": [
      "whole-way",
      "tests-first",
@@ -216,13 +216,13 @@ PB.flows = [
    },
    {
     "id": "fresh",
-    "t": "Let a new chat test it",
-    "s": "One that knows nothing, then a second",
+    "t": "Test it in a new chat",
+    "s": "Then again in another new chat",
     "time": "an hour",
-    "lead": "A new chat that knows nothing about the app uses it like a new person, to the end. Then another one reads that report and tries only what the first did not.",
-    "claude": "Two new chats, one after the other. They report; they don’t mend.",
-    "out": "What breaks, worst first, each with how to see it",
-    "go": "nothing serious is left.",
+    "lead": "Open a new chat that knows nothing about the app and have it use the app like a new user, start to finish. Then another new chat reads that report and tries only what the first one didn’t.",
+    "claude": "Runs two new chats, one after the other. They only report problems and don’t fix anything.",
+    "out": "A list of problems, worst first, with how to see each one",
+    "go": "no serious problems are left.",
     "prompts": [
      "fresh-eyes",
      "second-look",
@@ -237,12 +237,12 @@ PB.flows = [
    {
     "id": "new3",
     "t": "Watch three people use it",
-    "s": "20 minutes each, you stay silent",
+    "s": "20 minutes each, without helping them",
     "time": "an afternoon",
-    "lead": "AI finds what is broken. Only people show what confuses people. Three who have never seen it, one real task each, thinking aloud. Mend, then three more.",
-    "you": "Sit beside them and say nothing. It is hard.",
-    "claude": "Writes the task and the note sheet, and sorts what you wrote down.",
-    "out": "Where each of them hesitated",
+    "lead": "Claude can find what’s broken, but it takes real people to show you what’s confusing. Find three who have never seen the app, give each one a real task, and ask them to think out loud. Fix what you saw, then try three more.",
+    "you": "Sit next to them and don’t say anything. It’s harder than it sounds.",
+    "claude": "Writes the task and a page for your notes, then sorts what you wrote down.",
+    "out": "A list of where each person got stuck",
     "go": "the last three finished without help.",
     "prompts": [
      "newcomers",
@@ -256,15 +256,15 @@ PB.flows = [
    },
    {
     "id": "out",
-    "t": "Give it to others",
-    "s": "An address, then new versions",
+    "t": "Share it with others",
+    "s": "Put it online and send the link",
     "time": "an hour",
     "gate": true,
-    "lead": "The first time it needs an address and six short questions answered: [Get it to others, and onto a phone](#/know/onto-phones). Every later version goes the whole way once more, from the outside.",
-    "you": "Say yes. Nothing goes out without it.",
-    "claude": "Leads you to the address. For a new version: tries it from the one people have now, and writes what changed and who is affected.",
-    "out": "An address people can open, or a new version and a note they understand",
-    "go": "somebody else did the main job with it on their own phone or computer.",
+    "lead": "To share it the first time, you need a link and answers to six short questions. Both are in [Share it, and get it on a phone](#/know/onto-phones). Before every new version, test the whole app once more the way a new user would get it.",
+    "you": "Say yes. Nothing goes out until you do.",
+    "claude": "Walks you through getting a link. For a new version, it tests updating from the version people have now, then writes down what changed and who it affects.",
+    "out": "A link people can open, or a new version with a note they understand",
+    "go": "someone else has used it for real on their own phone or computer.",
     "prompts": [
      "go-online",
      "release"
@@ -276,7 +276,7 @@ PB.flows = [
    }
   ],
   "small": {
-   "l": "A small app, just for you? These three are enough:",
+   "l": "A small app, just for you? These three steps are enough:",
    "ids": [
     "page",
     "content",
@@ -288,7 +288,7 @@ PB.flows = [
   "id": "change",
   "icon": "square-pen",
   "t": "Change or add something",
-  "line": "For an app that already works. Small things go straight in; anything you can’t say in one sentence gets a short plan first.",
+  "line": "For an app that already works. Small changes can go straight in. If you can’t describe the change in one sentence, make a short plan first.",
   "back": [
    [
     "see",
@@ -304,12 +304,12 @@ PB.flows = [
   "steps": [
    {
     "id": "say",
-    "t": "Say what should be different",
-    "s": "The result, not the way there",
+    "t": "Say what should change",
+    "s": "And why you want it",
     "time": "2 minutes",
-    "lead": "Say what you want to be able to do, and why. Add a picture of now, and of what you would like.",
-    "you": "One change at a time. What must stay as it is belongs in it too.",
-    "go": "Claude can say it back in one sentence and it is what you meant.",
+    "lead": "Say what you want to be able to do, and why. Add a screenshot of how it looks now and a picture of what you’d like.",
+    "you": "Ask for one change at a time, and mention anything that has to stay the same.",
+    "go": "Claude can repeat it in one sentence and gets it right.",
     "prompts": [
      "change"
     ],
@@ -320,11 +320,11 @@ PB.flows = [
    {
     "id": "size",
     "t": "Small or big?",
-    "s": "Straight in, or a plan first",
+    "s": "Big changes get a plan first",
     "time": "1 minute",
-    "lead": "If the change fits in one sentence, let it be done. If it touches several places, or you aren’t sure what you want, ask for a plan of ten lines and read it.",
-    "claude": "Reads the parts it touches, then writes the plan: what changes, what doesn’t, how you will see that it works.",
-    "go": "the plan says how you will check it.",
+    "lead": "If the change fits in one sentence, just ask for it. If it affects several places, or you aren’t sure what you want, ask for a ten-line plan and read it.",
+    "claude": "Reads the code it would touch, then writes the plan: what changes, what stays the same, and how you can tell it works.",
+    "go": "the plan says how you’ll check it.",
     "prompts": [
      "plan"
     ],
@@ -334,13 +334,13 @@ PB.flows = [
    },
    {
     "id": "see",
-    "t": "See it first",
-    "s": "If it shows on the screen",
+    "t": "Preview it",
+    "s": "For anything you can see",
     "time": "10 to 30 minutes",
     "gate": true,
-    "lead": "For anything you can see: a sketch you can press, beside how it is now, before the app is touched.",
-    "you": "Pick, or say what is off.",
-    "go": "you say yes to the sketch.",
+    "lead": "If the change shows on the screen, ask for a preview you can click, next to how it looks now, before Claude touches the app.",
+    "you": "Say yes, or say what’s wrong with it.",
+    "go": "you’ve said yes to the preview.",
     "prompts": [
      "options"
     ],
@@ -351,9 +351,9 @@ PB.flows = [
    {
     "id": "do",
     "t": "Build it",
-    "s": "With a test that goes the whole way",
-    "lead": "Then the change itself, as small as it can be, with a test that would fail without it.",
-    "out": "One change that does one thing",
+    "s": "With a test for it",
+    "lead": "Now make the change, as small as possible, with a test that would fail without it.",
+    "out": "One small change",
     "go": "the test fails without the change and passes with it.",
     "prompts": [
      "slice"
@@ -364,11 +364,11 @@ PB.flows = [
    },
    {
     "id": "touch",
-    "t": "What else does it change?",
-    "s": "Everything that comes after it",
-    "lead": "Go through what comes after it: other pages that show the same number, saved files, the last result.",
-    "claude": "Lists every place that reads what was changed, and tries each.",
-    "go": "the list is empty.",
+    "t": "What else does it affect?",
+    "s": "Check everything that uses it",
+    "lead": "Check everything that depends on what you changed: other pages that show the same number, saved files, and the final result.",
+    "claude": "Lists every place that uses it, and tries each one.",
+    "go": "everything on the list has been tried.",
     "prompts": [
      "touches"
     ],
@@ -379,11 +379,11 @@ PB.flows = [
    },
    {
     "id": "note",
-    "t": "Write one line down",
-    "s": "Only if it would bite again",
-    "lead": "If something surprised you, one line goes into the notes. If a check can enforce it, a check is better than a line.",
-    "out": "At most one line in `CLAUDE.md`",
-    "go": "the notes got no longer than they had to.",
+    "t": "Write down one lesson",
+    "s": "Only if it could happen again",
+    "lead": "If something surprised you, add a line to the project notes. If an automatic test can catch it, add the test instead.",
+    "out": "At most one new line in `CLAUDE.md`",
+    "go": "the notes are still short.",
     "prompts": [
      "lesson"
     ],
@@ -397,8 +397,8 @@ PB.flows = [
  {
   "id": "fix",
   "icon": "bug",
-  "t": "Fix something that is broken",
-  "line": "Find the cause before touching anything. Then look for the same mistake in other places.",
+  "t": "Fix something broken",
+  "line": "Find out why it broke before you change anything. Then look for the same mistake in other places.",
   "back": [
    [
     "cause",
@@ -408,7 +408,7 @@ PB.flows = [
    [
     "prove",
     "mend",
-    "Still there"
+    "Still broken"
    ]
   ],
   "steps": [
@@ -417,10 +417,10 @@ PB.flows = [
     "t": "Make it happen again",
     "s": "The steps, and what you saw",
     "time": "10 minutes",
-    "lead": "Nothing is mended before it can be made to happen on purpose.",
-    "you": "What you did, what you expected, what came instead. A picture says most of it.",
-    "claude": "Does the same steps and shows that it sees the same thing.",
-    "go": "it happens every time, on purpose.",
+    "lead": "Before you fix a bug, find the steps that make it happen every time.",
+    "you": "Tell Claude what you did, what you expected and what happened instead. A screenshot helps the most.",
+    "claude": "Follows the same steps and shows you that it sees the same problem.",
+    "go": "you can make it happen whenever you want.",
     "prompts": [
      "bug",
      "slow"
@@ -432,9 +432,9 @@ PB.flows = [
    {
     "id": "cause",
     "t": "Find the cause",
-    "s": "Not the place where it shows",
-    "lead": "Ask for the cause in plain words, and for the proof. A mend without a cause comes back.",
-    "go": "it can say why it happens, and predict one other case.",
+    "s": "Ask why it happens",
+    "lead": "Ask for the cause in plain words, and for proof. If you fix a bug without knowing the cause, it often comes back.",
+    "go": "Claude can explain why it happens and predict another case where it will.",
     "prompts": [
      "cause",
      "unstick"
@@ -442,27 +442,27 @@ PB.flows = [
    },
    {
     "id": "test",
-    "t": "A test that fails",
-    "s": "Before the mend",
-    "lead": "First the test that shows the fault. It fails now.",
-    "go": "it fails for the right reason.",
+    "t": "Write a test that fails",
+    "s": "Before you fix anything",
+    "lead": "Write a test that shows the bug. It should fail right now.",
+    "go": "it fails because of this bug.",
     "why": [
      "tests-first"
     ]
    },
    {
     "id": "mend",
-    "t": "Mend it, small",
-    "s": "The cause, nothing else",
-    "lead": "The smallest change that removes the cause. No tidying on the way.",
-    "go": "the test passes, and all the others still do."
+    "t": "Fix it",
+    "s": "Only the cause",
+    "lead": "Make the smallest change that fixes the cause. Leave any cleanup for later.",
+    "go": "the new test passes, and so do all the others."
    },
    {
     "id": "prove",
-    "t": "Look for it elsewhere",
-    "s": "It may not be alone",
-    "lead": "The same mistake is rarely made once. Search for the same pattern in the rest of the app.",
-    "go": "the others are mended or listed.",
+    "t": "Look for it in other places",
+    "s": "It’s probably there more than once",
+    "lead": "If a mistake was made once, it was probably made somewhere else too. Search the rest of the app for it.",
+    "go": "the others are fixed or on a list.",
     "prompts": [
      "family"
     ],
@@ -472,11 +472,11 @@ PB.flows = [
    },
    {
     "id": "tell",
-    "t": "Tell whoever was affected",
-    "s": "If others use it",
-    "lead": "If the fault could have changed somebody’s results or lost their work, say so plainly, with what to do.",
-    "out": "Two lines in the notes of the version",
-    "go": "somebody affected would know it from reading them.",
+    "t": "Tell the people affected",
+    "s": "If other people use it",
+    "lead": "If the bug could have changed someone’s results or lost their work, tell them plainly and say what to do about it.",
+    "out": "Two lines in the release notes",
+    "go": "someone affected would know it from reading them.",
     "prompts": [
      "release"
     ],
@@ -490,30 +490,30 @@ PB.flows = [
   "id": "look",
   "icon": "palette",
   "t": "Make it look good",
-  "line": "What Claude needs from you: the real texts, real apps to look at, and your eye. Only one part looks wrong? Then take the quick way: [Show me three better versions](#/prompts/options).",
+  "line": "Claude needs three things from you: your real text, real apps to look at, and your opinion. If only one part looks wrong, try [Show me three better versions](#/prompts/options) instead.",
   "back": [
    [
     "pick",
     "photo",
-    "None of them"
+    "Don’t like any of them"
    ],
    [
     "moments",
     "parts",
-    "A part is missing"
+    "Something is missing"
    ]
   ],
   "steps": [
    {
     "id": "photo",
     "t": "Look at real apps",
-    "s": "The same job, in use",
+    "s": "Open 10 to 30 and point at one you like",
     "time": "35 minutes for Claude, 15 for you",
-    "lead": "Real products, opened live at your window size. Look at them until one makes you say “like this”.",
+    "lead": "Open real products at the window size you use, and keep looking until you see one you really like.",
     "prompts": [
      "look-real"
     ],
-    "go": "you pointed at one.",
+    "go": "you’ve picked one.",
     "why": [
      "examples-help",
      "refs-test",
@@ -523,14 +523,14 @@ PB.flows = [
    },
    {
     "id": "words",
-    "t": "Write the real texts",
-    "s": "What stands there, word for word",
-    "lead": "The real words and numbers of each page, before anything is drawn. Take every sentence away once: if nobody would miss it, it stays away.",
+    "t": "Write the real text",
+    "s": "Exactly what each page will say",
+    "lead": "Write the real words and numbers for each page before anyone designs it. Try taking out each sentence. If nobody would miss it, leave it out.",
     "prompts": [
      "content",
      "plain-words"
     ],
-    "go": "each page has only what somebody needs.",
+    "go": "each page has only what people need.",
     "why": [
      "content-test",
      "words-less"
@@ -539,14 +539,14 @@ PB.flows = [
    },
    {
     "id": "pick",
-    "t": "Make three, pick one",
-    "s": "Made apart, you don’t know which is which",
+    "t": "Make three and pick one",
+    "s": "Each one from a new chat",
     "gate": true,
-    "lead": "Two or three whole looks, each from a new chat. You pick without knowing which is which.",
+    "lead": "Get two or three complete designs, each from a new chat. Pick one without knowing how each was made.",
     "prompts": [
      "three"
     ],
-    "go": "you picked one.",
+    "go": "you’ve picked one.",
     "why": [
      "parallel",
      "taste",
@@ -556,11 +556,11 @@ PB.flows = [
    },
    {
     "id": "into",
-    "t": "Put it into your app",
-    "s": "One page first, the old look kept",
-    "lead": "The sample is a page of its own. Now the look goes into your real app: one page first, beside the sample, until they match. Then the others. Everything the app could do before must still be there.",
-    "claude": "Works on a copy, so that the old look can come back.",
-    "go": "the page in your app and the sample look the same at the same size, and nothing is missing.",
+    "t": "Put it in your app",
+    "s": "Start with one page",
+    "lead": "The design is still a separate page. Now bring it into your real app, starting with one page, until the two match. Then do the other pages. Everything the app could do before should still be there.",
+    "claude": "Works on a copy, so you can go back to the old design.",
+    "go": "the page in your app matches the design at the same size, and nothing is missing.",
     "prompts": [
      "into-app"
     ],
@@ -571,15 +571,15 @@ PB.flows = [
    },
    {
     "id": "parts",
-    "t": "Every button on one page",
-    "s": "So that all pages look alike",
-    "lead": "Button, row, title, box, field, message: each once, in every state, dark and light. Nothing else may be drawn afterwards.",
+    "t": "Put every button on one page",
+    "s": "So all your pages match",
+    "lead": "Show every button, row, title, box, field and message once, in every state, in dark and light. From then on, every page is built from these.",
     "pic": "step-parts.jpg",
-    "alt": "Idea Tryouts’s page of parts, dark beside light.",
+    "alt": "Idea Tryouts’s page with every button and box, in dark and light.",
     "prompts": [
      "parts"
     ],
-    "go": "a script finds nothing that isn’t on the page.",
+    "go": "a script finds nothing that isn’t on that page.",
     "why": [
      "freeze"
     ]
@@ -587,15 +587,15 @@ PB.flows = [
    {
     "id": "moments",
     "t": "Go through every screen",
-    "s": "The empty one first",
-    "lead": "Now every page in every state, from those parts only. Watch what moves; still pictures hide it.",
+    "s": "Start with the empty one",
+    "lead": "Now check every page in every state. Watch what moves while you use it, because screenshots won’t show that.",
     "pic": "step-first.jpg",
-    "alt": "The smallest case, drawn first: a town with one AI and nothing in it yet.",
+    "alt": "The emptiest screen was designed first: a town with one AI and nothing in it yet.",
     "prompts": [
      "map",
      "every-screen"
     ],
-    "go": "you looked at each in your own window.",
+    "go": "you’ve looked at each one in your own window.",
     "why": [
      "moments"
     ]
@@ -603,12 +603,12 @@ PB.flows = [
    {
     "id": "freeze",
     "t": "Keep it that way",
-    "s": "A small check guards it",
-    "lead": "Once you said yes, it changes only when you ask for it. A small check refuses any size or colour that isn’t on the list.",
+    "s": "With a small automatic check",
+    "lead": "Once you’ve said yes, the design only changes when you ask for it. A small check catches any size or color that isn’t on the list.",
     "prompts": [
      "type"
     ],
-    "go": "the check runs with the other tests.",
+    "go": "the check runs with your other tests.",
     "why": [
      "enforce",
      "freeze"
@@ -619,25 +619,25 @@ PB.flows = [
  {
   "id": "check",
   "icon": "shield-check",
-  "t": "Check it before others use it",
-  "line": "Using it finds more than reading it. Two fresh looks find more than one long one.",
+  "t": "Test your app",
+  "line": "Using the app finds more bugs than reading the code, and two short tests in new chats find more bugs than one long test does.",
   "back": [
    [
     "decide",
     "own",
-    "Mended: look again"
+    "Fixed it? Test it again"
    ]
   ],
   "steps": [
    {
     "id": "own",
-    "t": "Do its main job yourself",
-    "s": "For real, to the end",
-    "lead": "Do what the app is for, with real things, from start to finish, and look at what comes out at the end.",
+    "t": "Use it yourself",
+    "s": "For something real, start to finish",
+    "lead": "Use the app for what it’s made for, with real data, from start to finish. Then look closely at the result.",
     "prompts": [
      "fresh-eyes"
     ],
-    "go": "the last result is right.",
+    "go": "the final result is right.",
     "why": [
      "whole-way",
      "use-it",
@@ -646,9 +646,9 @@ PB.flows = [
    },
    {
     "id": "new",
-    "t": "Let somebody new try it",
-    "s": "Knows nothing, says what they think",
-    "lead": "Somebody who has never seen it gets one task and thinks aloud. A real person if you can get one; else a new chat.",
+    "t": "Let someone new try it",
+    "s": "And listen to what they say",
+    "lead": "Give someone who has never seen the app one task and ask them to think out loud. If you can’t find a person, use a new chat.",
     "prompts": [
      "new-person"
     ],
@@ -661,12 +661,12 @@ PB.flows = [
    {
     "id": "break",
     "t": "Try to break it",
-    "s": "Twice, half-way, two windows",
-    "lead": "Press twice. Two windows. Close in the middle. Pull the plug. Type nonsense. Fill a list with a thousand things. Delete something that is in use, and see whether it can come back.",
+    "s": "Double clicks, two windows, stopping halfway",
+    "lead": "Click everything twice. Open two windows. Close it halfway through. Turn off the internet. Type nonsense. Put a thousand things in a list. Delete something that’s in use and see if you can get it back.",
     "prompts": [
      "break-it"
     ],
-    "go": "nothing is lost and nothing lies.",
+    "go": "nothing gets lost, and everything on the screen is true.",
     "why": [
      "breaks",
      "elsewhere"
@@ -675,44 +675,44 @@ PB.flows = [
    {
     "id": "numbers",
     "t": "Check the numbers",
-    "s": "Work them out another way",
-    "lead": "Every number people will act on is worked out a second time from the raw data, by separate code.",
+    "s": "Calculate them a second way",
+    "lead": "If people will act on a number, calculate it again from the raw data with separate code.",
     "prompts": [
      "numbers"
     ],
-    "go": "they agree, or you know why not.",
+    "go": "both match, or you know why they don’t.",
     "why": [
      "independent"
     ]
    },
    {
     "id": "second",
-    "t": "A second look",
-    "s": "Only what nobody tried",
-    "lead": "One new chat reads the first report and tries only what isn’t in it.",
+    "t": "Test it a second time",
+    "s": "Only what hasn’t been tried",
+    "lead": "A new chat reads the first report and tries only what isn’t in it.",
     "prompts": [
      "second-look"
     ],
-    "go": "what it finds is small.",
+    "go": "it only finds small things.",
     "why": [
      "second-look"
     ]
    },
    {
     "id": "decide",
-    "t": "Worst first",
-    "s": "Mend, list, or let be",
-    "lead": "Mend what loses work, gives wrong results or stops people. The rest goes on a list.",
+    "t": "Fix the worst first",
+    "s": "The rest goes on a list",
+    "lead": "Fix anything that loses work, gives wrong results or stops people from finishing. Put the rest on a list.",
     "prompts": [
      "sort-findings"
     ],
-    "go": "nothing serious is left."
+    "go": "no serious problems are left."
    },
    {
     "id": "release",
-    "t": "Give it to others",
-    "s": "And check the download",
-    "lead": "Install it as a stranger would, update from the version before, and read the notes once as somebody who was affected.",
+    "t": "Share it with others",
+    "s": "And test the download",
+    "lead": "Install it the way a stranger would. Update it from the previous version too, and read the release notes as if you were one of the people affected.",
     "prompts": [
      "release"
     ],
@@ -726,22 +726,22 @@ PB.flows = [
  {
   "id": "find",
   "icon": "telescope",
-  "t": "Research a question",
-  "line": "Ask one question, send several agents to different places, and believe only what was opened.",
+  "t": "Research something",
+  "line": "Ask one question, send a few agents to look in different places, and only trust sources they actually opened.",
   "back": [
    [
     "weigh",
     "ask",
-    "The question was wrong"
+    "It was the wrong question"
    ]
   ],
   "steps": [
    {
     "id": "ask",
-    "t": "One question",
-    "s": "And what would change your mind",
+    "t": "Ask one question",
+    "s": "And decide what the answer would change",
     "time": "5 minutes",
-    "lead": "Write the question in one sentence, and what you will do differently depending on the answer.",
+    "lead": "Write the question in one sentence, and what you’d do differently depending on the answer.",
     "go": "you know what you’d do with a yes and with a no.",
     "prompts": [
      "question"
@@ -753,10 +753,10 @@ PB.flows = [
    {
     "id": "send",
     "t": "Send agents out",
-    "s": "Each to another place, none sees the others",
-    "lead": "Reading is where several agents at once pay off: one for studies, one for what people do, one for what you did yourself.",
-    "claude": "Each gets its own brief, writes its own page, and names every source it opened.",
-    "go": "every page has addresses and numbers.",
+    "s": "Each one looks somewhere different",
+    "lead": "This is where several agents at once really help: one for studies, one for what other people do, and one for what you’ve already tried yourself.",
+    "claude": "Gives each one its own instructions. Each writes its own page and names every source it opened.",
+    "go": "every page has links and numbers.",
     "prompts": [
      "research"
     ],
@@ -767,9 +767,9 @@ PB.flows = [
    {
     "id": "weigh",
     "t": "How sure is it?",
-    "s": "How many tests, how big, who says so",
-    "lead": "A number from a test beats a famous name. Your own test beats both, for your own case.",
-    "go": "each claim has a size and a doubt.",
+    "s": "Look at who tested it, and how",
+    "lead": "A number from a real test is worth more than a famous name, and your own test is worth more than both.",
+    "go": "you know how big each test was and what could be wrong with it.",
     "prompts": [
      "weigh"
     ],
@@ -779,10 +779,10 @@ PB.flows = [
    },
    {
     "id": "test",
-    "t": "Try it on your own case",
-    "s": "Blind, with the rule written first",
-    "lead": "If it matters, test it: the same job done both ways, judged without knowing which is which. Write down what counts as winning before you look.",
-    "go": "the result is what you would have accepted either way.",
+    "t": "Try it yourself",
+    "s": "Without knowing which is which",
+    "lead": "If it matters, test it. Do the same job both ways and judge the results without knowing which is which. Decide what counts as winning before you look.",
+    "go": "you’d accept the result either way.",
     "prompts": [
      "blind-test"
     ],
@@ -792,11 +792,11 @@ PB.flows = [
    },
    {
     "id": "decide",
-    "t": "One page, one decision",
-    "s": "What changes tomorrow",
-    "lead": "What was found, how sure, what you do. Then do it.",
+    "t": "Make a decision",
+    "s": "And write it down",
+    "lead": "Write down what you found, how sure you are and what you’ll do about it. Then do it.",
     "out": "One small file in `docs/decisions`",
-    "go": "something is different now.",
+    "go": "something has actually changed.",
     "prompts": [
      "decision"
     ]
@@ -806,23 +806,23 @@ PB.flows = [
  {
   "id": "night",
   "icon": "moon",
-  "t": "Let it work on its own",
-  "line": "Overnight or while you are out. It works when the job, the limits and “done” are written down, and when one place has one writer.",
+  "t": "Let Claude work alone",
+  "line": "For overnight, or while you’re out. It works well when the task and its limits are written down, and only one agent changes the files.",
   "back": [
    [
     "watch",
     "write",
-    "It went off the road"
+    "It went in the wrong direction"
    ]
   ],
   "steps": [
    {
     "id": "write",
-    "t": "Write the job down",
-    "s": "Goal, done when, limits, when stuck",
+    "t": "Write down the task",
+    "s": "The goal, the limits, and when it’s done",
     "time": "10 minutes",
-    "lead": "The goal, how it can see for itself that it is done, what it must not touch, and what to do when it is stuck: choose the safe way, write it down, go on.",
-    "go": "somebody else could judge from it whether it is finished.",
+    "lead": "Write down the goal, how Claude can tell it’s done, what it must not touch, and what to do if it gets stuck: pick the safe option, write it down and keep going.",
+    "go": "someone else could read it and tell whether the work is finished.",
     "prompts": [
      "night-job"
     ],
@@ -833,9 +833,9 @@ PB.flows = [
    {
     "id": "split",
     "t": "Two agents at most",
-    "s": "Only one of them writes",
-    "lead": "Several agents may read, search and check, but at most two at a time: more of them empty the usage limit within the hour. Only one writes in the same place.",
-    "go": "no two write the same files.",
+    "s": "And only one changes files",
+    "lead": "Agents can read, search and check at the same time, but run two at most. More than that can use up your limit within an hour. Only one of them should change files.",
+    "go": "no two agents change the same files.",
     "prompts": [
      "split"
     ],
@@ -849,19 +849,19 @@ PB.flows = [
    {
     "id": "safe",
     "t": "Work on a copy",
-    "s": "Nothing goes out while you sleep",
-    "lead": "Work goes on a branch or a copy. Nothing is sent out, published or deleted for good while you sleep.",
-    "go": "the worst that can happen is that you throw it away.",
+    "s": "Nothing goes public while you sleep",
+    "lead": "Have it work on a branch or a copy. Nothing gets sent, published or permanently deleted while you’re asleep.",
+    "go": "the worst that can happen is that you throw the copy away.",
     "why": [
      "branches"
     ]
    },
    {
     "id": "watch",
-    "t": "Let it check itself",
-    "s": "And start itself again",
-    "lead": "Tests, pictures, counts: something outside its own opinion after every step, and one line in `NOW.md`. An hourly timer goes on with the work when a usage limit or an error has stopped it.",
-    "go": "the notes say where it is at any time.",
+    "t": "Let it check its own work",
+    "s": "And restart itself if it stops",
+    "lead": "After every step it runs tests or takes screenshots, and adds a line to `NOW.md`. An hourly timer starts it again if a usage limit or an error stopped it.",
+    "go": "the notes always say how far it has gotten.",
     "prompts": [
      "progress"
     ],
@@ -873,10 +873,10 @@ PB.flows = [
    },
    {
     "id": "morning",
-    "t": "The morning page",
-    "s": "What is done, what is yours to decide",
-    "lead": "One short page: what works now and where to look, what didn’t, what you have to decide, with a recommendation for each.",
-    "go": "you know in two minutes where things stand.",
+    "t": "A page for the morning",
+    "s": "What got done, and what you need to decide",
+    "lead": "One short page: what works now and where to look, what didn’t work, and what you need to decide, with a suggestion for each.",
+    "go": "you know where things stand in two minutes.",
     "prompts": [
      "morning"
     ]
@@ -886,22 +886,22 @@ PB.flows = [
  {
   "id": "hand",
   "icon": "send",
-  "t": "Carry on tomorrow",
-  "line": "To a new chat, another computer, or you in two weeks. A short page in the project beats a long talk that nobody can read.",
+  "t": "Pick up where you left off",
+  "line": "For a new chat, another computer, or you in two weeks. One short page in the project works better than a long chat nobody will read again.",
   "back": [
    [
     "try",
     "page",
-    "It asked something"
+    "It had a question"
    ]
   ],
   "steps": [
    {
     "id": "stop",
-    "t": "Stop at a good place",
-    "s": "Saved, working, tests green",
-    "lead": "Hand over something that works, even if it is less. Half a change is hard to pick up.",
-    "go": "it runs and is saved.",
+    "t": "Stop at a good point",
+    "s": "Saved, with all tests passing",
+    "lead": "Stop when something works, even if it’s less than you planned. A half-finished change is hard to pick up again.",
+    "go": "it runs and it’s saved.",
     "why": [
      "fresh-session"
     ]
@@ -909,10 +909,10 @@ PB.flows = [
    {
     "id": "page",
     "t": "Write one page",
-    "s": "What is true, what comes next, what not",
-    "lead": "Where it stands, the next three things, what was tried and didn’t work, what must not be touched, and those of your own words that matter.",
-    "out": "`NOW.md`, replaced each time, never grown",
-    "go": "it is under a page.",
+    "s": "Where things stand and what’s next",
+    "lead": "Where it stands, the next three things to do, what you tried that didn’t work, what not to touch, and anything you said that matters, in your own words.",
+    "out": "`NOW.md`, rewritten each time so it stays short",
+    "go": "it’s less than a page.",
     "prompts": [
      "handover"
     ],
@@ -923,10 +923,10 @@ PB.flows = [
    },
    {
     "id": "one",
-    "t": "Who does what",
-    "s": "Two computers, two parts",
-    "lead": "Each computer or chat has its own branch and its own part. The shared list says who has what.",
-    "go": "nobody writes where another writes.",
+    "t": "Split the work",
+    "s": "If you use two computers",
+    "lead": "Each computer or chat gets its own branch and its own part of the app. A shared list says who’s doing what.",
+    "go": "no two chats change the same files.",
     "prompts": [
      "who-has-what"
     ],
@@ -937,10 +937,10 @@ PB.flows = [
    },
    {
     "id": "try",
-    "t": "Try the page on a new chat",
-    "s": "It reads only the page",
-    "lead": "A new chat reads the page and says what it would do first. If that is wrong, the page is wrong.",
-    "go": "its first step is the right one.",
+    "t": "Test the page in a new chat",
+    "s": "Give it nothing else",
+    "lead": "Have a new chat read the page and say what it would do first. If it gets that wrong, fix the page.",
+    "go": "it starts with the right thing.",
     "prompts": [
      "pick-up"
     ],

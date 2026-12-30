@@ -1,13 +1,13 @@
-# Logins and privacy: who sees what
-As soon as others reach it online. Of 200 apps built with an AI and put online, 64 in 100 let people reach what wasn't theirs.
+# Logins and privacy
+You need these as soon as other people can reach your app online. Of 200 apps built with AI and put online, 64 in 100 let people get to things that weren’t theirs.
 
-- A few people you know: a ready-made login in front of the whole app, such as Cloudflare Access (free for up to 50).
-- Many people: a ready-made login inside, such as Google's or Supabase's. Never let the AI invent one.
-- Try it: signed out, in a private window, then as two different people.
+- For a few people you know, put a ready-made login in front of the whole app, like Cloudflare Access (free for up to 50).
+- For lots of people, use a ready-made login inside the app, like Google’s or Supabase’s. Never let AI make up its own.
+- Test it signed out, in a private window, and then as two different people.
 
 Prompts: Who can see what? (`who-sees-p`)
 
-The usual mistake: Hiding a button, and believing the door is shut.
+Common mistake: Hiding a button and thinking that keeps people out.
 
 When it can be skipped: Only you use it, and it isn't online.
 

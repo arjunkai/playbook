@@ -1,4 +1,4 @@
-### What may you do without asking? (`what-may-it`)
+### What can you do without asking? (`what-may-it`)
 **When:** Once a month, or when it did something you didn't expect. People also say: permissions settings allow deny safety.
 
 ```text

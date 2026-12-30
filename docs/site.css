@@ -103,6 +103,8 @@ h3{font-size:var(--t-text);line-height:22px;font-weight:500;color:var(--ink)}
 .blank mark{text-decoration:underline;text-decoration-style:dotted;text-decoration-thickness:1px;text-underline-offset:4px}
 .blank:hover mark{text-decoration-style:solid}
 mark{background:none;color:var(--gold)}
+/* a page that opened takes the keyboard to its title; that needs no frame */
+h1:focus,h2:focus{outline:0}
 :root[data-theme="light"] mark:not(.full){color:var(--d)}
 mark.full{color:var(--ink);font-weight:500}
 .watch{display:flex;gap:12px;margin:18px 0;color:var(--text);text-wrap:pretty}
@@ -220,6 +222,8 @@ figcaption{margin-top:10px;color:var(--quiet);font-size:14px;line-height:20px}
 .pop .one [aria-checked="true"]{color:var(--ink);font-weight:500}
 .pop .edit{color:var(--quiet);font-size:var(--t-small);padding:6px 10px;border-radius:var(--r-ctl)}
 .pop .edit:hover{color:var(--ink);background:var(--hover)}
+/* with the keyboard: the row is filled, as a frame would be cut off by the list */
+.pop :focus-visible{outline:0;background:var(--ctl2)}
 .pop .add{border-top:1px solid var(--line);border-radius:0;margin-top:4px;padding-top:4px;height:40px}
 dialog.ask{margin:auto;width:min(440px,calc(100vw - 32px));padding:24px;border:1px solid var(--edge2);border-radius:var(--r-box);background:var(--box);color:var(--text);box-shadow:0 24px 60px rgba(0,0,0,.45)}
 dialog.ask::backdrop{background:rgba(0,0,0,.55)}
@@ -243,10 +247,17 @@ dialog.ask div{display:flex;justify-content:flex-end;gap:10px;margin-top:22px}
 @media (max-width:860px){.walk{grid-template-columns:minmax(0,1fr)}.map{order:2}}
 @media (max-width:1000px){.begin li{grid-template-columns:32px minmax(0,1fr)}.begin li>span{grid-column:2}.rules li,.tline li{grid-template-columns:minmax(0,1fr);gap:4px}.rules li::before{display:none}}
 @media (max-width:1100px){.withlist,.duo{grid-template-columns:minmax(0,1fr)}.jump{order:0;position:static;display:flex;flex-wrap:wrap;gap:0 22px;border-left:0;padding:0}.jump small{display:none}.makes{position:static}}
-@media (max-width:760px){.need{flex-direction:column;align-items:flex-start}.prompt footer.cmd{flex-direction:column}.res,.res tbody,.res tr,.res td{display:block}.res thead,.res colgroup{display:none}.res td{padding:0 0 6px;border:0}.res tr{padding:14px 0;border-bottom:1px solid var(--line)}.bars.notes p{grid-template-columns:minmax(0,1fr) 40px}.line .t,.line .l{overflow-wrap:anywhere}.top{flex-wrap:wrap}.find{width:100%}.side{grid-template-columns:minmax(0,1fr)}.when{grid-auto-flow:row}.bars p{grid-template-columns:minmax(0,1fr) 40px}.bars i{grid-column:1/-1;order:3}.bars small{grid-column:1/-1;order:4}#app{grid-template-columns:minmax(0,1fr)}.menu{position:static;height:auto}.menu .foot{display:none}.split{grid-template-columns:minmax(0,1fr)}.rail{position:static;height:auto}.pick{grid-template-columns:minmax(0,1fr)}.main,.read{padding:24px 18px 56px}}
+@media (max-width:760px){.need{flex-direction:column;align-items:flex-start}.prompt footer.cmd{flex-direction:column}.res,.res tbody,.res tr,.res td{display:block}.res thead,.res colgroup{display:none}.res td{padding:0 0 6px;border:0}.res tr{padding:14px 0;border-bottom:1px solid var(--line)}.bars.notes p{grid-template-columns:minmax(0,1fr) 40px}.line .t,.line .l{overflow-wrap:anywhere}.top{flex-wrap:wrap}.find{width:100%}.side{grid-template-columns:minmax(0,1fr)}.when{grid-auto-flow:row}.bars p{grid-template-columns:minmax(0,1fr) 40px}.bars i{grid-column:1/-1;order:3}.bars small{grid-column:1/-1;order:4}.pick{grid-template-columns:minmax(0,1fr)}.main,.read{padding:24px 18px 56px}}
 /* on a phone what is open comes first, and the list is one press away */
 .toall{display:none}
-@media (max-width:760px){.split .rail{display:none}.toall{display:inline-block;margin-bottom:18px}}
+@media (max-width:920px){.split .rail{display:none}.toall{display:inline-block;margin-bottom:18px}
+/* and the menu stands on top: the pages in one row that slides, faded where it goes on. On a phone your app and the light switch stand above them */
+#app,.split{grid-template-columns:minmax(0,1fr);align-content:start}.menu{position:static;height:auto;flex-direction:row;align-items:center;gap:8px;overflow:visible;border-right:0;border-bottom:1px solid var(--line);padding:8px 12px 8px 18px}.menu .brand{margin:0}
+.menu ul,.tabs{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}.menu ul{flex:1;min-width:0;display:flex;gap:2px;padding:0 36px 0 0;overflow-x:auto;scrollbar-width:none}.tabs{padding-right:36px}.menu li+li{margin-top:0}.menu li>*{gap:0;white-space:nowrap}.menu li svg,.menu .mine small{display:none}
+.menu .foot{margin:0;padding:0;display:flex;align-items:center;gap:4px;min-width:0}.menu .mine{min-width:0}.menu .mine .cur{max-width:200px}.menu .look{width:36px;gap:0;font-size:0;flex:none;justify-content:center}
+.pop{position:absolute;inset:calc(100% + 6px) 0 auto auto!important;width:min(300px,calc(100vw - 76px))}.pop button,.pop .edit{min-height:44px}.pop .edit{display:flex;align-items:center}}
+@media (max-width:920px) and (min-width:761px){.menu .brand{font-size:0;gap:0}}
+@media (max-width:760px){.menu{flex-wrap:wrap}.menu .foot{margin-left:auto;max-width:calc(100% - 120px)}.menu ul{order:3;flex:1 0 calc(100% + 30px);margin:0 -12px 0 -18px;padding-left:8px}}
 @media print{.menu,.map,.acts,.find{display:none}#app{display:block}}
 
 /* the drawing on the first page */
@@ -261,6 +272,20 @@ dialog.ask div{display:flex;justify-content:flex-end;gap:10px;margin-top:22px}
 .whole .ln{fill:none;stroke:var(--quiet);stroke-width:1.4;opacity:.75}
 .whole marker path{fill:none;stroke:var(--quiet);stroke-width:1.4}
 .whole .rule{stroke:var(--line)}
+/* a color for each stage: plan, design, build, test */
+.big .st0{--s:var(--b)}.big .st1{--s:var(--f)}.big .st2{--s:var(--gold)}.big .st3{--s:var(--a)}
+:root[data-theme="light"] .big .st2{--s:#8a5a00}
+.whole [class^=st] .h{fill:var(--s);font-weight:500}
+.whole [class^=st] a:hover rect{stroke:var(--s)}
+.whole .no{fill:color-mix(in srgb,var(--s) 20%,transparent)}
+.whole .nt{fill:color-mix(in srgb,var(--s) 80%,var(--ink));font-size:13px;font-weight:600}
+.stages{display:none}
+@media (max-width:760px){.big svg.whole{display:none}.stages{display:grid;gap:22px}}
+.main .stages section{margin:0}
+.stages h3{margin:0 0 2px;font-size:15px;font-weight:500;color:var(--s,var(--quiet))}
+.stages a{display:flex;align-items:center;gap:14px;min-height:44px;padding:9px 0;border-bottom:1px solid var(--line);color:var(--quiet);font-size:14px;text-decoration:none}
+.stages i{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:color-mix(in srgb,var(--s) 20%,transparent);color:color-mix(in srgb,var(--s) 80%,var(--ink));font-size:13px;font-weight:600;font-style:normal}
+.stages b{display:block;color:var(--ink);font-size:16px;font-weight:500}
 
 /* know-how */
 .fp{display:flex;align-items:center;gap:10px;margin:22px 0 8px}
@@ -356,10 +381,6 @@ img[data-i].in.late{animation:come .3s ease-out}
 .wait>i:nth-child(2){height:16px;width:min(560px,90%);margin:14px 0 30px;border-radius:6px}
 .wait div{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
 @media (max-width:920px){.wait{padding:76px 18px 40px}.wait::before{inset:0 0 auto 0;width:auto;height:52px;border-right:0;border-bottom:1px solid var(--line)}}
+@media (max-width:760px){.wait{padding-top:120px}.wait::before{height:94px}}
 @keyframes show{to{opacity:1}}
 @media (prefers-reduced-motion:reduce){img[data-i]:not(.in),.wait i,img[data-i].in.late{animation:none}}
-
-/* on a phone: the menu is one row, and a page that was opened comes before the list it stands in */
-@media (max-width:920px){#app,.split{grid-template-columns:minmax(0,1fr);align-content:start}.menu{position:static;height:auto;flex-direction:row;align-items:center;overflow-x:auto;scrollbar-width:none;border-right:0;border-bottom:1px solid var(--line);padding:8px 12px;gap:4px}.menu .brand{margin:0 8px 0 4px;font-size:0;gap:0}.menu ul{display:flex;gap:2px;padding:0}.menu li+li{margin-top:0}.menu li>*{gap:0;white-space:nowrap}.menu li svg{display:none}.menu .foot{margin:0;padding:0;display:flex;align-items:center}.menu .mine:empty{display:none}.menu .mine small{display:none}.menu .look,.menu .mine button{width:auto}
-.split>.rail{position:static;height:auto;padding:20px 32px 0;border:0}.split>.rail .top{padding:0;margin:0}.split>.rail .find,.split>.rail .grp,.split>.rail .sl{display:none}.split>.rail h2{font-size:var(--t-text);font-weight:400}.split>.rail h2 a::before{content:"\2039\00a0"}.read{padding-top:14px}}
-@media (max-width:760px){.split>.rail{padding:20px 18px 0}}
