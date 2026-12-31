@@ -286,5 +286,13 @@ PB.learned = [
   "app": "Idea Tryouts",
   "say": "For an API key use a text field with -webkit-text-security: disc, spellcheck=\"false\" and your own show button, never type=password: the browser offers to save it.",
   "detail": "Edge asked “Save your password?” to put a key into the Microsoft account. Without spellcheck=\"false\" some browsers send what is typed to an online spell checker. In a test Claude used type=password 5 of 5 times until it was told not to."
+ },
+ {
+  "id": "2026-12-31-8",
+  "on": "31 December 2026",
+  "at": "prompts/parts",
+  "app": "one of arjunkai’s apps",
+  "say": "On a card, draw the thing itself with its real words (a small screen, a result, a before and after), never only abstract shapes.",
+  "detail": "Six course pictures made of plain shapes told nobody what the course was about. The same six as tiny screens with real words from the lessons did. Keep the plain sign for sizes under about 150 px, where words can not be read."
  }
 ];
