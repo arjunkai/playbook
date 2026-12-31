@@ -254,5 +254,37 @@ PB.learned = [
   "app": "one of arjunkai’s apps",
   "say": "Only suggest a name if its .com is free: check https://rdap.verisign.com/com/v1/domain/<name>.com, where 404 means no one has it.",
   "detail": "The first six names shown were all taken. Of 129 good words, 125 were gone, so search a few thousand combinations of short words."
+ },
+ {
+  "id": "2026-12-30-6",
+  "on": "30 December 2026",
+  "at": "prompts/three",
+  "app": "one of arjunkai’s apps",
+  "say": "For a logo, take two flat shapes and one cut, nothing more: no rendered object, no scene, no picture of the name.",
+  "detail": "18 flat pictures of a word were turned down as AI slop, then a rendered button, a door and five beams as too complex. Liked: a disc cut and shifted, and a letter made of two pieces."
+ },
+ {
+  "id": "2026-12-31-2",
+  "on": "31 December 2026",
+  "at": "prompts/numbers",
+  "app": "one of arjunkai’s apps",
+  "say": "Show a change with an arrow and a color for good or bad, never with a plus or minus sign: a green minus reads as a contradiction.",
+  "detail": "In stock apps minus is always red. Plausible and Umami, where less can be better, use an arrow. arjunkai asked whether users would get the green minus, and picked the arrow."
+ },
+ {
+  "id": "2026-12-31-4",
+  "on": "31 December 2026",
+  "at": "prompts/plain-words",
+  "app": "one of arjunkai’s apps",
+  "say": "A sentence the owner wrote about themselves stays as it is: put your better version beside it to choose, never in its place.",
+  "detail": "The AI went over every word of a personal website and replaced the tagline too. The owner liked the old one, so it had to go back before the site went online."
+ },
+ {
+  "id": "2026-12-31-3",
+  "on": "31 December 2026",
+  "at": "know/keys",
+  "app": "Idea Tryouts",
+  "say": "For an API key use a text field with -webkit-text-security: disc, spellcheck=\"false\" and your own show button, never type=password: the browser offers to save it.",
+  "detail": "Edge asked “Save your password?” to put a key into the Microsoft account. Without spellcheck=\"false\" some browsers send what is typed to an online spell checker. In a test Claude used type=password 5 of 5 times until it was told not to."
  }
 ];
