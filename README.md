@@ -63,6 +63,8 @@ prompt for that step, word for word, with the blanks filled in.
 [wormscore](https://wormscore.org). The numbers in it come from those two apps and from
 published studies. The prompts were tested with Claude. Most of them work with any AI that can work in a folder on your computer.
 
+It goes with [production-pass](https://github.com/arjunkai/production-pass), a skill for Claude Code that uses your finished app like real people do, finds what breaks, and fixes it.
+
 ## On your own computer
 
 Download this repository and open `docs/index.html`. It needs no internet and nothing installed.
