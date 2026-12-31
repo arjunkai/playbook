@@ -9,4 +9,4 @@ Go through: the first minute with nothing in it; one thing; a usual amount; far 
 Start with the smallest case, not with the full one. Get this from the code where there is code, and say where you guessed. At the end, list the states nobody has designed or built yet.
 ```
 
-Added later: Don't give a single setting a page of its own; put it beside settings people already look for. One switch stood alone on a page called General, and it wasn't found. It was moved together with the theme setting. (Idea Tryouts, 27 December 2026)
+Added later: Don't give a single setting a page of its own; put it beside settings people already look for. One switch stood alone on a page called General, and it wasn't found. It was moved together with the theme setting. (Idea Tryouts, 27 December 2026) Test the names in a menu on their own: show five new chats just the names, give them tasks, and rename any that fewer than four get right. “Projects” was meant to hold arjunkai’s own AI trainings. Seeing only the names, 0 of 5 looked there for a running training. With “Training” next to it, 5 of 5 found it. (one of arjunkai’s apps, 30 December 2026)

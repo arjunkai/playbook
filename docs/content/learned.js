@@ -182,5 +182,77 @@ PB.learned = [
   "app": "Idea Tryouts",
   "say": "Before a service goes into your app, sign up for it yourself and run it once.",
   "detail": "A service from a list of free ones was added untried. It needed a foreign phone app to sign up and had no free use left. arjunkai got stuck there, and the service had to be removed everywhere."
+ },
+ {
+  "id": "2026-12-30-7",
+  "on": "30 December 2026",
+  "at": "flow/check/new",
+  "app": "one of arjunkai’s apps",
+  "say": "Open every page of the app as three made-up people: one with nothing, one with a single item, and one with far too many, in other languages.",
+  "detail": "A page built with arjunkai’s own data broke for all three right away. In a test, 5 of 5 pages held up with this note, and 2 of 5 without it."
+ },
+ {
+  "id": "2026-12-30-3",
+  "on": "30 December 2026",
+  "at": "prompts/numbers",
+  "app": "one of arjunkai’s apps",
+  "say": "Show a result as three things: the value, whether the goal is met, and the change since the last comparable result.",
+  "detail": "Green meant “went well”, and arjunkai read it as “goal met”. One green row had missed its goal, and two rows came from different tests."
+ },
+ {
+  "id": "2026-12-30-4",
+  "on": "30 December 2026",
+  "at": "prompts/options",
+  "app": "one of arjunkai’s apps",
+  "say": "When one part of a screen feels wrong, first look at how three real apps handle that exact part, both at rest and on hover.",
+  "detail": "There were plenty of pictures of whole screens. What was missing were the details: the message box, the menu, and what lights up on hover."
+ },
+ {
+  "id": "2026-12-30-5",
+  "on": "30 December 2026",
+  "at": "prompts/plain-words",
+  "app": "one of arjunkai’s apps",
+  "say": "For the text on a screen, ask for the standard wording that well-known apps use, not for how you would say it to a friend.",
+  "detail": "The same 14 texts were written four times with each rule. With the friend rule, almost none matched a real app. With the standard-wording rule, about 6 of 14 did."
+ },
+ {
+  "id": "2026-12-30-12",
+  "on": "30 December 2026",
+  "at": "prompts/map",
+  "app": "one of arjunkai’s apps",
+  "say": "Test the names in a menu on their own: show five new chats just the names, give them tasks, and rename any that fewer than four get right.",
+  "detail": "“Projects” was meant to hold arjunkai’s own AI trainings. Seeing only the names, 0 of 5 looked there for a running training. With “Training” next to it, 5 of 5 found it."
+ },
+ {
+  "id": "2026-12-30-8",
+  "on": "30 December 2026",
+  "at": "flow/check/new",
+  "app": "one of arjunkai’s apps",
+  "say": "Have the AI open pages in your own default browser, and run its checks in that browser first.",
+  "detail": "The test tools use Edge, so a sample opened there and had never been tried in Firefox, which arjunkai uses."
+ },
+ {
+  "id": "2026-12-30-9",
+  "on": "30 December 2026",
+  "at": "flow/look/parts",
+  "app": "one of arjunkai’s apps",
+  "say": "In a list, make the whole row clickable, with a small arrow at the end, instead of repeating the same button in every row.",
+  "detail": "Five outlined “Clean up…” buttons in a column looked out of place. In every other list in the app, you clicked the row itself."
+ },
+ {
+  "id": "2026-12-30-10",
+  "on": "30 December 2026",
+  "at": "flow/look/parts",
+  "app": "one of arjunkai’s apps",
+  "say": "Give every row of a list the same columns, each with one left edge, and leave about 40 px between two gray texts.",
+  "detail": "Numbers stood in one column and sentences at the right edge. With only 22 px between them, two gray texts read as one sentence."
+ },
+ {
+  "id": "2026-12-30-11",
+  "on": "30 December 2026",
+  "at": "prompts/three",
+  "app": "one of arjunkai’s apps",
+  "say": "Only suggest a name if its .com is free: check https://rdap.verisign.com/com/v1/domain/<name>.com, where 404 means no one has it.",
+  "detail": "The first six names shown were all taken. Of 129 good words, 125 were gone, so search a few thousand combinations of short words."
  }
 ];

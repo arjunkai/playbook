@@ -17,6 +17,8 @@ Give someone who has never seen the app one task and ask them to think out loud.
 - **Prompts:** Try it as a new user (`new-person`)
 - **Rests on:** `five-users`, `ai-testers`
 
+Added later: Open every page of the app as three made-up people: one with nothing, one with a single item, and one with far too many, in other languages. A page built with arjunkai’s own data broke for all three right away. In a test, 5 of 5 pages held up with this note, and 2 of 5 without it. (one of arjunkai’s apps, 30 December 2026) Have the AI open pages in your own default browser, and run its checks in that browser first. The test tools use Edge, so a sample opened there and had never been tried in Firefox, which arjunkai uses. (one of arjunkai’s apps, 30 December 2026)
+
 ### 3. Try to break it
 Double clicks, two windows, stopping halfway.
 

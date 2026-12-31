@@ -334,6 +334,8 @@ Show every button, row, title, box, field and message once, in every state, in d
 - **Prompts:** One page with every button and box (`parts`)
 - **Rests on:** `freeze`
 
+Added later: In a list, make the whole row clickable, with a small arrow at the end, instead of repeating the same button in every row. Five outlined “Clean up…” buttons in a column looked out of place. In every other list in the app, you clicked the row itself. (one of arjunkai’s apps, 30 December 2026) Give every row of a list the same columns, each with one left edge, and leave about 40 px between two gray texts. Numbers stood in one column and sentences at the right edge. With only 22 px between them, two gray texts read as one sentence. (one of arjunkai’s apps, 30 December 2026)
+
 ### 6. Go through every screen
 Start with the empty one.
 
@@ -372,6 +374,8 @@ Give someone who has never seen the app one task and ask them to think out loud.
 - **Move on when:** they finish without help.
 - **Prompts:** Try it as a new user (`new-person`)
 - **Rests on:** `five-users`, `ai-testers`
+
+Added later: Open every page of the app as three made-up people: one with nothing, one with a single item, and one with far too many, in other languages. A page built with arjunkai’s own data broke for all three right away. In a test, 5 of 5 pages held up with this note, and 2 of 5 without it. (one of arjunkai’s apps, 30 December 2026) Have the AI open pages in your own default browser, and run its checks in that browser first. The test tools use Edge, so a sample opened there and had never been tried in Firefox, which arjunkai uses. (one of arjunkai’s apps, 30 December 2026)
 
 ### 3. Try to break it
 Double clicks, two windows, stopping halfway.
@@ -634,7 +638,7 @@ Open all three for me as A, B and C, in a mixed order. Don't tell me which you l
 
 In arjunkai’s test, every page that was picked had been made with help like this, and six of the seven were made with photos of real apps. Each design takes 6 to 20 minutes.
 
-Added later: Ask for each sample with one item, with the usual number, and with very many, before you pick. Five samples were all shown with four images, while real projects have 20 to 200. arjunkai’s first question was how it would look with more than four, and three more samples had to be made. (one of arjunkai’s apps, 27 December 2026)
+Added later: Ask for each sample with one item, with the usual number, and with very many, before you pick. Five samples were all shown with four images, while real projects have 20 to 200. arjunkai’s first question was how it would look with more than four, and three more samples had to be made. (one of arjunkai’s apps, 27 December 2026) Only suggest a name if its .com is free: check https://rdap.verisign.com/com/v1/domain/<name>.com, where 404 means no one has it. The first six names shown were all taken. Of 129 good words, 125 were gone, so search a few thousand combinations of short words. (one of arjunkai’s apps, 30 December 2026)
 
 ### Make one design (`sample`)
 **When:** For a chat that can’t send agents, or to repeat arjunkai’s test. Send it in three new chats. People also say: ugly looks bad cheap design mockup prototype demo style pretty new look.
@@ -713,6 +717,8 @@ Show me three ways to solve it on one page, at real size, beside how it is now, 
 Tell me which one you would take and why, in two sentences. Change nothing in the app until I pick.
 ```
 
+Added later: When one part of a screen feels wrong, first look at how three real apps handle that exact part, both at rest and on hover. There were plenty of pictures of whole screens. What was missing were the details: the message box, the menu, and what lights up on hover. (one of arjunkai’s apps, 30 December 2026)
+
 ### Put the design in my app (`into-app`)
 **When:** You picked a design, and now your real app should look like it. People also say: apply design redesign implement new look.
 
@@ -761,7 +767,7 @@ Go over the words in {name}: {where:one page, or everywhere}.
 Make a table of every text that is longer than it has to be, sounds like an ad or like an AI, uses a word a newcomer wouldn't use, or says what the screen already shows. For each: where it stands, what it says now, what you would say instead. If nothing is lost without it, say "take it out".
 
 How to write them:
-- as someone would say it to a friend who has never seen the app
+- the standard wording that well-known apps use for the same thing, not your own
 - one line where one is enough
 - a button says what happens when it is pressed
 - the same thing has the same name everywhere
@@ -770,7 +776,7 @@ How to write them:
 Show me the table first. After my yes, change them everywhere, also in messages, help and empty pages, and look at each place afterwards: nothing cut off, nothing broken into two lines.
 ```
 
-Added later: Nobody can say what a button is for? Have the AI check what it really does, and remove it if that is next to nothing. arjunkai still didn't know what “Promote” meant in their own app. The code showed that it only changed a title, so the lesson was to take it out, not to explain it better. (Idea Tryouts, 27 December 2026)
+Added later: Nobody can say what a button is for? Have the AI check what it really does, and remove it if that is next to nothing. arjunkai still didn't know what “Promote” meant in their own app. The code showed that it only changed a title, so the lesson was to take it out, not to explain it better. (Idea Tryouts, 27 December 2026) For the text on a screen, ask for the standard wording that well-known apps use, not for how you would say it to a friend. The same 14 texts were written four times with each rule. With the friend rule, almost none matched a real app. With the standard-wording rule, about 6 of 14 did. (one of arjunkai’s apps, 30 December 2026)
 
 ### Go over every screen (`every-screen`)
 **When:** The design is right, but small things are off. People also say: polish spacing alignment buttons padding pixel ui looks off weird check all pages.
@@ -802,7 +808,7 @@ Go through: the first minute with nothing in it; one thing; a usual amount; far 
 Start with the smallest case, not with the full one. Get this from the code where there is code, and say where you guessed. At the end, list the states nobody has designed or built yet.
 ```
 
-Added later: Don't give a single setting a page of its own; put it beside settings people already look for. One switch stood alone on a page called General, and it wasn't found. It was moved together with the theme setting. (Idea Tryouts, 27 December 2026)
+Added later: Don't give a single setting a page of its own; put it beside settings people already look for. One switch stood alone on a page called General, and it wasn't found. It was moved together with the theme setting. (Idea Tryouts, 27 December 2026) Test the names in a menu on their own: show five new chats just the names, give them tasks, and rename any that fewer than four get right. “Projects” was meant to hold arjunkai’s own AI trainings. Seeing only the names, 0 of 5 looked there for a running training. With “Training” next to it, 5 of 5 found it. (one of arjunkai’s apps, 30 December 2026)
 
 ### Build one complete feature (`slice`)
 **When:** For each new feature. People also say: feature build add make function.
@@ -1073,7 +1079,7 @@ List every number {name} shows or writes that someone could act on. For each, wo
 Show me a table: the number, the app's value, yours, the difference. Include the awkward cases: nothing, one, equal values, missing ones, very large. Where they differ, find out who is right before you change anything.
 ```
 
-Added later: Before you trust a program that compares two versions, change one value on purpose and check that the program finds it. A comparison that never finds anything looks the same as one where nothing is wrong. One value changed on purpose tells the two apart. (one of arjunkai’s apps, 27 December 2026) If the same fact appears in two places, make both read it from one source, so they can't disagree. A sign said one thing was handed in while the card beside it said it was waiting. All tests had passed; looking at every page once more showed it. (one of arjunkai’s apps, 27 December 2026)
+Added later: Before you trust a program that compares two versions, change one value on purpose and check that the program finds it. A comparison that never finds anything looks the same as one where nothing is wrong. One value changed on purpose tells the two apart. (one of arjunkai’s apps, 27 December 2026) If the same fact appears in two places, make both read it from one source, so they can't disagree. A sign said one thing was handed in while the card beside it said it was waiting. All tests had passed; looking at every page once more showed it. (one of arjunkai’s apps, 27 December 2026) Show a result as three things: the value, whether the goal is met, and the change since the last comparable result. Green meant “went well”, and arjunkai read it as “goal met”. One green row had missed its goal, and two rows came from different tests. (one of arjunkai’s apps, 30 December 2026)
 
 ### Sort the problems (`sort-findings`)
 **When:** You have the reports. People also say: bugs list priority report.
@@ -2189,7 +2195,7 @@ Anything other people will see or get, anything that costs money, and deleting w
 ## Making things
 - Don't change how an app looks before I have picked from samples I can press.
 - Build the smallest thing that does the main job. What I didn't ask for goes on a list for later.
-- Words on a screen: what a newcomer would say, one line where one is enough.
+- Words on a screen: the standard wording that well-known apps use for the same thing, one line where one is enough.
 - After a small change, try it once in the running app. For a new part, and for what goes out to others, try everything that depends on it, through to the final result.
 
 ## Working

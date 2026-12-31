@@ -42,6 +42,8 @@ Show every button, row, title, box, field and message once, in every state, in d
 - **Prompts:** One page with every button and box (`parts`)
 - **Rests on:** `freeze`
 
+Added later: In a list, make the whole row clickable, with a small arrow at the end, instead of repeating the same button in every row. Five outlined “Clean up…” buttons in a column looked out of place. In every other list in the app, you clicked the row itself. (one of arjunkai’s apps, 30 December 2026) Give every row of a list the same columns, each with one left edge, and leave about 40 px between two gray texts. Numbers stood in one column and sentences at the right edge. With only 22 px between them, two gray texts read as one sentence. (one of arjunkai’s apps, 30 December 2026)
+
 ### 6. Go through every screen
 Start with the empty one.
 
