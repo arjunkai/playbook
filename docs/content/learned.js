@@ -294,5 +294,29 @@ PB.learned = [
   "app": "one of arjunkai’s apps",
   "say": "On a card, draw the thing itself with its real words (a small screen, a result, a before and after), never only abstract shapes.",
   "detail": "Six course pictures made of plain shapes told nobody what the course was about. The same six as tiny screens with real words from the lessons did. Keep the plain sign for sizes under about 150 px, where words can not be read."
+ },
+ {
+  "id": "2026-12-31-10",
+  "on": "31 December 2026",
+  "at": "prompts/parts",
+  "app": "Idea Tryouts",
+  "say": "When a press finds something the person has to act on (a new version, a finished result), open it at once; small text beside the button is overlooked.",
+  "detail": "\"Check now\" found a new version and only wrote \"1.0.5 is out\" beside the button. Now its box opens. Nothing opens when nothing was found, or when the person has left the page meanwhile."
+ },
+ {
+  "id": "2027-01-01-2",
+  "on": "1 January 2027",
+  "at": "prompts/parts",
+  "app": "one of arjunkai’s apps",
+  "say": "On a phone, open what is only a picture and a few lines as a drawer: it slides up from the bottom, is as high as its content, dims the page, and closes when pulled down.",
+  "detail": "A game with four lines filled the whole phone and two thirds were empty. The owner picked the drawer over a big cover on top. X, Back and a press on the dimmed page close it too."
+ },
+ {
+  "id": "2026-12-31-12",
+  "on": "31 December 2026",
+  "at": "prompts/parts",
+  "app": "one of arjunkai’s apps",
+  "say": "Place a help bubble 8 to 12 px clear of the whole row of controls its question mark stands in, not only of the question mark.",
+  "detail": "The gap was measured from the small ? (16 px high). The buttons beside it are 30 px high, so the text lay on their upper edge."
  }
 ];
