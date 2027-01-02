@@ -318,5 +318,45 @@ PB.learned = [
   "app": "one of arjunkai’s apps",
   "say": "Place a help bubble 8 to 12 px clear of the whole row of controls its question mark stands in, not only of the question mark.",
   "detail": "The gap was measured from the small ? (16 px high). The buttons beside it are 30 px high, so the text lay on their upper edge."
+ },
+ {
+  "id": "2027-01-01-3",
+  "on": "1 January 2027",
+  "at": "prompts/every-screen",
+  "app": "one of arjunkai’s apps",
+  "say": "Center what stands on a screen between its top edge and whatever lies at the bottom (an arrow, a bar), not between the two edges of the screen.",
+  "detail": "The first screen of a page was centered to the pixel and still looked too low on a phone: 161 px above, 121 px down to the scroll arrow. With 142 and 140 it looks right."
+ },
+ {
+  "id": "2027-01-01-5",
+  "on": "1 January 2027",
+  "at": "prompts/parts",
+  "app": "one of arjunkai’s apps",
+  "say": "Show loading in three ways: a light moving across the words while an AI works, grey outlines for a page, a small circle only inside buttons; at the start the logo.",
+  "detail": "The moving light is a gradient with background-clip: text. The outlines are bars that slowly fade in and out. Animate the parts of the logo as elements of their own, so it keeps moving while the page is busy"
+ },
+ {
+  "id": "2027-01-01-7",
+  "on": "1 January 2027",
+  "at": "flow/look/parts",
+  "app": "one of arjunkai’s apps",
+  "say": "Whatever has next and previous arrows also goes with the left and right arrow keys, and on a phone with a swipe; the next one moves in beside the finger.",
+  "detail": "Stop touchmove while swiping (a listener with passive:false), else the browser swallows the next press for up to a second. A second finger must end the swipe, so that zooming still works. Leave Alt and an arrow alone: it is Back."
+ },
+ {
+  "id": "2027-01-01-8",
+  "on": "1 January 2027",
+  "at": "prompts/plain-words",
+  "app": "one of arjunkai’s apps",
+  "say": "A caption under a screenshot names what is on it in two to five words, without a full stop: Month view, Crop tool, Results of a round.",
+  "detail": "Write no sentence and no colon. The long description goes into the alt text, for people who cannot see the picture. Checked against the captions of well-known apps on Flathub: Blender, Spotify, GNOME Calendar, Zotero."
+ },
+ {
+  "id": "2026-12-31-11",
+  "on": "31 December 2026",
+  "at": "flow/look/parts",
+  "app": "one of arjunkai’s apps",
+  "say": "Where a list has one button for all (Update all), give every row its own as well, and show the one for all only when two or more rows need it.",
+  "detail": "A list of extensions said Update available in the row, but only Update all could be pressed. VS Code and WordPress have both. Rows that need nothing get no button."
  }
 ];
